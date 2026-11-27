@@ -1,0 +1,24 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { loadSources } from '../lib/rulebook.mjs';
+import { sidebarFor } from '../lib/site.mjs';
+const { list } = loadSources();
+---
+
+<StarlightPage frontmatter={{ title: 'Source documents', description: 'The official documents this rulebook is built from.' }} sidebar={sidebarFor('national')}>
+	<p>Every rule cites one or more of these official documents. The short name is what appears beside each rule.</p>
+	<table class="data">
+		<thead><tr><th scope="col">Short name</th><th scope="col">Document</th><th scope="col">Publisher</th><th scope="col">Edition</th></tr></thead>
+		<tbody>
+			{list.map((s) => (
+				<tr>
+					<td>{s.short}</td>
+					<td><a href={s.url}>{s.title}</a></td>
+					<td>{s.publisher}</td>
+					<td>{s.edition}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+	<p>Not yet included: the 2021 NASP® Tournament Handbook (older than the 2027 rules), the student and parent waiver (a form, not rules), and range layout diagrams (referenced from the rules).</p>
+</StarlightPage>

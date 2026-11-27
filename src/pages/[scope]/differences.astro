@@ -1,0 +1,114 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { buildBook, sourceLabel } from '../../lib/rulebook.mjs';
+import { inline, CHANGE_LABEL } from '../../lib/format.mjs';
+import { scopes, scopeName, sidebarFor } from '../../lib/site.mjs';
+import { allNodes } from '../../lib/review.mjs';
+
+export function getStaticPaths() {
+	return scopes().map((scope) => ({ params: { scope } }));
+}
+const { scope } = Astro.params;
+const book = buildBook(scope);
+const base = import.meta.env.BASE_URL;
+const nodes = allNodes(book).filter(({ node }) => node.layer !== 'add');
+const by = (t) => nodes.filter(({ node }) => node.change === t);
+const counts = Object.fromEntries(['none', 'editorial', 'restructured', 'correction', 'proposed'].map((t) => [t, by(t).length]));
+const link = (n, a) => `${base}${scope}/${a.id}/#${n.id}`;
+const fmt = (t) => inline(t, book, base);
+const stateChanges = book.applied;
+const typeLabel = { add: 'Addition', amend: 'Amendment', omit: 'Not used', flag: 'Differs (question)' };
+const groups = [
+	{ t: 'correction', title: 'Errors corrected', lead: 'Numbering, cross-reference and typing errors in the official documents, fixed here.' },
+	{ t: 'restructured', title: 'Moved or combined', lead: 'Rules moved to a better place or combined across the Bullseye and 3D documents.' },
+	{ t: 'proposed', title: 'Proposed new rules', lead: 'Rules that are not in the official documents. They are suggestions for review only.' },
+];
+---
+
+<StarlightPage
+	frontmatter={{ title: 'Differences from the official text', description: 'Every place this rulebook departs from the official documents, and why.' }}
+	sidebar={sidebarFor(scope)}
+	headings={[
+		{ depth: 2, slug: 'summary', text: 'Summary' },
+		...groups.map((g) => ({ depth: 2, slug: g.t, text: g.title })),
+		...(book.state ? [{ depth: 2, slug: 'state', text: `${book.state.name} changes` }] : []),
+		{ depth: 2, slug: 'editorial', text: 'Reworded rules' },
+	]}
+>
+	<h2 id="summary">Summary</h2>
+	<p>
+		Of {nodes.length} national rules, {counts.none} use the official wording, {counts.editorial} are reworded with the same
+		meaning, {counts.restructured} were moved or combined, {counts.correction} correct an error in the official documents,
+		and {counts.proposed} are proposed new rules.
+		{book.state && ` ${book.state.name} makes ${stateChanges.length} changes to the national rules, listed below.`}
+		Every rule's official wording is shown under <strong>Compare with official text</strong> on its article page.
+	</p>
+	{
+		groups.map((g) => (
+			<>
+				<h2 id={g.t}>{g.title} ({by(g.t).length})</h2>
+				<p>{g.lead}</p>
+				<table class="data">
+					<thead>
+						<tr><th scope="col">Rule</th><th scope="col">What changed</th><th scope="col">Official source</th></tr>
+					</thead>
+					<tbody>
+						{by(g.t).map(({ node, article }) => (
+							<tr>
+								<td><a href={link(node, article)}>{node.num}</a></td>
+								<td set:html={fmt(node.why ?? '')} />
+								<td>{node.src.map(sourceLabel).join('; ') || 'None'}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</>
+		))
+	}
+	{
+		book.state && (
+			<>
+				<h2 id="state">{book.state.name} changes ({stateChanges.length})</h2>
+				<p>
+					{book.state.name} may only add to or tighten national rules. Changes marked "not labeled" differ from the
+					national text in the {book.state.name} documents without a KENTUCKY: label.
+				</p>
+				<table class="data">
+					<thead>
+						<tr><th scope="col">Rule</th><th scope="col">Type</th><th scope="col">{book.state.name} text</th><th scope="col">Source</th></tr>
+					</thead>
+					<tbody>
+						{stateChanges.map((c) => {
+							const hit = book.index.get(c.target.id);
+							return (
+								<tr>
+									<td><a href={link(c.target, hit.article)}>{c.target.num}</a></td>
+									<td>
+										{typeLabel[c.type]}
+										{c.disciplines.length === 1 && ` (${c.disciplines[0] === '3d' ? '3D' : 'Bullseye'} only)`}
+										{c.marked === false && <><br /><em>not labeled</em></>}
+									</td>
+									<td set:html={fmt(c.text ?? '')} />
+									<td>{c.src.map(sourceLabel).join('; ')}</td>
+								</tr>
+							);
+						})}
+					</tbody>
+				</table>
+			</>
+		)
+	}
+	<h2 id="editorial">Reworded rules ({counts.editorial})</h2>
+	<p>
+		These rules say the same thing as the official text in clearer words. Open <strong>Compare with official text</strong>
+		on any of them to check.
+	</p>
+	<details>
+		<summary>Show all {counts.editorial} reworded rules</summary>
+		<ul>
+			{by('editorial').map(({ node, article }) => (
+				<li><a href={link(node, article)}>{node.num}</a> ({node.src.map(sourceLabel).join('; ')})</li>
+			))}
+		</ul>
+	</details>
+</StarlightPage>

@@ -1,0 +1,510 @@
+number: 3
+key: ky-hosting
+title: Hosting a Kentucky State Qualifying Tournament
+summary: What a school must do to host a 2026–27 Kentucky NASP® state qualifying tournament, and the listing rules.
+intro: >-
+  A 2026–27 Kentucky NASP® state qualifying tournament must meet every requirement in this article. Questions go to
+  the Kentucky NASP® State Coordinator (contact details at fw.ky.gov/nasp).
+introSrc: [KYHB intro, KYH3D intro]
+rules:
+  - key: dates
+    title: Dates and rules
+    text: >-
+      The tournament must be held between Friday, December 4, 2026, and Saturday, February 27, 2027. All scores must be
+      uploaded by 9 p.m. Eastern Time on February 27, 2027, to count.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Be held between Friday, December 4th, 2026 and Saturday, February 27th, 2027. (All scores MUST be uploaded by 9pm
+      ET on Saturday, February 27th, 2027 to be considered)
+    children:
+      - key: current-rules
+        text: >-
+          The tournament must follow the current Kentucky NASP® tournament rules for its discipline. The tournament
+          administrator and officiating BAIs must have copies of those rules and know them.
+        src: [KYHB criteria, KYH3D criteria]
+        change: correction
+        was: >-
+          Follow the 2025-26 KyNASP® Local/State Qualifying/State Tournament Rules posted at www.fw.ky.gov/nasp Tournament
+          admin and officiating BAI must have copies of and be knowledgeable of the 2025-2026 KyNASP® tournament rules.
+        why: The 2026–27 Bullseye hosting document refers to the 2025–26 rules; the 3D document refers to 2026–27.
+
+  - key: posting
+    title: Posting the tournament
+    text: >-
+      The tournament must be submitted for posting on nasptournaments.org, together with the signed request to host
+      ([[ky-hosting.request]]), before 8 a.m. Eastern Time on December 1, 2026.
+    src: [KYHB criteria, KYH3D criteria]
+    change: correction
+    was: >-
+      Tournament post deadline: ALL 2026-2027 State Qualifying Tournaments must be submitted to post on
+      nasptournaments.org along with this 2065-2027 Criteria for Hosting document prior to December 1st, 2026 at 8am ET.
+    why: '"2065-2027" in the Bullseye document is a typo for 2026–2027.'
+    children:
+      - key: late
+        text: >-
+          A tournament submitted after the deadline is considered only if no other tournament is posted for the
+          surrounding area. Contact the State Coordinator before submitting a late post.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Posting of State Qualifying Tournaments after the December 1st, 2026 deadline will be considered only if there
+          are no other postings for that surrounding area – contact [the State Coordinator] with late requests for
+          consideration.
+      - key: contact-info
+        text: The tournament post must list the administrator's name, phone number and email in its details section.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: Note all tournament admin contact information including phone and email in the details section of your tournament post.
+
+  - key: access
+    title: Who may compete
+    text: >-
+      A state qualifying tournament must be open to every Kentucky NASP® school and archer. Invitationals limited to
+      certain areas or schools, such as regional or county-only tournaments, are posted as local tournaments, not state
+      qualifiers.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Have a minimum capacity of 250 archers and be open to any KyNASP® archer/school. State Qualifying Tournaments will
+      be open to all KyNASP® schools. (Invitationals restricting participation to certain areas/schools, like regionals
+      or county only tournaments, will be posted as local tournaments. They will not be state qualifying tournaments.)
+    children:
+      - key: capacity-bullseye
+        disciplines: [bullseye]
+        text: A Bullseye state qualifier must have capacity for at least 250 archers.
+        src: [KYHB criteria]
+        change: restructured
+        why: Split from the access rule above so each discipline's minimum is clear.
+      - key: capacity-3d
+        disciplines: [3d]
+        text: A 3D state qualifier must have capacity for at least 120 archers.
+        src: [KYH3D criteria]
+        change: restructured
+        why: Split from the access rule above so each discipline's minimum is clear.
+      - key: division-only
+        text: Tournaments for one division only (for example, high school only) may be posted.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: 'Division-only tournaments will be allowed to post. EX: High school only tournament'
+      - key: kentucky-only
+        text: >-
+          State qualifiers are for Kentucky NASP® schools only; archers and teams from other states may not register or
+          compete. A tournament that invites out-of-state NASP® teams is listed as a local tournament.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          KyNASP® State Qualifying Tournaments are for Kentucky NASP® schools only. Archers/teams from other states are
+          not allowed to register or participate. (Tournaments with invitations for out of state NASP® teams will be
+          listed as local.)
+      - key: host-flights
+        text: >-
+          Before flight selection opens, a host may choose flight positions for up to 24 of its own archers. In
+          Bullseye, once flight selection opens, the host may choose more.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          A single school host team may only select up to 24 flight positions for their archers prior to the opening of
+          flight selection. Once flight selection opens, a host may select more flight positions.
+        why: The 3D document does not include the second sentence.
+
+  - key: cancellation
+    text: >-
+      A tournament with at least the minimum number of registered archers (150 in Bullseye, 120 in 3D) may not be
+      canceled unless the school district has canceled all activities because of bad weather or another emergency. A
+      host may not cancel because of low participation.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      A tournament with a minimum of 150 registered archers may not be canceled unless the school district has canceled
+      all activities due to inclement weather or other emergencies. (A host may not cancel due to low number
+      participation).
+    question: >-
+      The Bullseye document requires capacity for 250 archers but protects tournaments with 150 registered. Is 150 the
+      intended cancellation threshold for Bullseye?
+
+  - key: range
+    title: Range
+    text: >-
+      The range must follow the standard NASP® setup for its discipline (see [[competitive-format.range-setup]]),
+      including:
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Have a standard NASP® range setup (including using official 80cm FITA paper target faces) **Range diagram on pg. 4**
+    children:
+      - key: faces
+        disciplines: [bullseye]
+        text: official 80 cm FITA paper target faces, replaced after every flight, as at state and national tournaments;
+        src: [KYHB criteria]
+        change: editorial
+        was: >-
+          (including using official 80cm FITA paper target faces) [...] Paper faces must be replaced after each flight
+          (the same as with the state and national tournaments)
+      - key: curtain
+        disciplines: [3d]
+        text: an arrow curtain placed behind the animals at the proper angle;
+        src: [KYH3D criteria]
+        change: editorial
+        was: Have a standard NASP® 3D range setup (arrow curtain must be placed behind animals at the proper angle)
+      - key: lanes
+        text: lanes 5 feet wide, with lane edges and centers clearly marked on the shooting lines (in Bullseye, both the 10- and 15-meter lines);
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: Lanes must be 5 feet wide with lanes and centers clearly marked on the 10-meter and 15-meter shooting lines.
+      - key: quivers-boards
+        text: 2 quivers per target, and flat scoreboards without clips placed on the target line;
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: 2 quivers per target are required. Scoreboards are flat boards without clips, placed on the Target Line.
+      - key: lines
+        text: >-
+          a target line, shooting lines and waiting line, properly spaced, with at least 2 to 3 meters between the
+          15-meter shooting line and the waiting line, and between the waiting line and the spectator line (in 3D, with
+          a waiting area in front of audience seating); and
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Target line, shooting lines and waiting lines must be present and properly spaced. Minimum of 2m to 3m between
+          the 15m shooting line and waiting line & waiting line and spectator line.
+      - key: coaches-alley
+        text: a Coaches Alley, except that one is not required at tournaments held in gyms.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: Coaches Alley is not required for tournaments held in gym settings.
+      - key: spectator-safety
+        text: >-
+          Spectators must have a safe way in and out behind the shooting lines, with safe seating behind the waiting
+          line. All spectators must stay behind the waiting line, and all range workers behind the shooting line, while
+          shooting is under way.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Have safe entry and exit for spectators behind shooting lines (including safe spectator seating area behind the
+          waiting line - all spectators must remain behind the Waiting Line while shooting is taking place.)(all range
+          workers behind shooting line.)
+        question: >-
+          Range workers must be "behind the shooting line" but lane officials score at the targets between ends. Does
+          this apply only while archers are shooting?
+
+  - key: officials
+    title: Range officials
+    text: >-
+      There must be at least one range official for every 6 targets (in 3D, one per 6-animal range). Range officials
+      must be adults and not students.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Have a minimum of one range official per 6 targets (same with 3D. one range official per 3D set of 6 animals).
+      Range officials must be adults and non-students.
+    children:
+      - key: bai-ratio
+        text: >-
+          Certified BAI range officials are preferred, and at least one BAI must be on the range for every 10 targets
+          (for example, 2 BAIs for 11 to 20 targets, 3 for 21 to 30).
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          (Certified BAI range officials are preferred. You must always have one BAI on the range per every 10 targets.
+          (Ex: if you have 15 targets, you need two BAI on the range.)
+      - key: lead-official
+        text: >-
+          One BAI range official serves as Lead Official. When archers disagree on scoring, the Lead Official makes the
+          call without discussion, and that call is final.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          One BAI range official will act as the Lead Official. If there is a disagreement in scoring, he/she will make an
+          official call without discussion. Good, bad, or ugly, a call will be made, and it will be the official call.
+      - key: announcer
+        text: The announcer counts as one of the officials if they also work at the targets while students are scoring.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: The Announcer can count as one of the officials if they are also working at the targets while students are scoring.
+      - key: training
+        text: >-
+          All range workers and announcers must watch the NASP® Lane Judge Training and Scoring Protocol videos (in the
+          Learning Center at naspschools.org) and read the Kentucky NASP® Tournament Staff Guide and rules.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          All range workers and announcers must watch the Lane Judge Training video and Scoring Protocol video at
+          https://www.naspschools.org/resources/learning-center and view the KyNASP® Tournament staff Guide and rules at
+          https://fw.ky.gov/nasp
+      - key: watch-scoring
+        disciplines: [3d]
+        text: Range officials must watch and listen as students score to make sure they follow the official scoring protocol.
+        src: [KYH3D criteria]
+        change: editorial
+        was: Range officials must listen and watch students scoring to verify they are using the approved scoring protocol.
+        question: This appears only in the 3D hosting criteria. Should it apply to Bullseye too?
+
+  - key: fair-targets
+    title: Target assignments and fairness
+    text: Each target should have 2 archers from different schools when possible.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: Make sure each target has 2 archers from different schools when possible.
+    children:
+      - key: unaffiliated-scorer
+        text: >-
+          A range official not affiliated with either archer's school must score the target when both archers are from
+          the same school, when the two archers' schools share coaches or practice together, or when only one archer is
+          on the target.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          If both archers at a target are from the same school, a non-affiliated range official must score the target. If
+          only one archer is at a target, the non-affiliated range official must score the target. If both archers at a
+          target are from schools that share coaches and/or practice together, a non-affiliated range official will
+          score the target.
+      - key: no-own-school
+        text: A range official should never officiate a target where they are affiliated with either archer's school.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: Range officials should never be officiating a target where they are affiliated with the school of one or both archers.
+      - key: same-ranges
+        text: >-
+          All archers must shoot on the same ranges during the listed flights. A host may not offer flights at other
+          times or places for certain groups, let a school (including the host) shoot at a time not listed as a flight,
+          or assign certain schools to a special flight time.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          All archers must shoot on the same range(s). Schools cannot offer flights at "different" times or locations and
+          restrict those flights to certain groups. For example: A host cannot allow XYZ elementary school to shoot in
+          their own gym and use those scores or allow their own host school or a different school to shoot at a time not
+          listed as a flight. A host cannot assign their own host school or certain schools to shoot at a special flight
+          time.
+      - key: same-standards
+        text: >-
+          Every state qualifier must meet the same standards as a state or national tournament. Special awards or
+          recognitions may be announced only after the flight has ended and scoring is complete.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          All state qualifying tournaments will meet the same standards as a state or national tournament. If you wish
+          to announce special awards or recognitions, you must do so after the flight has concluded and scoring complete.
+
+  - key: scoring
+    title: Scoring system
+    text: >-
+      The tournament must use nasptournaments.org and the NASP® Pro web-based software, with one of two scoring
+      methods: adults scoring at the target with the NASP® Portal App (no scanner needed), or paper scorecards read by
+      an Apperson 1200 scanner. The host must keep paper scorecards for one week.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Use the http://nasptournaments.org/ and NASP Pro Web-based Version (NASP App or Scanner). You have two scoring
+      options: 1) Use the NASP Portal App at the target. No scanner required. Adults scoring. 2) Using paper scorecards
+      with the Apperson 1200 scanner. Tournament host will collect and keep scorecards for one week.
+
+  - key: registration
+    title: Registration
+    text: >-
+      Everyone overseeing registration and scoring must be BAI-certified and understand the registration rules.
+      Pre-registration is required; on-site registration is not allowed.
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Individual over registration and scoring must be BAI certified and understand registration rules. Pre-registration
+      is required. Registering on-site is not allowed at a state qualifying tournament.
+    children:
+      - key: late-teams
+        text: >-
+          Late registrations are allowed only for school teams (12 to 24 archers) filling last-minute openings, and must
+          be arranged with the host administrator before the tournament's start date.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Late registration exceptions will be made for school teams (12-24 archers) filling-in late minute vacancies.
+          These registration additions must be made prior to the start date of the tournament by communicating with the
+          host admin.
+        question: Kentucky's 3D hosting criteria also say "12-24 archers," but 3D teams may have 6 to 24. Which applies in 3D?
+      - key: on-site-changes
+        text: >-
+          Coaches who pre-registered individuals or a team may substitute, add or drop archers on site. Fees are still
+          owed for archers dropped on site beyond the number of substitutions.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Coaches that have pre-registered individuals or a team may substitute, add or drop archers on-site. (dropped
+          archers on-site above the number of substitutions still owe registration for those archers).
+      - key: unregistered-school
+        text: >-
+          Any registration volunteer, BAI or parent or guardian who registers, or tries to register, an archer on site
+          for a school that did not pre-register will have their certification terminated.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: >-
+          Any tournament registration volunteer, BAI, or parent/guardian registering or attempting to register an archer
+          on-site for a school that did not pre-register will have their certification terminated.
+      - key: without-knowledge
+        text: >-
+          An archer registered and competing without the knowledge of the head coach or school administration will be
+          removed from all remaining NASP® tournaments that season, including state, national and Championship.
+        src: [KYHB criteria, KYH3D criteria]
+        change: correction
+        was: >-
+          Any archer registered and competing without the head coach and/or school administration's knowledge will be
+          removed from all remaining 2026-2027 NASP® tournaments including state, nationals, and championship.
+        why: Kentucky's 3D hosting document says "2025-2026" here; the Bullseye document says 2026–2027.
+      - key: parents
+        text: A parent or guardian who tries to register an archer may cause the archer to be excluded from NASP® competition for the rest of the year.
+        src: [KYHB criteria, KYH3D criteria]
+        change: editorial
+        was: Any parent/guardian trying to register may cause their child to be excluded from NASP® competition for the rest of the year.
+
+  - key: fees
+    title: Fees
+    text: >-
+      The host pays NASP® $2 per scored archer, which covers the software and support from NASP® technology staff and
+      Kentucky regional coordinators; a printable invoice is available online after scores are uploaded. Spectator
+      admission may be no more than $5 ($6 for an online ticket including fees).
+    src: [KYHB criteria, KYH3D criteria]
+    change: editorial
+    was: >-
+      Charge no more than $7 per archer. Pay $2 per scored archer to NASP®. A printable invoice will be available online
+      after scores are uploaded. (this includes the use of the software and phone support from NASP® technology and
+      Kentucky regional coordinators). Spectator admission cost shall be no more than $5. (online ticket plus fees can be
+      no more than $6).
+    children:
+      - key: entry-bullseye
+        disciplines: [bullseye]
+        text: A Bullseye host may charge no more than $7 per archer.
+        src: [KYHB criteria]
+        change: restructured
+        why: Split from the fees rule above so each discipline's maximum is clear.
+      - key: entry-3d
+        disciplines: [3d]
+        text: A 3D host may charge no more than $10 per archer.
+        src: [KYH3D criteria]
+        change: restructured
+        why: Split from the fees rule above so each discipline's maximum is clear.
+      - key: loaner-targets
+        disciplines: [3d]
+        text: >-
+          Kentucky NASP® bills an additional $2 per archer when a host borrows 3D targets from Kentucky NASP®. Ask the
+          State Coordinator's office about availability of the loaner animal sets.
+        src: [KYH3D criteria]
+        change: editorial
+        was: >-
+          An additional $2 per archer will be billed from KyNASP® if 3D targets are borrowed from KyNASP®. Contact [a named
+          contact] to check the availability of the loaner animal sets.
+
+  - key: request
+    title: Request to host
+    text: >-
+      The host submits a signed Request to Host form to the State Coordinator by email. The tournament administrator and
+      the host school's principal must both sign it. Once it is received, the tournament post is reviewed for needed edits
+      and approved.
+    src: [KYHB request form, KYH3D request form]
+    change: editorial
+    was: >-
+      Please sign and scan/take picture (page 3). Email to [the State Coordinator]. Once received, the tournament post
+      will be viewed for needed edits and approval.
+    children:
+      - key: post-contents
+        text: >-
+          Before the request is approved, the tournament must be posted on nasptournaments.org, awaiting approval, with
+          the administrator's name, email and phone number listed.
+        src: [KYHB request form, KYH3D request form]
+        change: editorial
+        was: >-
+          I have posted a KY NASP® State Qualifying Bullseye Tournament on nasptournaments.org that is waiting on approval
+          to post and includes the following: *Tournament contact info including name, email, and phone number is listed.
+      - key: name
+        disciplines: [3d]
+        text: The 3D tournament's name must include "KyNASP® 3D Tournament".
+        src: [KYH3D request form]
+        change: editorial
+        was: '*Tournament Name includes: KyNASP® 3D Tournament'
+      - key: drop-date
+        text: >-
+          The drop-by date is 10 a.m. on the Monday before the tournament, so schools can confirm bus assignments that
+          morning. Registration and flight selection open at 8 p.m. on the Monday four weeks before the drop-by date.
+        note: >-
+          For example, a December 4–5 tournament has a drop-by date of Monday, November 30, at 10 a.m., and flight
+          selection opens Monday, November 2, at 8 p.m.
+        src: [KYHB request form, KYH3D request form]
+        change: editorial
+        was: >-
+          *Drop by Date is the Monday at 10am prior to the event to allow schools the opportunity to verify their bus
+          assignments on Monday morning. Registration (flight selection) for all state qualifying tournaments will open on
+          the Monday at 8pm four weeks prior to the drop by date.
+      - key: agreement
+        text: >-
+          By signing, the host agrees to meet every requirement in this article and to follow the current Kentucky NASP®
+          rules. A host that fails to do so, and every BAI associated with it, may not host state qualifiers for up to one
+          year.
+        src: [KYHB request form, KYH3D request form]
+        change: editorial
+        was: >-
+          I agree our tournament will meet state qualifying tournament requirements/expectations stated within this
+          "Criteria to Host" document and follow all 2026-2027 KyNASP® Bullseye rules and guidelines. I understand that
+          failure to do so will result in our school and all BAI associated with our school being unable to host future
+          state qualifying tournaments for up to one year.
+        question: >-
+          This says a host that fails the requirements loses hosting for "up to one year," while
+          [[authority.scope.state-programs.ky-unsafe-practices]] says unsafe practices cost hosting privileges for "a
+          minimum of two years." Confirm both are intended (one for unmet requirements, the other for safety).
+
+  - key: listing-rules
+    title: Event listing rules for nasptournaments.org
+    text: >-
+      To protect people and property, every NASP® tournament must follow NASP® range, participation and safety
+      protocols. By listing an event on nasptournaments.org, the host agrees that:
+    src: [KYHB listing rules, KYH3D listing rules]
+    change: editorial
+    was: >-
+      To protect people and property all NASP® tournaments must adhere to NASP® range, participation, and safety
+      protocols. [...] By listing your event on nasptournaments.org, you must agree to the following basic rules based on
+      the founding principles of NASP®.
+    children:
+      - key: active-schools
+        text: only archers from active NASP® schools may compete;
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: Only archers from active NASP® schools may compete in your event.
+      - key: ky-qualifiers
+        text: only Kentucky NASP® schools may compete in Kentucky state qualifiers;
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: Only KyNASP® schools can compete in KyNASP® state qualifiers.
+      - key: grades
+        text: only archers in grades 4 through 12 may compete;
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: Your event will only allow archers in grades 4 through 12 to compete.
+      - key: bai-registers
+        text: only active BAIs may register archers;
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: Only active BAIs (Basic Archery Instructors) can register archers for events.
+      - key: range
+        text: the range is set up as NASP® prescribes in the BAI training manual;
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: The range must be set up as prescribed by NASP® (In the BAI training manual or attached pages)
+      - key: equipment
+        text: only approved NASP® equipment is used (Genesis bow, Easton 1820 NASP® arrows and NASP® safety curtain); and
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: The range must only use approved NASP® equipment (Genesis bow and Easton 1820 "NASP®" arrows, NASP® safety curtain)
+      - key: nasp-only
+        text: non-NASP® events are not posted or advertised on the site.
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: Non-NASP® events may not be posted or advertised on the nasptournaments.org site.
+      - key: consequences
+        text: >-
+          A host unable or unwilling to meet these rules must not list the event on the site or use "NASP" or "National
+          Archery in the Schools Program" in its name or description. Failing to follow these rules results in
+          termination of the host's NASP® BAI certification.
+        src: [KYHB listing rules, KYH3D listing rules]
+        change: editorial
+        was: >-
+          If you feel that you are unable or unwilling to comply with these requirements, please do not list your event on
+          this site and do not use "NASP" or "National Archery in the School Program" as part of the name or description
+          of your event. Failure to comply with all of these rules will result in termination of your NASP® BAI
+          certification.

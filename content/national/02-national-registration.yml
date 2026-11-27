@@ -1,0 +1,146 @@
+number: 2
+key: national-registration
+title: National Tournament Qualification and Registration
+summary: Qualifying for and registering at the Eastern and Western Nationals and the Championship.
+intro: >-
+  This article applies to the NASP® Eastern and Western National tournaments and the Championship, in addition
+  to [[participation]].
+introSrc: [PQB 2.1, PQ3D 2.1]
+rules:
+  - key: nationals
+    title: Eastern and Western Nationals
+    text: The following apply to the Eastern and Western National tournaments in each discipline.
+    src: [PQB 2.2, PQ3D 2.2]
+    change: editorial
+    was: Eastern and Western NASP® Nationals
+    children:
+      - key: tiers
+        text: Qualification tiers are set for each event.
+        src: [PQB 2.2.1, PQ3D 2.2.1]
+        change: editorial
+        was: Qualification tiers will be established for each event
+      - key: qualify-at-state
+        text: >-
+          Teams and individuals can qualify for a national tournament only by competing in a NASP®-approved
+          state tournament in the same discipline.
+        src: [PQB 2.2.2, PQ3D 2.2.2]
+        change: editorial
+        was: >-
+          Team and Individual qualifications for NASP® National tournaments are only possible through
+          participation in NASP® approved state tournaments.
+      - key: qualify-for-championship
+        text: >-
+          Qualification for the Championship is based on competing in one of the two national tournaments in
+          the same discipline.
+        src: [PQB 2.2.3, PQ3D 2.2.3]
+        change: editorial
+        was: >-
+          Team and Individual qualifications for the NASP® Championship tournament are determined by
+          participation in one of the two NASP® Bullseye National tournaments.
+      - key: one-national-team
+        text: A qualified team (school and division) may register for one national tournament, not both.
+        src: [PQB 2.2.4, PQ3D 2.2.4]
+        change: editorial
+        was: A qualified team (school/division) may register to participate in one but not both national tournaments.
+      - key: one-national-individual
+        text: A qualified individual may register for one national tournament, not both.
+        src: [PQB 2.2.5, PQ3D 2.2.5]
+        change: editorial
+        was: A qualified individual may register to participate in one but not both national tournaments.
+      - key: no-mixing-scores
+        text: Individual scores from one national tournament may not be added to team scores from the other.
+        src: [PQB 2.2.6, PQ3D 2.2.6]
+        change: editorial
+        was: Individual scores from one national event cannot be added to team scores from another national event.
+      - key: not-guaranteed
+        text: Participation in any national-level event is not guaranteed.
+        src: [PQB 2.2.7, PQ3D 2.2.7]
+
+  - key: substitutions
+    title: Substitutions
+    text: >-
+      Substitutions are permitted. A substitute may be a student who did not compete at the state (or national)
+      tournament, but must meet the requirements of [[participation]].
+    src: [PQB 2.3, PQ3D 2.3]
+    change: editorial
+    was: >-
+      Substitutions are permitted for these events. Substitutes may be students that did not participate in the
+      state (or national) tournament, but they must meet the criteria defined in section 1.
+    children:
+      - key: actual-division
+        text: >-
+          Individuals must shoot in their actual division at national tournaments and the Championship, unless
+          their school meets the small school rule ([[participation.small-school]]).
+        src: [PQB 2.3.1, PQ3D 2.3.1]
+        change: correction
+        was: >-
+          Individuals must shoot in their actual division for National and Championship tournaments unless the
+          school meets the requirements specified in 1.8.
+        why: >-
+          The Bullseye document cites 1.8 (single-gender schools); the 3D document cites 1.9 (small school rule),
+          which is the rule that lets students shoot in a higher division.
+        children:
+          - key: shoot-down
+            text: >-
+              An individual who shot in a higher division at the state or provincial tournament under the small
+              school rule may shoot "down" in their actual division at national tournaments and the Championship.
+            src: [PQB 2.3.1.1, PQ3D 2.3.1.1]
+            change: correction
+            was: >-
+              If by meeting the requirements of section 1.8. an individual that shot in a higher division at the
+              state or provincial tournament may shoot "down" in their actual division for National and
+              Championship tournaments.
+            why: Same cross-reference correction as the clause above (1.8 to the small school rule, 1.9).
+            question: >-
+              2.3.1 says individuals must shoot in their actual division unless the school uses the small school
+              rule, while 2.3.1.1 says small-school individuals may shoot in their actual division. Together they
+              suggest a small-school individual may choose. Is that the intent?
+      - key: recombine-state
+        text: >-
+          A school that sent more than one team to the state tournament may recombine archers from those teams
+          for nationals. This does not apply across a whole school district or system.
+        src: [PQB 2.3.2, PQ3D 2.3.2]
+        change: editorial
+        was: >-
+          If a school sent multiple teams to the state tournament, they may recombine archers from these teams for
+          nationals. Not applicable to entire school districts/systems.
+      - key: recombine-national
+        text: >-
+          A school that sent more than one team to a national tournament may recombine archers from those teams
+          for the Championship. This does not apply across a whole school district or system.
+        src: [PQB 2.3.3, PQ3D 2.3.3]
+        change: editorial
+        was: >-
+          If a school sent multiple teams to the national tournament, they may recombine archers from these teams
+          for the Championship. Not applicable to entire school districts/systems.
+
+  - key: multiple-teams
+    text: >-
+      A school may register as many teams as qualified at its state tournament, if its state allows more than one
+      team from the same school.
+    src: [PQB 2.4, PQ3D 2.4]
+    change: editorial
+    was: >-
+      A school may register as many teams as they have qualified at their state tournament If the state in
+      question allows multiple teams from the same school to participate.
+
+  - key: home-state
+    text: >-
+      NASP® teams and individual archers may compete only in the NASP® state tournament of the state where their
+      school is located.
+    src: [PQB 2.5, PQ3D 2.5]
+    change: editorial
+    was: >-
+      NASP® teams and individual archers may only participate in a NASP® state tournament in the state where
+      their school is located.
+
+  - key: championship
+    title: The Championship
+    text: >-
+      Details of the Championship, including format, registration, schedule and qualification tiers, are
+      announced later each season.
+    src: [PQB 2.6, PQ3D 2.6]
+    change: editorial
+    was: >-
+      The NASP® Championship Tournament. 2.6.1. Details and information concerning the Championship will be
+      provided later. 2.6.2. Tournament format, registration information, schedule of times and tiers, TBA.

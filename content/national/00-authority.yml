@@ -1,0 +1,97 @@
+number: 0
+key: authority
+title: Purpose and Authority
+summary: The Archery Way, who these rules govern, and how states and officials apply them.
+rules:
+  - key: archery-way
+    title: The Archery Way
+    text: >-
+      Archers strive to shoot their best while competing with integrity. Honesty is expected; sportsmanship
+      and composure are obligations. Archers encourage others, take responsibility for self-officiating and
+      protecting the field, and aim to bring the Archery Way into everyday life.
+    src: [B intro, 3D intro, PQB intro]
+    change: editorial
+    was: >-
+      The Archery Way — Competing with Honesty and Integrity. As archers, we strive to shoot our best while
+      competing with integrity. Honesty is an expectation, sportsmanship and composure, an obligation. We
+      encourage others and understand our responsibility to self-officiate and protect the field with an
+      overall goal of bringing the archery way into everyday life.
+
+  - key: scope
+    title: Scope of these rules
+    text: >-
+      These national rules govern the NASP® Western National, Eastern National and Championship tournaments.
+    src: [B intro, PQB intro]
+    change: editorial
+    was: >-
+      The National Archery in the Schools Program (NASP®) National Rules are the governing rules for the
+      Western and Eastern National and Championship tournaments.
+    children:
+      - key: state-programs
+        text: >-
+          NASP® states and countries manage their own programs within these rules. The national rules are the
+          minimum standard for NASP® tournaments. A state or country may add to or tighten them to fit local
+          requirements, but may not relax them.
+        note: >-
+          Common safety protocols and operating principles give students a familiar field, so they are prepared
+          and know what to expect at every NASP® event.
+        src: [B intro, PQB intro]
+        change: editorial
+        was: >-
+          NASP® states within the United States and other NASP® countries have the freedom to manage their
+          programs within these rules. Although the NASP® National Rules are the minimum guide for states and
+          countries to follow when conducting NASP® tournaments, each state or country may add to or increase
+          the NASP® rules to fit local requirements. Standard safety protocols and operating principles create a
+          familiar field for NASP® students, so they are prepared and understand what is expected at each NASP®
+          event.
+        why: >-
+          "May not relax them" states what "minimum guide" and "add to or increase" already imply.
+      - key: coordinators
+        text: >-
+          NASP® coordinators manage the program within their jurisdictions and determine whether schools in
+          their jurisdictions are eligible under these rules.
+        src: [B intro, PQB intro]
+        change: editorial
+        was: >-
+          NASP® relies heavily on Coordinators that manage the program within their respective jurisdictions and
+          will continue to do so for determining eligibility of all schools within their jurisdictions under
+          these rules.
+
+  - key: officials-discretion
+    title: Situations not covered
+    text: >-
+      NASP® officials may decide on site any situation these rules do not cover. NASP® officials' decisions
+      are final.
+    src: [B intro, 3D intro, PQB 1]
+    change: editorial
+    was: >-
+      NASP® officials reserve the right to make on-site determination of any situation not covered by these
+      rules. NASP® officials' decisions are final.
+
+  - key: pledge
+    title: Sanctioned Events Pledge
+    text: >-
+      NASP® staff and volunteers pledge to do their best to provide a safe, enjoyable experience for all
+      archers and guests. NASP® has zero tolerance for behavior that puts archers, guests, staff or volunteers
+      at risk, including verbal abuse, physical assault, threats of violence, and inappropriate language or
+      behavior. At a minimum, anyone who behaves this way will be asked to leave the tournament venue and
+      property.
+    src: [B intro, 3D intro, PQB intro]
+    change: editorial
+    was: >-
+      Our staff and volunteers pledge to do their very best to provide a safe, enjoyable experience for all
+      the archers and guests. We have a zero-tolerance policy for any behavior that puts the archers, guests,
+      staff, or volunteers at any risk. These include but are not limited to; verbal abuse of anyone, physical
+      assault, threats of violence, or any inappropriate language or behavior. At minimum, anyone engaging in
+      such behavior will be asked to leave the tournament venue and property.
+
+  - key: trademark
+    title: NASP® logo
+    text: >-
+      The NASP® logo is a registered trademark. It may be used on t-shirts, banners or any other items only
+      with written permission from NASP®.
+    src: [B intro, 3D intro, PQB intro]
+    change: editorial
+    was: >-
+      The NASP® logo is a registered trademark and may only be used on t-shirts, banners, or any other items,
+      with written permission from NASP®.

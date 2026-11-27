@@ -1,0 +1,105 @@
+number: 8
+key: sportsmanship
+title: Sportsmanship
+summary: Expected conduct, examples of unsportsmanlike conduct, and penalties.
+intro: >-
+  Archers, coaches, volunteers and spectators are expected to respect others. Unsportsmanlike conduct results in
+  disqualification, removal from the event, or both. The following are examples of unsportsmanlike conduct; the list
+  is not complete.
+introSrc: [B 8, 3D 8]
+rules:
+  - key: distracting
+    text: Deliberately disturbing or distracting another archer, including with excessive touching or talking.
+    src: [B 8.1, 3D 8.1]
+    change: editorial
+    was: Purposefully disturbing or distracting another archer with excessive touching or talking.
+  - key: officials
+    text: Failing to follow a lane official's directions.
+    src: [B 8.2, 3D 8.2]
+    change: editorial
+    was: Failure to follow lane official direction.
+  - key: abuse
+    text: Physical or verbal abuse of anyone at the event.
+    src: [B 8.3, 3D 8.3]
+    change: editorial
+    was: Physical or verbal abuse of any person at the event.
+  - key: cheating
+    text: 'Attempting to cheat, including:'
+    src: [B 8.4, 3D 8.4]
+    change: editorial
+    was: 'Attempts to cheat include:'
+    children:
+      - key: equipment
+        text: using disallowed equipment;
+        src: [B 8.4.1, 3D 8.4.1]
+      - key: call-out
+        text: calling out an arrow value incorrectly;
+        src: [B 8.4.2, 3D 8.4.2]
+        change: editorial
+        was: Improper call-out of arrow value.
+      - key: bubbling
+        text: bubbling an arrow value incorrectly; and
+        src: [B 8.4.3, 3D 8.4.3]
+        change: editorial
+        was: Improper bubbling of arrow value.
+      - key: erasing
+        text: erasing anything on the scorecard. Only lane officials may use erasers.
+        src: [B 8.4.4, 3D 8.4.4]
+        change: editorial
+        was: Erasure of anything on the scorecard. Only lane officials may use erasers.
+  - key: disruptive
+    text: >-
+      Disruptive, unsafe, offensive or otherwise inappropriate behavior, which may lead to disqualification or
+      removal of the archer, coach or observer. Examples include:
+    src: [B 8.5, 3D 8.5]
+    change: editorial
+    was: >-
+      Behavior considered disruptive, unsafe, offensive, or otherwise inappropriate may result in disqualification
+      and/or expulsion of the archer, coach, and observers. Examples include, but are not limited to:
+    children:
+      - key: bumping
+        text: deliberately or repeatedly bumping another archer or another archer's bow;
+        src: [B 8.5.1, 3D 8.5.1]
+        change: editorial
+        was: Intentional or repeated bumping of another archer or archer's bow.
+      - key: harassment
+        text: harassing, intimidating or threatening anyone;
+        src: [B 8.5.2, 3D 8.5.2]
+        change: editorial
+        was: Harassing, intimidating, or threatening another.
+      - key: encroaching
+        text: going beyond the archer's assigned 30-inch half of the shooting lane;
+        src: [B 8.5.3, 3D 8.5.3]
+        change: editorial
+        was: Encroaching beyond the archer's assigned half of the 30" in the shooting lane.
+      - key: left-right
+        text: ignoring the left or right lane assignment; and
+        src: [B 8.5.4, 3D 8.5.4]
+        change: editorial
+        was: Ignoring the L vs. R assignment in the shooting lane.
+      - key: language
+        text: vulgar or offensive language, including on shirts or banners.
+        src: [B 8.5.5, 3D 8.5.5]
+        change: editorial
+        was: The use of Vulgar or otherwise offensive language, or on shirts or banners.
+  - key: intentional-violations
+    disciplines: [3d]
+    text: A coach or school found to be intentionally violating NASP® rules and protocols is ineligible for tournaments for the rest of the season.
+    src: [3D 8.6]
+    change: editorial
+    was: >-
+      Any coach or school determined to be intentionally violating NASP® rules and protocols will be marked ineligible
+      for tournament participation for the season.
+    question: This appears only in the 3D rules. Should it apply to Bullseye too?
+  - key: drones
+    text: >-
+      Using or possessing drones or other flying devices is prohibited at all NASP® events. NASP® officials may make
+      rare exceptions for selected media outlets that apply in advance.
+    src: [B 8.6, 3D 8.7]
+    change: editorial
+    was: >-
+      The use or possession of drones or other flying devices is prohibited at all NASP® events. Rare use may be
+      granted to select media outlets through advanced application to NASP® officials.
+    why: >-
+      This is a general prohibition rather than an example of unsportsmanlike conduct, though it is listed with them
+      in both documents.

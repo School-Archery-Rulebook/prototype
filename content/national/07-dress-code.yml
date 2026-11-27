@@ -1,0 +1,68 @@
+number: 7
+key: dress-code
+title: Dress Code
+summary: Shoes, clothing, electronic devices, and food on the range.
+intro: NASP® tournaments are an extension of the in-school educational experience.
+introSrc: [B 7, 3D 7]
+rules:
+  - key: shoes
+    text: >-
+      For safety and comfort, all student archers must wear closed-toe shoes. Bare feet and sandals are not
+      allowed. Clog-style Crocs count as closed-toe shoes.
+    src: [B 7.1, 3D 7.1]
+    change: editorial
+    was: >-
+      It is important that students remain safe and comfortable. Therefore, all student archers must wear
+      close-toed shoes. (Bare feet and sandals are disallowed) Clog style Crocs are considered closed toed shoes.
+  - key: school-dress-code
+    text: >-
+      Coaches should make sure their archers follow their school's dress code at the tournament, along with the
+      closed-toe shoe rule above.
+    src: [B 7.2, 3D 7.2]
+    change: editorial
+    was: >-
+      All coaches should make sure their student archers adhere to their school's dress code at the tournament
+      except for the total ban of open-toed shoes above in 7.1.
+    children:
+      - key: bowstring-path
+        text: >-
+          Coaches and archers are responsible for keeping everything out of the bowstring's path. Loose clothing,
+          hair and jewelry (including facial jewelry) can be a risk to the archer and those nearby.
+        src: [B 7.2.1, 3D 7.2.1]
+        change: editorial
+        was: >-
+          It is the coaches and archers' responsibility to keep everything out of the path of the bowstring. Loose
+          clothing, hair, jewelry (including facial jewelry) may pose a risk to the archer and those around them.
+  - key: devices
+    text: Personal music players, earbuds and headphones are prohibited on the range.
+    src: [B 7.3, 3D 7.3]
+    change: editorial
+    was: Use of personal music playing devices, ear buds and headphones are prohibited on the range.
+    children:
+      - key: ear-plugs
+        text: Ear plugs to block distractions are allowed only with prior approval and only in specified situations.
+        src: [B 7.3.1, 3D 7.3.1]
+        change: editorial
+        was: Ear plugs to block distractions are permitted with prior approval only and only for specified situations.
+      - key: plain-plugs
+        text: Ear plugs must have no strings, batteries or wires.
+        src: [B 7.3.2, 3D 7.3.2]
+        change: editorial
+        was: Ear plugs must be free of any strings, batteries, or wires.
+      - key: bluetooth
+        text: Bluetooth devices are not allowed.
+        src: [B 7.3.3, 3D 7.3.3]
+        change: editorial
+        was: Blue tooth devices are not permitted.
+  - key: phones
+    text: Archers' phones must be silenced during their flight, and archers may not use them to communicate during the flight.
+    src: [B 7.4, 3D 7.4]
+    change: editorial
+    was: >-
+      Archers' cell phones must be silenced during their competitive flight. All communication via the phone must be
+      suspended during their flight.
+  - key: food
+    text: Archers may not have food or drinks on the range.
+    src: [B 7.5, 3D 7.5]
+    change: editorial
+    was: Archers are not permitted to have food or drinks on the range.

@@ -1,0 +1,103 @@
+number: 6
+key: ties
+title: Tie-Breakers
+summary: Breaking individual and team ties, including shoot-offs.
+rules:
+  - key: individual
+    title: Individual ties
+    text: Individual ties are broken as follows.
+    src: [B 6.1, 3D 6.1]
+    change: editorial
+    was: 'Individual Ties:'
+    children:
+      - key: count-back
+        text: >-
+          The scoring computer first compares total scores, then the number of 10s, then 9s, then 8s, and so on
+          (in 3D, through 7s).
+        src: [B 6.1.1, 3D 6.1.1]
+        change: editorial
+        was: First using the computer by comparing the total score, then # of 10's, 9's, 8's, and so on.
+      - key: who-shoots-off
+        text: >-
+          If ties remain, only archers tied for overall female or overall male champion, or for overall runner-up,
+          shoot off. All other ties stand, and tied archers receive duplicate awards.
+        src: [B 6.1.2, 3D 6.1.2]
+        change: editorial
+        was: >-
+          If ties remain, only those individuals tied for overall female and overall male archers will shoot-off to
+          break the ties (this includes ties for overall runner-up). All other ties will remain and will receive
+          duplicate awards.
+      - key: timing
+        text: >-
+          Shoot-offs take place before the awards ceremony. An archer who is absent for a shoot-off receives the
+          lower rank.
+        note: Keep your bow nearby.
+        src: [B 6.1.3, 3D 6.1.3]
+        change: editorial
+        was: >-
+          Overall and runner-up female and male individual ties will be broken with a shoot-off that will take place
+          prior to the awards ceremony. KEEP YOUR BOW NEAR BY! Archers absent for tie breaking will be awarded the
+          lower rank.
+      - key: format
+        text: 'A shoot-off consists of:'
+        src: [B 6.1.4, 3D 6.1.4]
+        change: editorial
+        was: 'The shoot-off will consist of:'
+        children:
+          - key: practice
+            text: a 5-arrow practice end at 15 meters (in 3D, at the stone sheep);
+            src: [B 6.1.4.1, 3D 6.1.4.1]
+            change: editorial
+            was: A 5-arrow warm-up end at 15 meters.
+          - key: scoring
+            text: then a 5-arrow scoring end at 15 meters (in 3D, at the stone sheep);
+            src: [B 6.1.4.2, 3D 6.1.4.2]
+            change: editorial
+            was: Then a 5-arrow scoring end at 15 meters.
+          - key: closest
+            text: >-
+              and, if the tie remains, a single arrow from 15 meters. The arrow closest to the center of the target
+              (in 3D, the center of the stone sheep's 10 ring) wins.
+            src: [B 6.1.4.3, 3D 6.1.4.3]
+            change: editorial
+            was: >-
+              If the tie persists, a single arrow shot from 15 meters. The arrow closest to the middle of the
+              target's center will break the tie.
+
+  - key: team
+    title: Team ties
+    text: Team ties are broken as follows.
+    src: [B 6.2, 3D 6.2]
+    change: editorial
+    was: 'Team Ties: 6.2.1. Team ties, if they occur, will be broken.'
+    children:
+      - key: count-back
+        text: First by total score, then by the number of 10s, then 9s, then 8s, and so on (in 3D, through 7s).
+        src: [B 6.2.2, 3D 6.2.2]
+        change: editorial
+        was: First by comparing the total score, then # of 10's, 9's, 8's, and so on.
+      - key: shoot-off
+        text: If necessary, each tied team chooses one male and one female archer to shoot off.
+        src: [B 6.2.3, 3D 6.2.3]
+        change: editorial
+        was: If necessary tied teams will select one male and one female archer from their teams.
+        children:
+          - key: ends
+            text: >-
+              Each pair shoots a 5-arrow practice end and then a 5-arrow scoring end at 15 meters (in 3D, at the
+              stone sheep). The pair's combined score breaks the tie.
+            src: [B 6.2.3.1, B 6.2.3.2, 3D 6.2.3.1, 3D 6.2.3.2]
+            change: editorial
+            was: >-
+              These two archers from each team will shoot a 5-arrow warm-up end at 15 meters and then a 5-arrow
+              scoring end at 15 meters. Combined scores of both male and female team members will be compared to break
+              the tie.
+          - key: single-arrow
+            text: >-
+              If the tie remains, both archers from each team shoot a single arrow at the same target. The arrow
+              closest to the center (in 3D, the center of the stone sheep's 10 ring) wins.
+            src: [B 6.2.3.3, 3D 6.2.3.3]
+            change: editorial
+            was: >-
+              If the tie persists both the male and female archers from each team will shoot a single arrow at the
+              same target. The arrow closest to the center of the target will win the tie.

@@ -1,0 +1,53 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { buildBook, sourceLabel } from '../../lib/rulebook.mjs';
+import { inline } from '../../lib/format.mjs';
+import { scopes, sidebarFor } from '../../lib/site.mjs';
+
+export function getStaticPaths() {
+	return scopes().map((scope) => ({ params: { scope } }));
+}
+const { scope } = Astro.params;
+const book = buildBook(scope);
+const base = import.meta.env.BASE_URL;
+const fmt = (t) => inline(t, book, base);
+const list = book.interpretations;
+---
+
+<StarlightPage
+	frontmatter={{ title: 'Interpretations', description: 'Rulings on how rules are applied, attached to the rules they explain.' }}
+	sidebar={sidebarFor(scope)}
+>
+	<p>
+		An interpretation explains how a rule is applied without changing it. Each one is also shown under the rule it
+		explains. A national interpretation applies in every state; a state interpretation applies only in that state.
+	</p>
+	{list.length === 0 && <p>No interpretations have been issued for this rulebook yet. NASP® has not published national interpretations in this format.</p>}
+	{
+		list.map((it) => (
+			<section class="interp-entry">
+				<h2 id={it.id}>{it.id}: {it.title}</h2>
+				<dl>
+					<dt>Rules</dt>
+					<dd>
+						{(it.rules ?? []).map((r, i) => {
+							const hit = book.index.get(r);
+							return hit ? (
+								<>
+									{i > 0 && ', '}
+									<a href={`${base}${scope}/${hit.article.id}/#${r}`}>{hit.node.num}</a>
+								</>
+							) : null;
+						})}
+					</dd>
+					<dt>Question</dt>
+					<dd set:html={fmt(it.situation)} />
+					<dt>Ruling</dt>
+					<dd set:html={fmt(it.ruling)} />
+					<dt>Issued by</dt>
+					<dd>{it.issuer}, {it.issued}. Status: {it.status}. Source: {it.src.map(sourceLabel).join('; ')}</dd>
+				</dl>
+			</section>
+		))
+	}
+</StarlightPage>

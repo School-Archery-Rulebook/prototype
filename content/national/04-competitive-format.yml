@@ -1,0 +1,629 @@
+number: 4
+key: competitive-format
+title: Competitive Format
+summary: Range setup, whistle commands, moving about the range, shooting order and coaching.
+intro: >-
+  NASP® tournaments emphasize safety, sportsmanship and indoor application. An archer who cannot safely use all
+  equipment and follow range protocols may be removed from the competition.
+introSrc: [B 4, 3D 4]
+rules:
+  - key: range-setup
+    title: Range setup
+    text: Ranges are set up as follows.
+    src: [B 4.1, 3D 4.1]
+    change: editorial
+    was: 'Range Set-Up:'
+    children:
+      - key: bullseye-range
+        title: Bullseye range
+        disciplines: [bullseye]
+        text: A Bullseye range is set up as follows.
+        src: [B 4.1]
+        change: restructured
+        why: Groups the Bullseye-only setup rules (official 4.1.1 to 4.1.6) under one clause.
+        children:
+          - key: butts
+            disciplines: [bullseye]
+            text: Target butts are placed directly on the floor, or on factory bases, at about the height of school target butts.
+            src: [B 4.1.1]
+            change: editorial
+            was: Target butts will be placed directly on the floor (or factory bases) similar to the height of school butts.
+          - key: faces
+            disciplines: [bullseye]
+            text: Target faces are placed on the butts with the bottom edge touching the floor, or as close to it as possible.
+            src: [B 4.1.2]
+            change: editorial
+            was: >-
+              Target faces will be placed on the target butts so that the bottom edge touches the floor or as close
+              to the floor as possible.
+          - key: face-type
+            disciplines: [bullseye]
+            text: Target faces are paper NASP® 80 cm FITA faces with 10 scoring rings.
+            src: [B 4.1.3]
+            change: editorial
+            was: Targets faces (paper) will be NASP® 80 cm FITA face with 10 scoring rings.
+          - key: target-line
+            disciplines: [bullseye]
+            text: The target line is about 2 meters (2 yards) in front of the target butts.
+            src: [B 4.1.4]
+            change: editorial
+            was: The target line will be approximately 2 yards or meters from the face of the target butts.
+          - key: shooting-lines
+            disciplines: [bullseye]
+            text: There are two shooting lines, at 10 meters (32 ft 10 in) and 15 meters (49 ft 2 in).
+            src: [B 4.1.5]
+            change: editorial
+            was: There will be 10-meter (32' 10") and 15-meter (49' 2") shooting lines.
+          - key: waiting-line
+            disciplines: [bullseye]
+            text: The waiting line is at least 4 to 5 meters (yards) behind the 15-meter shooting line.
+            src: [B 4.1.6]
+            change: editorial
+            was: The waiting line will be at least 4-5 yards or meters beyond the 15-meter shooting line.
+            note: >-
+              The official Bullseye range layout diagram shows the target line, the 10- and 15-meter shooting
+              lines, the waiting line, Coaches Alley and the spectator area, from the targets back.
+      - key: 3d-range
+        title: 3D range
+        disciplines: [3d]
+        text: A 3D range is set up as follows.
+        src: [3D 4.1]
+        change: restructured
+        why: Groups the 3D-only setup rules (official 4.1.1 to 4.1.6) under one clause.
+        children:
+          - key: lanes-targets
+            disciplines: [3d]
+            text: Each range has 6 shooting lanes and 6 targets, one target per lane.
+            src: [3D 4.1.1]
+            change: editorial
+            was: Each range will have 6 shooting lanes and 6 targets, 1 target per lane.
+          - key: diagonal
+            disciplines: [3d]
+            text: Targets are placed along a diagonal line, from about 10 meters to about 15 meters from the shooting line.
+            src: [3D 4.1.2]
+            change: editorial
+            was: >-
+              Targets will be placed along a diagonal line ranging in distance from approximately 10 meters to 15
+              meters from the shooting line.
+          - key: animals
+            disciplines: [3d]
+            text: >-
+              The 10-meter target is a turkey and the 15-meter target is a stone sheep. Between them, at increasing
+              distances, are a coyote, bear, pronghorn antelope and deer, in that order. Only targets made by
+              Rinehart Targets, available from the NASP® website, may be used.
+            src: [3D 4.1.3]
+            change: editorial
+            was: >-
+              The 10-meter target will be a turkey. The 15-meter target will be a stone sheep. Between 10 meters and
+              15 meters, at increasing distances, there will be a coyote, bear, pronghorn antelope, and deer, in that
+              order. The only targets allowed for NASP® 3D are manufactured by Rinehart Targets and are available
+              for purchase on the NASP® website.
+            note: >-
+              The official NASP® 3D Range Setup diagram, with exact measurements, can be downloaded at
+              naspschools.org. It notes that each target's 10 and 9 rings are parallel to the shooting line.
+          - key: facing
+            disciplines: [3d]
+            text: >-
+              Each target may face right or left so both sides of the target insert (core) can be used. Each range
+              should be set up with its animals facing the opposite direction from the previous range.
+            note: >-
+              This has always been the standard layout at national tournaments. It makes it easier for range
+              officials to swap a target whose core is too damaged to continue, and gives archers a familiar range.
+            src: [3D 5.1]
+            change: restructured
+            was: >-
+              Each target may be facing right or left in order that both sides of the target insert (core) may be
+              used. As seen on the Range Layout diagram on page 8, it is highly recommended to set up each range with
+              the animals facing in the opposite direction of the previous range. This range set up has always been
+              the standard configuration at all national tournaments. By following this recommended range layout,
+              not only will it be easier for range officials to "swap" targets if a core becomes too damaged to
+              continue, but participating archers will find a familiar range layout.
+            why: Moved from the scoring article, where it appeared as an unnumbered paragraph, to range setup.
+          - key: target-line
+            disciplines: [3d]
+            text: The diagonal target line is about 2 meters (2 yards) in front of the targets.
+            src: [3D 4.1.4]
+            change: editorial
+            was: The diagonal target line will be approximately 2 yards or meters from the targets.
+          - key: shooting-line
+            disciplines: [3d]
+            text: >-
+              The shooting line runs parallel to the back wall and is divided into six 5-foot-wide shooting lanes,
+              each for 2 archers.
+            src: [3D 4.1.5]
+            change: editorial
+            was: >-
+              A shooting line, horizontal to the back wall, will be divided into six, 5-foot-wide shooting lanes,
+              each accommodating 2 archers.
+          - key: waiting-line
+            disciplines: [3d]
+            text: The waiting line runs parallel to the shooting line, at least 4 to 5 meters (yards) behind it.
+            src: [3D 4.1.6]
+            change: editorial
+            was: >-
+              The waiting line will be horizontal to the shooting line at least 4-5 yards or meters up-range from
+              the shooting line.
+      - key: coaches-alley
+        text: >-
+          A Coaches Alley is marked between the waiting line and the spectators. Only coaches with the proper
+          wristband or tournament credentials may be in Coaches Alley.
+        src: [B 4.1.7, 3D 4.1.7]
+        change: editorial
+        was: >-
+          A 'Coach's Alley' will be delineated between the waiting line and spectators. Only Coaches with the
+          appropriate wrist band or tournament credentials are permitted in Coach's alley.
+      - key: spectators
+        text: Spectator seating is behind Coaches Alley and the spectator line, as close to the spectator line as possible.
+        src: [B 4.1.8, 3D 4.1.8]
+        change: editorial
+        was: >-
+          Bullseye: Spectator seating will be placed as close as possible behind the spectator line. 3D: Spectator
+          seating will be placed behind the Coaches Alley.
+        why: Combines the two documents' wording, which describe the same layout.
+      - key: lanes
+        title: Shooting lanes
+        text: >-
+          The shooting line is divided into 5-foot-wide lanes, each for 2 archers. Each archer has a 30-inch space,
+          one in the left half of the lane and one in the right half. Each lane is marked at its left and right
+          edges and its center.
+        src: [B 4.1.9, 3D 4.1.9]
+        change: editorial
+        was: >-
+          Shooting lines will support 5-foot-wide shooting lanes accommodating 2 archers per lane, each with a 30"
+          space, one in the left half of the lane, one in the right half of the lane. Each lane will have marks
+          indicating the right and left edges and the center.
+        children:
+          - key: assignment
+            text: >-
+              The shooter's label, at the bottom of the scorecard, shows "Left" or "Right" for the half of the lane
+              each archer is assigned.
+            src: [B 4.1.9.1, 3D 4.1.9.1]
+            change: editorial
+            was: >-
+              The shooter's label will indicate with "Left" or "Right" which half of the 5' wide shooting lane each
+              archer is assigned.
+            children:
+              - key: no-marks
+                text: Placing any item or mark on the floor or target as a reference or aiming point is prohibited.
+                src: [B 4.1.9.1.1, 3D 4.1.9.1.1]
+                change: editorial
+                was: Placement of any items or marks on the floor or target as a reference or aiming point is prohibited.
+              - key: stand-center
+                text: >-
+                  Archers should stand near the center of their assigned 30-inch space, even when no other archer
+                  is on their target.
+                src: [B 4.1.9.1.2, 3D 4.1.9.1.2]
+                change: editorial
+                was: >-
+                  If an archer is assigned to the "left" or the "right" they are expected to stand near the center of
+                  their assigned 30" space, even if they are on a target without another archer.
+          - key: be-ready
+            text: Archers must be at their assigned area, with equipment ready, 15 minutes before their flight time.
+            src: [B 4.1.9.2, 3D 4.1.9.2]
+            change: editorial
+            was: Archers are to be at their assigned area 15 minutes prior to their flight times, with their equipment ready.
+          - key: different-schools
+            text: Archers sharing a lane are from different schools where possible.
+            src: [B 4.1.9.3, 3D 4.1.9.3]
+            change: editorial
+            was: Shooters occupying a lane will be from different schools where possible.
+          - key: coach-moves
+            text: >-
+              Coaches assigned to a group of lanes for their team may move archers within those lanes, but must
+              mark the lane change on the scorecards. Archers may use only the side of the lane (left or right)
+              assigned to their team, and each lane should still have archers from two different schools.
+            src: [B 4.1.9.4, 3D 4.1.9.4]
+            change: editorial
+            was: >-
+              Coaches are assigned to a group of lanes for their team. They can move archers within their assigned
+              lanes if needed. Archers must indicate the lane change on their scorecards. Archers may only occupy
+              the same side (L or R) of the lane that was assigned to the team. Each lane should still have archers
+              from two different schools.
+            why: >-
+              Bullseye says archers mark the lane change; 3D says coaches do. This version says the change must be
+              marked, without assigning who.
+            question: Who marks a lane change on the scorecard, the archer or the coach?
+          - key: solo-shooters
+            disciplines: [3d]
+            text: >-
+              Solo shooters may be combined on a lane where possible, to promote integrity, but this is not
+              required. Solo archers should not be combined if the move would separate either of them from their
+              team.
+            src: [3D 4.1.9.5]
+            change: editorial
+            was: >-
+              Solo shooters may be combined where possible to promote integrity, but it is not required. Solo
+              archers should not be combined if the move separates either of them from their team.
+            question: This appears only in the 3D rules. Should it apply to Bullseye too?
+
+  - key: whistles
+    title: Whistle signals
+    text: The range is run with NASP® whistle commands.
+    src: [B 4.2, 3D 4.2]
+    change: editorial
+    was: 'Whistle Signals: NASP® whistle commands will be used to operate the range.'
+    children:
+      - key: emergency
+        text: Five or more whistles mean emergency.
+        src: [B 4.2.1, 3D 4.2.1]
+        change: editorial
+        was: 5+ whistles for an emergency
+      - key: get-bow
+        text: Two whistles mean "get bow."
+        src: [B 4.2.2, 3D 4.2.2]
+        change: editorial
+        was: 2 whistles to 'get bow.'
+      - key: shoot
+        text: One whistle means "shoot."
+        src: [B 4.2.3, 3D 4.2.3]
+        change: editorial
+        was: 1 whistle to 'shoot'
+      - key: get-arrows
+        text: Three whistles mean "go get arrows."
+        src: [B 4.2.4, 3D 4.2.4]
+        change: editorial
+        was: 3 whistles to 'go get arrows.'
+
+  - key: movement
+    title: Arrow handling and moving about the range
+    text: NASP® safety rules must be followed.
+    src: [B 4.3, 3D 4.3]
+    change: editorial
+    was: 'Arrow Handling and Movement About the Range: NASP® safety rules must be followed.'
+    children:
+      - key: walk
+        text: Archers must walk when moving about the range.
+        src: [B 4.3.1, 3D 4.3.1]
+      - key: bows-on-toes
+        text: >-
+          Before shooting begins, archers must stand with one foot on each side of the shooting line, with the bow
+          resting on their toes ("bows on toes").
+        src: [B 4.3.2, 3D 4.3.2]
+        change: editorial
+        was: Archers must have one foot on each side of the shooting line with 'bows on toes' before shooting begins.
+      - key: straddle
+        text: >-
+          While shooting, the archer must straddle the shooting line, with the foot farther from the target behind
+          the back edge of the line. No part of the shooting line may be covered by the archer's foot.
+        src: [B 4.3.3, 3D 4.3.3]
+        change: editorial
+        was: >-
+          While shooting, the archer must straddle the shooting line with the non-target foot behind the back edge
+          of the shooting line. NO PART of the shooting line will be covered by the archer's foot.
+        question: >-
+          If one foot is behind the back edge of the line and no part of the line may be covered, the other foot
+          must be in front of the front edge. Is that the intent?
+      - key: lane-space
+        title: Staying in your space
+        text: >-
+          On the shooting line, the archer and quiver must stay within the archer's half of the assigned lane. No
+          part of the archer's body or the quiver may cover or cross the lane marks.
+        src: [B 4.3.4, 3D 4.3.4]
+        change: editorial
+        was: >-
+          Shooter and quiver must remain in each archer's half of the assigned lane when on the shooting line. No
+          part of the archers' body or the quiver may cover, or be past, their lane marks.
+        children:
+          - key: crowding
+            text: Crowding across the middle of the lane or into the next lane is unsportsmanlike conduct.
+            src: [B 4.3.4.1, 3D 4.3.4.1]
+            change: editorial
+            was: Crowding across the middle of the lane, or into an adjacent lane, is unsportsmanlike conduct.
+          - key: crowding-defined
+            text: Crowding means any part of the archer's body or equipment extending beyond the archer's assigned 30-inch area.
+            src: [B 4.3.4.2, 3D 4.3.4.2]
+            change: editorial
+            was: >-
+              Crowding is defined as any part of the archer's body or equipment extending past the 30-inch area
+              assigned to the archer.
+          - key: quiver
+            text: >-
+              The tournament-provided arrow quiver must be centered on the shooting line in front of the archer,
+              within the archer's 30-inch area.
+            src: [B 4.3.4.3, 3D 4.3.4.3]
+            change: editorial
+            was: >-
+              The tournament provided arrow quiver must be centered on the shooting line in front of the archer and
+              within 30-inch area assigned to the archer.
+          - key: crowding-penalty
+            text: >-
+              An archer found crowding may have that end's arrows disqualified, or may be disqualified from the
+              tournament, at the range officials' discretion. Coaches must never teach or encourage crowding.
+            src: [B end, 3D 4.3.4.1, 3D end]
+            change: restructured
+            was: >-
+              Lane Crowding will not be tolerated on the NASP® ranges. It not only violates NASP®'s safety and
+              sportsmanship protocols but also violates NASP®'s tournament rules. (See rule 4.3.4.1. Any archer that
+              is found violating this rule will be subject to disqualification of the arrows for that end or
+              complete disqualification of the archer from the NASP® tournament, at the discretion of the NASP®
+              range officials. No NASP® coach should ever teach or encourage this violation of NASP®'s emphasis on
+              sportsmanship and following the tournament rules.
+            why: >-
+              The penalty appeared only in an unnumbered paragraph at the end of each document. It is moved here, to
+              the rule it enforces.
+      - key: pulling
+        title: Scoring and pulling arrows
+        text: >-
+          Both archers may go to the target to score, but only one archer at a time may stay at the target to pull
+          arrows. The other archer must wait safely behind the target line for their turn.
+        src: [B 4.3.5, 3D 4.3.5]
+        change: editorial
+        was: >-
+          While both archers may approach the target when scoring, only one archer may remain at the targets when
+          arrows are pulled. The other archer must be safely behind the target line waiting their turn to pull
+          arrows.
+        children:
+          - key: on-feet
+            text: Archers must stay on their feet (standing or squatting), not on their knees, while scoring and pulling arrows.
+            src: [B 4.3.6, 3D 4.3.6]
+            change: editorial
+            was: Archers must remain on their feet (standing or squatting) and off their knees when scoring and pulling arrows.
+          - key: one-at-a-time
+            text: Arrows are pulled one at a time and each is placed on the floor until all are pulled.
+            src: [B 4.3.7, 3D 4.3.7]
+            change: editorial
+            was: Arrows are to be pulled one at a time, each placed on the floor, until all are pulled.
+          - key: straighten
+            text: >-
+              If the target needs straightening after arrows are pulled, the archer must do it while at the target.
+              Once archers return behind the waiting line, they may not go back downrange until after the next end.
+            src: [B 4.3.8, 3D 4.3.8]
+            change: editorial
+            was: >-
+              If after arrows are pulled and the target needs straightened, it is the archer's responsibility to do
+              so while at the target. Once the archers leave the target, and return behind the waiting line, they
+              are not permitted back down range until after the following end.
+          - key: carrying
+            text: >-
+              When walking with arrows, archers must cover the points with one hand and hold the shafts below the
+              vanes with the other.
+            src: [B 4.3.9, 3D 4.3.9]
+            change: editorial
+            was: >-
+              Arrow points must be covered with one hand and shafts grasped below the vanes with the other hand when
+              walking with arrows.
+
+  - key: shooting
+    title: Order of shooting
+    text: Ends are shot as follows.
+    src: [B 4.4, 3D 4.4]
+    change: editorial
+    was: 'Order of Shooting:'
+    children:
+      - key: safe-direction
+        text: >-
+          The archer must nock, pre-draw, draw and aim so the arrow points safely toward the target the whole time:
+          below the top of the backstop curtain and away from the floor.
+        src: [B 4.4.1, 3D 4.4.1]
+        change: editorial
+        was: >-
+          The archer must nock, pre-draw, draw and aim in a manner that keeps the arrow pointed safely towards the
+          target throughout the process. (Below the top of the backstop curtain, and away from the floor).
+      - key: nocking
+        text: Archers must raise the bow from their toe and keep it vertical while nocking.
+        src: [B 4.4.2, 3D 4.4.2]
+        change: editorial
+        was: Archers must raise the bow from their toe and keep the bow vertical while nocking.
+      - key: bullseye-ends
+        title: Bullseye ends
+        disciplines: [bullseye]
+        text: >-
+          At 10 meters, archers shoot one 5-arrow practice end and then 3 scoring ends of 5 arrows. They then do the
+          same at 15 meters.
+        src: [B 4.4.3, B 4.4.4]
+        change: editorial
+        was: >-
+          4.4.3. Archers will shoot one practice end of 5 arrows and 3 scoring ends of 5 arrows at 10 meters. 4.4.4.
+          Archers will shoot one practice end of 5 arrows and 3 scoring ends of 5 arrows at 15 meters.
+      - key: 3d-ends
+        title: 3D ends
+        disciplines: [3d]
+        text: >-
+          Archers shoot one 5-arrow practice end at the target in their own lane, then the first scoring end of 5
+          arrows at that same target.
+        src: [3D 4.4.3]
+        change: editorial
+        was: >-
+          Archers will shoot one practice end of 5 arrows at the target placed in their shooting lane, then shoot
+          the first scored end of 5 arrows at this same starting target.
+        children:
+          - key: rotate
+            disciplines: [3d]
+            text: >-
+              After shooting and scoring each end, archers move the scoreboard one target to the right, to the
+              target line of the next target, and move their arrows to the next lane's quivers.
+            src: [3D 4.4.4]
+            change: editorial
+            was: >-
+              After shooting and scoring an end of 5 arrows, archers will move the scoreboard from left to right,
+              to the target line at the next target and move their arrows to the next lane's quivers.
+          - key: wrap-around
+            disciplines: [3d]
+            text: >-
+              An archer who reaches the right end of the range before shooting all 6 targets moves to the left end
+              of the same 6-target range and continues moving right until the flight ends.
+            src: [3D 4.4.4.1]
+            change: editorial
+            was: >-
+              When the archer comes to the right end of the range and has not yet shot all 6 targets, the archer
+              will move to the opposite end of their 6-target range and continue shooting and moving to the right
+              until the flight concludes.
+      - key: time-limit
+        text: Archers have 2 minutes to shoot each 5-arrow end.
+        src: [B 4.4.5, 3D 4.4.5]
+        change: editorial
+        was: Archers will have 2 minutes to shoot each 5-arrow end.
+      - key: dropped
+        text: A dropped arrow is left on the floor, and a range official replaces it.
+        src: [B 4.4.5, 3D 4.4.6]
+        change: correction
+        was: Dropped arrows will be left on the floor and replaced by a range official.
+        why: The Bullseye document numbers this rule 4.4.5, the same number as the 2-minute rule before it.
+      - key: bounce-out
+        title: Bounce-outs
+        text: >-
+          An arrow that bounces out may be shot again when range officials direct. In Bullseye, this includes an
+          arrow that fails to stick in the scoring area of the target face.
+        src: [B 4.4.6, 3D 4.4.7]
+        change: editorial
+        was: >-
+          Bullseye: An arrow that bounces out or fails to stick in the scoring area of the target face may be shot
+          again as instructed by range officials. Except for practice ends. 3D: An arrow that bounces off the target
+          may be shot again as instructed by range officials.
+        children:
+          - key: 3d-definition
+            disciplines: [3d]
+            text: >-
+              In 3D, a bounce-out is an arrow that hits the target and falls straight down or bounces back toward the
+              archers. An arrow that glances off the target is not a bounce-out.
+            src: [3D 4.4.7]
+            change: editorial
+            was: >-
+              A bounce out is an arrow that hits the target and falls straight down or bounces back toward the
+              archers. An arrow that glances off the target is NOT considered a bounce out.
+          - key: scoring-ends-only
+            text: Replacement arrows are given only for bounce-outs on scoring ends. Practice bounce-outs remain as shot.
+            src: [B 4.4.7, 3D 4.4.8]
+            change: editorial
+            was: Replacement arrows will only be provided for bounce outs on scoring ends. Practice bounce outs will remain as shot.
+          - key: falls-out-later
+            disciplines: [3d]
+            text: >-
+              If a scorable arrow falls out of the target after the archer has returned to the waiting area, it is a
+              bounce-out and a replacement arrow is given. The archer must tell a lane official immediately, before
+              returning to the shooting line.
+            src: [3D 4.4.14]
+            change: editorial
+            was: >-
+              If, after returning to the waiting area, an archer's scorable arrow falls out of the target, it is a
+              bounce out and a replacement arrow will be given. An archer is to notify a lane official immediately
+              and prior to returning to the shooting line.
+            question: >-
+              This appears only in the 3D rules. Bullseye [[scoring.bounce-situations.falls-out]] covers arrows that
+              fall out while shooting continues. Should this rule apply to Bullseye too?
+      - key: crossed-line
+        text: An arrow that crosses the target line counts as a shot arrow.
+        src: [B 4.4.8, 3D 4.4.9]
+        change: editorial
+        was: An arrow that crosses the target line is considered a shot arrow.
+      - key: insufficient-draw
+        text: >-
+          An archer whose draw weight and draw length are not enough to perform on par with other archers in the
+          tournament may be removed. Arrows that fail to reach or stick in the target are a sign of this.
+        src: [B 4.4.9, 3D 4.4.10]
+        change: editorial
+        was: >-
+          If the archer's draw weight and draw length are not sufficient to perform on par with other archers in the
+          tournament, the archer may be removed. Shot arrows that fail to reach or stick in the target butts are
+          symptomatic of insufficient performance.
+      - key: leave-line
+        text: >-
+          After shooting their last arrow, archers must immediately leave the shooting line, rack their bow, and
+          return behind the waiting line.
+        note: This is a NASP®-specific range management protocol.
+        src: [B 4.4.10, 3D 4.4.11]
+        change: editorial
+        was: >-
+          After shooting the last arrow, the archer must immediately leave the shooting line, rack the bow, and
+          return behind the waiting line. This is NASP®-specific range management protocol.
+      - key: unshot-arrows
+        text: >-
+          If an archer returns behind the waiting line without shooting all 5 arrows, each unshot arrow scores zero.
+        src: [B 4.4.11, 3D 4.4.12]
+        change: editorial
+        was: >-
+          If an archer fails to shoot all 5 arrows, and returns behind the waiting line, the remaining arrows will be
+          scored as zeros.
+      - key: malfunction
+        text: >-
+          If equipment malfunctions while an arrow is shot (for example, a lost vane, damaged nock, or damaged or
+          failed arrow rest) but the arrow crosses the target line and does not bounce off the target, it counts as
+          a shot arrow.
+        src: [B 4.4.12, 3D 4.4.13]
+        change: editorial
+        was: >-
+          If an archer experiences an equipment malfunction during the shooting process, such as a lost vane,
+          damaged nock, damaged arrow rest or failure, yet the arrow makes it to the target line and doesn't bounce
+          off of the target, it is a shot arrow.
+      - key: delay
+        text: >-
+          After a delay in shooting of more than 10 minutes, the tournament director may allow archers to shoot 5
+          practice arrows before scoring resumes (in 3D, at the target they are on). Examples of delays include a
+          power outage, fire alarm or medical emergency, and outdoors, weather such as heavy rain or lightning.
+        src: [B 4.4.13, 3D 4.4.15]
+        change: editorial
+        was: >-
+          If during a tournament there is a delay in the shooting that exceeds 10 minutes, the tournament director
+          has the discretion to allow the archers to shoot 5 practice arrows prior to restarting the scoring ends.
+          Examples of a delay could be but are not limited to power outage, fire alarm or a medical emergency.
+
+  - key: coaching
+    title: Coaching
+    text: Coaches follow these rules during flights.
+    src: [B 4.5, 3D 4.5]
+    change: editorial
+    was: 'Coaching:'
+    children:
+      - key: coach-limit
+        text: >-
+          A team may have up to 3 coaches in Coaches Alley during a flight. A group of individual archers may have 1
+          coach.
+        src: [B 4.5.1, 3D 4.5.1]
+        change: editorial
+        was: >-
+          A team is limited to 3 coaches in Coaches Alley during the flight. Individual groups may have 1 coach in
+          Coaches Alley.
+        children:
+          - key: credentials
+            text: >-
+              Every coach in Coaches Alley must have a coach's wristband or tournament credentials identifying them
+              as that team's NASP® coach.
+            src: [B 4.5.1.1, 3D 4.5.1.1]
+            change: editorial
+            was: >-
+              Any coach in Coaches Alley must have a coach's wrist band or tournament credentials identifying them as
+              the appropriate NASP® coach.
+          - key: extra-wristband
+            disciplines: [3d]
+            text: When a school's individual or team groups are split up, the school may request one additional coach's wristband.
+            src: [3D 4.5.1.2]
+            change: editorial
+            was: >-
+              In instances where individual or team groups are split or separated, schools may request one
+              additional coach's wristband.
+            question: This appears only in the 3D rules. Should it apply to Bullseye too?
+          - key: coach-available
+            text: >-
+              At least one coach must be immediately available near the team's lanes while the team is shooting.
+              Coaches must show positive sportsmanship in Coaches Alley.
+            src: [B 4.5.1.2, 3D 4.5.1.3]
+            change: editorial
+            was: >-
+              At least one coach must be immediately available and located with his or her team lanes while the
+              team is shooting in case they are needed. Coaches must display positive sportsmanship while in this
+              alley.
+          - key: seated
+            disciplines: [3d]
+            text: Coaches should stay seated as much as possible so they do not block spectators' view.
+            src: [3D 4.5.4]
+            change: editorial
+            was: We encourage coaches to be seated as much as possible to prevent blocking the view of spectators in the audience.
+      - key: advocates
+        text: >-
+          With range officials' prior approval, a coach or approved advocate may stand with an archer who needs
+          assistance on the shooting line, if they do so safely and without distracting other archers.
+        src: [B 4.5.2, 3D 4.5.2]
+        change: editorial
+        was: >-
+          Coaches or advocates of archers needing assistance may be allowed (with prior approval of range officials)
+          to stand with the archer on the shooting line. However, they must do so safely and without distracting the
+          other archers.
+      - key: no-coaching-on-line
+        text: >-
+          Coaches may not coach or communicate with their archers while the archers are on the shooting line, only
+          when they are behind the waiting line.
+        src: [B 4.5.3, 3D 4.5.3]
+        change: editorial
+        was: >-
+          Coaches must withhold coaching and communication with their archer while the archer is on the shooting
+          line. Such communication may only take place when the archer is behind the waiting line.

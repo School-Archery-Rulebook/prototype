@@ -9,7 +9,7 @@ const CONTENT = path.join(ROOT, 'content');
 
 export const DISCIPLINES = ['bullseye', '3d'];
 export const CHANGE_TYPES = ['none', 'editorial', 'restructured', 'correction', 'proposed'];
-export const OVERLAY_TYPES = ['add', 'amend', 'omit'];
+export const OVERLAY_TYPES = ['add', 'amend', 'omit', 'flag'];
 
 const readYaml = (file) => {
 	try {
@@ -211,6 +211,11 @@ function applyOverlays(articles, state, ctx) {
 			node.amendments = node.amendments ?? [];
 			node.amendments.push({ ...base, text: o.text, tightens: !!o.tightens, mode: o.mode ?? 'replace' });
 			applied.push({ ...base, target: node, text: o.text });
+		} else if (o.type === 'flag') {
+			if (!o.text) fail(errors, `${where}: a flag needs text describing the difference`);
+			if (!o.question) fail(errors, `${where}: a flag needs a question`);
+			(hit.node.flags = hit.node.flags ?? []).push({ ...base, text: o.text });
+			applied.push({ ...base, target: hit.node, text: o.text });
 		} else if (o.type === 'omit') {
 			hit.node.omitted = { ...base, text: o.text ?? null };
 			applied.push({ ...base, target: hit.node, text: o.text ?? null });
@@ -275,6 +280,7 @@ function checkRefs(index, articles, interpretations, errors, label) {
 			check(n.text, n.id);
 			check(n.note, n.id);
 			check(n.why, n.id);
+			check(n.question, n.id);
 			for (const am of n.amendments ?? []) check(am.text, `${n.id} (amendment)`);
 		}
 	}
@@ -331,6 +337,9 @@ export function buildBook(scope = 'national') {
 		}
 	}
 	checkRefs(index, articles, interpretations, errors, scope);
+	if (scope === 'national')
+		for (const t of loadGlossary())
+			for (const r of t.rules ?? []) if (!index.has(r)) fail(errors, `glossary: "${t.term}" cites missing rule ${r}`);
 
 	const book = { scope, state, articles, index, applied, interpretations, errors, sources };
 	cache.set(scope, book);

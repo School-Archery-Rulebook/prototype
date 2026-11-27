@@ -1,0 +1,75 @@
+# Defined terms. Definitions come from the official documents where they define a term; otherwise they describe
+# how the documents use it. Terms the documents use without defining are marked "undefined" and listed as questions.
+
+- term: Academic Archer
+  definition: A student registered by their teacher as meeting NASP®'s academic criteria. Academic Archers are eligible for academic awards and scholarships.
+  rules: [awards.academic-team]
+- term: Advocate (approved advocate)
+  definition: A person approved in advance to assist an archer who needs help, for example at the shooting line.
+  rules: [competitive-format.coaching.advocates]
+- term: BAI (Basic Archery Instructor)
+  definition: A person certified by NASP® through its Basic Archery Instructor course to teach NASP® and to coach and register archers.
+  rules: [participation.active-school.certified-coach]
+- term: Bounce-out
+  definition: An arrow that hits the target and does not stay in it. In 3D, an arrow that falls straight down or bounces back toward the archers; an arrow that glances off is not a bounce-out. A bounce-out on a scoring end may be reshot.
+  rules: [competitive-format.shooting.bounce-out]
+- term: Coaches Alley
+  definition: The marked area between the waiting line and the spectators where credentialed coaches stand during a flight.
+  rules: [competitive-format.range-setup.coaches-alley]
+- term: Division
+  definition: One of the three grade groups teams compete in, Elementary (grades 4–5), Middle (6–8) and High School (9–12).
+  rules: [participation.divisions]
+- term: End
+  definition: A round of 5 arrows shot by each archer, followed by scoring. A practice end is not scored.
+  rules: [competitive-format.shooting]
+- term: Flight
+  definition: One scheduled session in which a group of archers shoots all of their ends. Used throughout the documents but not defined.
+- term: Genesis™ bow
+  definition: The only bow approved for NASP® programs and tournaments, in its standard model. The Genesis Mini, Pro and Gen-X are not allowed.
+  rules: [equipment.bows]
+- term: Lane
+  definition: A 5-foot-wide section of the shooting line shared by two archers, each assigned the left or right 30-inch half.
+  rules: [competitive-format.range-setup.lanes]
+- term: Lane official, range official
+  definition: Adults who run and officiate the range. The documents use both terms, and also "tournament officials" and "NASP® officials," without defining how they differ (see Open questions).
+- term: Lead Official
+  definition: In Kentucky state qualifying tournaments, the BAI range official who makes final scoring calls.
+- term: Nock locator
+  definition: A small tied-on or heat-shrink marker on the bowstring showing where the arrow's nock goes.
+  rules: [equipment.bows.nock-locators]
+- term: NASP® Portal App
+  definition: NASP®'s mobile app, which can be used to enter scores at the target instead of paper scorecards. Kentucky's rules call it the "APP."
+- term: Robin Hood
+  definition: An arrow that sticks in the back of another arrow's shaft. It scores the value of the arrow it is in.
+  rules: [scoring.bounce-situations.robin-hood]
+- term: School Manager
+  definition: The page on nasptournaments.org where coaches manage their school, acknowledge in-school requirements and request small-school combinations.
+  rules: [participation.in-school.acknowledgment]
+- term: Shoot-off
+  definition: Extra shooting to break a tie for overall champion or runner-up, or a team tie.
+  rules: [ties]
+- term: Shooting line
+  definition: The line archers straddle while shooting. Bullseye ranges have lines at 10 and 15 meters; 3D ranges have one.
+- term: Sight window
+  definition: The cut-out part of the bow's riser above the grip, where the arrow passes. It must be free of sight marks.
+  rules: [equipment.bows.sight-marks]
+- term: Small school rule
+  definition: The rule letting a division with fewer than 150 students enrolled add students from other divisions or one nearby school.
+  rules: [participation.small-school]
+- term: Shoot up
+  definition: To compete on a higher division's team under the small school rule.
+  rules: [participation.small-school.shooting-up]
+- term: State qualifying tournament
+  definition: A state-approved tournament where teams and archers earn the scores needed to register for their state tournament.
+- term: Target line
+  definition: The line about 2 meters in front of the targets. Archers wait behind it while another archer pulls arrows, and the scoreboard sits on it.
+- term: Target Zone card
+  definition: A card an archer may wear (attached to the archer, off the floor). The documents do not describe it further.
+  rules: [equipment.accessories.target-zone-cards]
+- term: Tier
+  definition: A registration group that sets the order in which teams choose flights at a qualifying event.
+- term: Waiting line
+  definition: The line behind the shooting line where archers wait when not shooting or scoring.
+- term: Whistle commands
+  definition: Two whistles, get bow; one whistle, shoot; three whistles, go get arrows; five or more, emergency.
+  rules: [competitive-format.whistles]

@@ -1,0 +1,42 @@
+number: 9
+key: protests
+title: Protests
+summary: How and when a coach may protest a score or equipment ruling.
+rules:
+  - key: scoring-area
+    text: Coaches may visit the scoring area after each flight ends.
+    src: [B 9.1, 3D 9.1]
+    change: editorial
+    was: Coaches may visit the scoring area following the conclusion of each flight.
+  - key: who
+    text: Only the officially registered coach of the team or individual may file a protest.
+    src: [B 9.2, 3D 9.2]
+    change: editorial
+    was: Only the officially registered coach of the team or individual may register a protest.
+  - key: deadline
+    text: The scoring area team leader must receive the protest before the awards ceremony begins.
+    src: [B 9.3, 3D 9.3]
+    change: editorial
+    was: The scoring area team leader must receive any protest prior to the start of the awards ceremony.
+  - key: subjects
+    text: A protest may concern an archer's or team's score, or whether equipment complies with the rules.
+    src: [B 9.4, 3D 9.4]
+    change: editorial
+    was: Protests may concern an archer or team score or equipment compliance.
+  - key: no-video
+    text: Video and photographs are not considered in a protest.
+    src: [B 9.5, 3D 9.5]
+    change: editorial
+    was: Video or other photographic evidence regarding the protest will not be considered.
+  - key: clarifications
+    text: >-
+      Requests for rule clarification and suggestions may be sent to NASP® through the Contact page at
+      naspschools.org (Bullseye) or to the NASP® 3D Director (3D).
+    src: [B 9.6, 3D 9.6]
+    change: editorial
+    was: >-
+      Bullseye: Rule clarification or suggestions may be provided by going to "Contact" at: [address missing]. 3D: For
+      NASP® 3D rules clarification or suggestions please contact joel.zimmer@naspschools.org
+    why: >-
+      The national Bullseye document ends this rule without the address (Kentucky's copy completes it with
+      www.naspschools.org). Contact details are kept general here; they belong on a contact page, not in a rule.

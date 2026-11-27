@@ -4,6 +4,7 @@
 #             mode: append  — national text stays; Kentucky's requirement is added to it
 #             mode: replace — Kentucky's text takes the place of the national text
 #   omit  — a national rule Kentucky does not use; its number stays reserved
+#   flag  — Kentucky's text differs in a way that does not clearly add or tighten anything; recorded as a question
 # "was" holds the official KENTUCKY: wording. "marked: false" flags a difference the source document
 # does not label with KENTUCKY:.
 
@@ -105,12 +106,10 @@
   change: editorial
 
 - target: equipment.arrows.marking
-  type: amend
-  mode: append
-  tightens: true
+  type: flag
   disciplines: [bullseye]
   marked: false
-  text: Kentucky describes an arrow wrap as an "approved" plastic sleeve.
+  text: Kentucky's Bullseye rules describe an arrow wrap as an "approved" plastic sleeve.
   src: [KYB 3.4.7]
   was: >-
     *An arrow wrap is a small piece of unweighted self-adhesive vinyl that is wrapped around the rear of the
@@ -145,3 +144,323 @@
     Kentucky's Bullseye accessories list leaves out the national Target Zone card rule (national Bullseye
     3.5.6) without a KENTUCKY: label, which renumbers every accessory rule after it.
   question: Are Target Zone cards prohibited on Kentucky Bullseye ranges, or was the rule left out by mistake?
+
+# ------------------------------------------------------------------ Article 0, Purpose and Authority
+
+- target: authority.scope.state-programs
+  type: add
+  key: kentucky-standard
+  title: Kentucky's standard
+  text: >-
+    Kentucky NASP® rules and protocols for all Kentucky NASP® tournaments and events are set by the expectations of
+    the Kentucky Department of Fish and Wildlife Resources and may be stricter than national rules. Every Kentucky
+    NASP® school, and every Kentucky BAI associated with it, must follow all safety protocols taught in NASP® BAI
+    training, especially for setting up and running a safe range.
+  src: [KYPQB intro, KYPQ3D intro]
+  was: >-
+    KENTUCKY: KyNASP® rules and protocols for all KyNASP® tournaments/events are set by expectations from The
+    Kentucky Department of Fish and Wildlife Resources and may be stricter than National NASP® rules and protocols.
+    Any Kentucky NASP® school and Kentucky BAI associated with the school must follow ALL safety protocols outlined
+    in the NASP® BAI training, particularly those pertaining to safe archery range setup and running of the range.
+  change: editorial
+
+- target: authority.scope.state-programs
+  type: add
+  key: unsafe-practices
+  title: Unsafe practices
+  text: >-
+    A school that uses unsafe practices during lessons, practices or school-hosted tournaments loses its hosting
+    privileges for at least two years, and all BAIs with the school may be removed from the NASP® program. Unsafe
+    practices include anyone being downrange while archers are shooting, waiting and spectator lines that are missing
+    or not enforced, and spectators lacking a safe way into and out of seating and the range area.
+  src: [KYPQB intro, KYPQ3D intro]
+  was: >-
+    The use of unsafe practices during school lessons, practices, or school hosted tournaments will result in the
+    loss of hosting privileges for a minimum of two years and may result in all BAI with the school(s) being removed
+    from the NASP® program. This includes but is not limited to individuals downrange while archers are shooting,
+    waiting and "spectator" lines not present/enforced, spectator safe entrance to/from seating and exit to/from the
+    range.
+  change: editorial
+
+# ------------------------------------------------------------------ Article 1, Participation and Eligibility
+
+- target: participation.active-school.certified-coach
+  type: amend
+  mode: append
+  tightens: true
+  text: >-
+    Every coach and volunteer who teaches or supervises archery in the NASP® program must be a certified NASP® BAI.
+  src: [KYPQB 1.1.2, KYPQ3D 1.1.2]
+  was: >-
+    KENTUCKY: all coaches and volunteers working with the NASP® program (teaching or supervising archery) must be
+    NASP® BAI certified.
+  change: editorial
+
+- target: participation.active-school
+  type: add
+  key: bai-reporting
+  title: Kentucky BAI requirements
+  text: >-
+    To keep their certification active, Kentucky BAIs must teach archers for at least 10 hours each year and report
+    annually at naspbai.org. A BAI must report for every school they associate with for tournament registration.
+  src: [KYPQB 1.10]
+  was: >-
+    ***Kentucky Basic Archery Instructors (BAI): • Must instruct archers at a minimum of 10 hours and report annually
+    at naspbai.org to keep their certification active. • Must report for all schools they associate themselves with
+    for tournament registration.
+  why: >-
+    This block appears in Kentucky's Bullseye participation rules only. BAI certification is not specific to a
+    discipline, so it is applied to both.
+  question: Confirm that the Kentucky BAI requirements apply to 3D as well as Bullseye.
+  change: editorial
+
+- target: participation.in-school.acknowledgment
+  type: add
+  key: broken-commitment
+  text: >-
+    If a school fails to meet the commitment once acknowledged, the BAI's certification may be terminated and the
+    team may be ineligible to compete the next year.
+  src: [KYPQB 1.2.9, KYPQ3D 1.2.9]
+  was: >-
+    KENTUCKY: failure to meet the commitment once acknowledged may result in the termination of the BAI and the team's
+    ineligibility to compete the next year.
+  change: editorial
+
+- target: participation.in-school.distance-learning
+  type: add
+  key: online-programs
+  text: >-
+    Students of an online school are ineligible unless the online program gives them the required NASP® lessons
+    described in [[participation.active-school]] and [[participation.in-school]]. A student enrolled in online
+    education through their NASP® school is ineligible if that school does not allow online students to take part
+    in school sports.
+  src: [KYPQB intro, KYPQ3D intro]
+  was: >-
+    KENTUCKY: if the on-line program doesn't offer members of the school an opportunity to receive the required
+    NASP® lessons as stated in 1.1 and 1.2 to be a NASP® school, members of the on-line school are ineligible for
+    competition. If the student is enrolled in online education through their NASP® school and the school does not
+    allow online education students to participate in school sports, the student is ineligible.
+  change: editorial
+
+- target: participation.homeschool.become-program
+  type: add
+  key: kentucky-homeschool
+  text: >-
+    A homeschool that meets [[participation.active-school]] and [[participation.in-school]] and wants to take part in
+    Kentucky NASP® must contact the Kentucky NASP® State Coordinator and be ready to provide a copy of the letter of
+    intent to homeschool it sent to the local superintendent's office, as proof of homeschool status.
+  note: Contact details for the State Coordinator are at fw.ky.gov/nasp.
+  src: [KYPQB 1.4.1, KYPQ3D 1.4.1]
+  was: >-
+    KENTUCKY: Homeschools meeting the requirements of sections 1.1 and 1.2 wishing to participate in KyNASP® need to
+    contact the Kentucky NASP® State Coordinator at [email address]. Be prepared to submit a copy of their "letter of
+    intent to homeschool" that was sent to their local Superintendent's office as verification of their homeschool
+    status.
+  change: editorial
+
+- target: participation.small-school
+  type: add
+  key: combine-divisions-first
+  text: >-
+    A small school with more than one division must first combine its own divisions, until their enrollment reaches
+    150, to form a single team. A school with only one division may combine with one other small school to form a
+    single team.
+  src: [KYPQB 1.9, KYPQ3D 1.9]
+  was: >-
+    KENTUCKY: Small schools with multiple divisions will first combine divisions until enrollment of 150 is reached to
+    create a single 12 to 24 member team. If they are a single division school, two small schools may combine to create
+    a single 12 to 24 member team.
+  why: >-
+    Kentucky's text says "12 to 24 member team" in both its Bullseye and 3D documents, but national 3D teams have 6 to
+    24 members. This version refers to team size by rule instead.
+  question: In 3D, does a combined Kentucky small-school team have 6 to 24 members, as nationally, or 12 to 24?
+  change: editorial
+
+- target: participation.small-school.larger-partner
+  type: amend
+  mode: append
+  tightens: true
+  text: No more than two schools may combine.
+  src: [KYPQB 1.9.2, KYPQ3D 1.9.2]
+  was: 'KENTUCKY: Only two small schools may combine.'
+  change: editorial
+  question: >-
+    Kentucky says "only two small schools may combine," but the national rule lets a small school add students from a
+    larger school. May a Kentucky small school still combine with a school of 150 or more?
+
+- target: participation.ineligibility.disqualified
+  type: amend
+  mode: append
+  tightens: true
+  marked: false
+  text: This includes disqualification at a state qualifying tournament.
+  src: [KYPQB 1.10.2]
+  was: >-
+    If a student archer is disqualified for any reason at a provincial, state, or regional/state qualifying tournament,
+    the student is ineligible [...]
+  why: >-
+    Kentucky's text adds "state qualifying" without a KENTUCKY: label.
+  change: editorial
+
+# ------------------------------------------------------------------ Article 4, Competitive Format
+
+- target: competitive-format.shooting.time-limit
+  type: add
+  key: enforcement
+  title: Enforcing the time limit
+  text: >-
+    Coaches, archers and parents are responsible for knowing this rule. If an archer takes too long, a lane official
+    asks the coach to remind the archer. If it continues, the announcer may call "2 minutes" at the 2-minute mark, and
+    if the same archers are still shooting, may stop shooting with emergency whistles at 2 minutes 10 seconds. Arrows
+    not shot score zero, and repeated non-compliance may lead to disqualification. This does not apply to archers
+    waiting for replacement arrows.
+  src: [KYB 4.4.5, KY3D 4.4.5]
+  was: >-
+    KENTUCKY: Coaches/Archers/Parents are responsible for following and understanding the rules. If an archer is taking
+    too much time, the coach should be instructed by a lane official to remind their archer of the rule. If the rule
+    continues to be violated, an announcer may announce "2 minutes" at the 2 minute mark. If the same archer(s) continue
+    to shoot past the 2 minute mark, the announcer may blow emergency whistles to stop shooting at 2:10. All arrows not
+    shot will be scored as zeros. (non-compliance to the rule may cause disqualification of the archer). This does not
+    apply to archers needing replacement arrows.
+  change: editorial
+
+- target: competitive-format.shooting.bounce-out
+  type: add
+  key: replacement-limit
+  title: Replacement limit
+  text: >-
+    Unless there is an equipment problem, each arrow in an end may be replaced twice. If the third shot of that arrow
+    also bounces out, it scores zero and the archer moves on to the next arrow. Repeated bounce-outs may mean the
+    archer's draw weight and length are not enough (see [[competitive-format.shooting.insufficient-draw]]).
+  src: [KYB 4.4.7, KY3D 4.4.7]
+  was: >-
+    KENTUCKY: If an arrow continues to bounce out, the archer's draw weight and draw length may not be sufficient to
+    perform on par with the other archers. (rule 4.4.9) Unless there is an equipment issue, each arrow of the end
+    bouncing out can be replaced twice. If the arrow's third bounce out still does not stick, it will be scored zero
+    points and the archer will start shooting the next arrow in their end of arrows.
+  change: editorial
+
+- target: competitive-format.coaching.coach-limit
+  type: add
+  key: spread-out
+  text: >-
+    Coaches should spread out among their archers in Coaches Alley (or in the waiting area, if Coaches Alley is not
+    marked) and stay seated as much as possible so they do not block spectators' view.
+  src: [KYB 4.5.1, KY3D 4.5.1]
+  was: >-
+    KENTUCKY: coaches should be spread out in the coach's alley (or waiting area if coach's alley isn't marked) among
+    their archers and seated as much as possible to prevent blocking the view of spectators.
+  change: editorial
+
+# ------------------------------------------------------------------ Article 5, Scoring
+
+- target: scoring.target-changes.worn-face
+  type: add
+  key: overlay-face
+  disciplines: [bullseye]
+  text: >-
+    A replacement face is placed on top of the old one, aligned with it, unless both archers ask for the old face to
+    be removed.
+  src: [KYB 5.3.4]
+  was: >-
+    KENTUCKY: If changed, the new target face will be placed on top of the old, aligning the two unless both archers
+    request the old face to be removed.
+  change: editorial
+
+- target: scoring.scorecards
+  type: add
+  key: app-scoring
+  text: >-
+    When the scoring app is used, scorecards do not need to be scannable, and a practice scorecard is enough. Archers
+    should still practice with scannable scorecards to be ready for the state tournament.
+  src: [KYB 5.4, KY3D 5.4]
+  was: >-
+    KENTUCKY: If the scoring APP is to be used, the scorecard does not need to be scannable. A practice scorecard will
+    be sufficient. Even when using the APP it is best to practice with a scorecard to be prepared for the state
+    tournament.
+  change: editorial
+
+- target: scoring.protocol.erasers
+  type: amend
+  mode: append
+  tightens: true
+  text: >-
+    If a score is disputed because of an erasure the lane official did not record on the back of the scorecard, the
+    lower score is used.
+  src: [KYB 5.6.4, KY3D 5.6.5]
+  was: >-
+    KENTUCKY: If there is a discrepancy due to an erasure without lane official documentation on the back, the lower
+    score will be used.
+  change: editorial
+
+- target: scoring.protocol.erasers
+  type: amend
+  mode: append
+  tightens: true
+  disciplines: [bullseye]
+  marked: false
+  text: The lane official signs the record of the erasure with a first or last name.
+  src: [KYB 5.6.4]
+  was: >-
+    The lane official should document such action on the back of the scorecard along with a first or last name
+    signature.
+  why: >-
+    Kentucky's Bullseye text adds the signature without a KENTUCKY: label; its 3D text does not.
+  change: editorial
+
+- target: scoring.collect-cards
+  type: add
+  key: keep-with-app
+  text: >-
+    When the scoring app is used at a state qualifying tournament, the scorecards must be kept in case of a
+    discrepancy.
+  note: >-
+    Using scorecards alongside the app gives students the scoring practice they need for state and national
+    tournaments, and lets the adults running the app enter scores from the cards later if needed.
+  src: [KYB 5.9, KY3D 5.9]
+  was: >-
+    KENTUCKY: If APP scoring is used at a state qualifying tournament, the scorecards must be kept in case of a
+    discrepancy. Using scorecards in addition to the APP gives the students the practice scoring they will need at
+    state and nationals. It also gives the APP scoring adults the opportunity to use the scorecards to enter scores
+    later if needed.
+  change: editorial
+
+# ------------------------------------------------------------------ Article 6, Tie-Breakers
+
+- target: ties.individual.timing
+  type: flag
+  marked: false
+  text: >-
+    Kentucky's rule on when shoot-offs happen mentions only ties for overall champion, not runner-up, although its
+    previous rule still includes runner-up ties.
+  src: [KYB 6.1.3, KY3D 6.1.3]
+  was: >-
+    Overall female and male individual ties will be broken with a shoot-off that will take place prior to the awards
+    ceremony.
+  question: Do Kentucky tournaments hold shoot-offs for overall runner-up ties?
+
+# ------------------------------------------------------------------ Article 8, Sportsmanship
+
+- target: sportsmanship
+  type: add
+  key: kentucky-conduct
+  title: Kentucky conduct expectations
+  text: >-
+    All coaches, archers and parents must read the rules and protocol document. Arguing with NASP® officials or
+    tournament directors is unsportsmanlike conduct and may lead to removal from the event. A coach who behaves
+    unsportsmanlike may have their BAI certification terminated and will be reported to their school district. Coaches
+    must hold their archers to a high standard of behavior. An archer's unsportsmanlike conduct may lead to
+    disqualification and removal from upcoming events, including state and national tournaments. Inappropriate student
+    behavior at school-hosted events is addressed with the host administrator, the student's school coach, principal
+    and district superintendent.
+  src: [KYB 8, KY3D 8]
+  was: >-
+    KENTUCKY: all coaches, archers, and parents are required to read the rules and protocol document. Arguing with
+    NASP® officials/tournament directors is an act of unsportsmanlike conduct and could result in being removed from
+    the event. Coaches exhibiting unsportsmanlike conduct may have their BAI certification terminated and will be
+    reported to their respective school district. All coaches are expected to hold their archers to a high standard of
+    behavior. Inappropriate behavior from archers on the range will not be tolerated. Unsportsmanlike conduct from
+    archers may result in the archer being disqualified and removed from participation in upcoming events including
+    state and national. Inappropriate behavior from students at school hosted events should be addressed with the host
+    admin., students school coach, school Principal and school district Superintendent.
+  change: editorial

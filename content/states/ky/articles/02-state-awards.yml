@@ -1,0 +1,96 @@
+number: 2
+key: ky-state-awards
+title: Kentucky State Tournament Awards
+summary: Team and individual awards and scholarships at the Kentucky NASP® state tournaments.
+rules:
+  - key: team-awards
+    text: The 1st, 2nd and 3rd place teams in each of the 3 divisions receive a team trophy or plaque.
+    src: [KYPQB 4.1, KYPQ3D 4.1]
+    change: editorial
+    was: One team trophy or plaque will be awarded to the 1st, 2nd, and 3rd place teams in each of 3 divisions.
+  - key: team-medals
+    text: Members of each 1st- to 3rd-place team, and up to 6 of its coaches, also receive medals.
+    src: [KYPQB 4.2, KYPQ3D 4.2]
+    change: editorial
+    was: Each 1st through 3rd place team's members + up to 6 coaches will also receive a medal.
+  - key: individual-medals
+    text: >-
+      The 1st- to 5th-place male and female individual archers in the elementary, middle and high school divisions
+      receive medals. Archers tied for 1st to 5th place receive duplicate awards.
+    src: [KYPQB 4.3, KYPQ3D 4.3]
+    change: editorial
+    was: >-
+      Medals will also be awarded to 1st - 5th place individual male & female archers in the elementary, middle & high
+      school divisions. Individuals tied for 1st through 5th place will receive duplicate awards.
+  - key: genesis-bow
+    text: The overall male and female individual champions receive a Genesis bow.
+    src: [KYPQB 4.4, KYPQ3D 4.4]
+    change: editorial
+    was: Individual Overall male and female champions will be awarded a Genesis Bow.
+  - key: senior-scholarships
+    title: Senior scholarships
+    text: >-
+      The top 10 high school senior males and top 10 high school senior females receive a scholarship to their
+      post-secondary institution. Archers must return the scholarship form within 4 weeks of the tournament to receive
+      it.
+    src: [KYPQB 4.5, KYPQ3D 4.5]
+    change: editorial
+    was: >-
+      The top 10 high school male seniors and top 10 high school female seniors will receive a $1000 scholarship to their
+      post-secondary institution. It is the archer's responsibility to return the scholarship form within 4 weeks of the
+      tournament to receive the award.
+    children:
+      - key: bullseye-amount
+        disciplines: [bullseye]
+        text: 'Bullseye: $1,000 each (2026–27).'
+        src: [KYPQB 4.5]
+      - key: 3d-amount
+        disciplines: [3d]
+        text: '3D: $500 each (2026–27).'
+        src: [KYPQ3D 4.5]
+  - key: prizes
+    text: Additional prizes may be awarded to teams and individuals as available.
+    src: [KYPQB 4.6, KYPQ3D 4.6]
+    change: editorial
+    was: Additional prizes may be awarded to teams and individuals as they are available.
+  - key: academic-archer
+    title: Academic Archer scholarships
+    disciplines: [bullseye]
+    text: >-
+      $500 scholarships are awarded by random drawing to high school senior Academic Archers during state tournament
+      flights.
+    src: [KYPQB 4.7]
+    change: editorial
+    was: >-
+      KyNASP® Academic Archery awards: $500 random high school senior Academic Archer scholarships will be awarded during
+      state tournament flights.
+    question: These scholarships appear only in Kentucky's Bullseye document. Are they also drawn at the State 3D tournament?
+    children:
+      - key: registered
+        disciplines: [bullseye]
+        text: >-
+          To be eligible for the drawing, an Academic Archer must be registered by their teacher or coach, using the
+          criteria on the NASP® website, before the state tournament.
+        src: [KYPQB 4.7.1]
+        change: editorial
+        was: >-
+          Academic Archers are registered by their teacher/coach according to the criteria provided on the NASP®
+          website. Academic archers must be registered prior to the state tournament to be eligible for random drawings.
+      - key: indicator
+        disciplines: [bullseye]
+        text: >-
+          The Academic Archer box must be checked before state tournament registration. The archer's coach is
+          responsible for marking it.
+        src: [KYPQB 4.7.2]
+        change: editorial
+        was: >-
+          Academic archer indicator box must be checked prior to state tournament registration. The responsibility of
+          marking an archer as an academic archer falls to the archer's coach.
+      - key: national-deadline
+        disciplines: [bullseye]
+        text: >-
+          To be eligible for national NASP® awards, Academic Archers must be registered before midnight Eastern Time on
+          April 1, 2027. See [[awards.academic-team]].
+        src: [KYPQB 4.7.3]
+        change: editorial
+        was: Academic archers must be registered prior to midnight ET, April 1, 2027 to be eligible for National NASP® awards.

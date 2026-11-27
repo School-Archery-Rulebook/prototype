@@ -1,0 +1,47 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { buildBook } from '../../lib/rulebook.mjs';
+import { scopes, sidebarFor } from '../../lib/site.mjs';
+import { concordance } from '../../lib/review.mjs';
+
+export function getStaticPaths() {
+	return scopes().map((scope) => ({ params: { scope } }));
+}
+const { scope } = Astro.params;
+const book = buildBook(scope);
+const base = import.meta.env.BASE_URL;
+const groups = concordance(book);
+---
+
+<StarlightPage
+	frontmatter={{ title: 'Number finder (old to new)', description: 'Find where a rule from an official document appears in this rulebook.' }}
+	sidebar={sidebarFor(scope)}
+	headings={[...groups.keys()].map((k) => ({ depth: 2, slug: `src-${k}`, text: book.sources.byKey.get(k)?.short ?? k }))}
+>
+	<p>
+		Look up a rule number from an official document to find it here. Use your browser's find (Ctrl+F or ⌘F) to search
+		for a number. One official rule can appear in more than one place, and one rule here can combine several official
+		rules.
+	</p>
+	{
+		[...groups.entries()].map(([key, rows]) => (
+			<>
+				<h2 id={`src-${key}`}>{book.sources.byKey.get(key)?.title ?? key}</h2>
+				<table class="data">
+					<thead>
+						<tr><th scope="col">Official number</th><th scope="col">Rule here</th><th scope="col">Article</th></tr>
+					</thead>
+					<tbody>
+						{rows.map((r) => (
+							<tr>
+								<td>{r.ref}</td>
+								<td><a href={`${base}${scope}/${r.article.id}/#${r.node.id}`}>{r.node.num}</a></td>
+								<td>{r.article.title}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</>
+		))
+	}
+</StarlightPage>

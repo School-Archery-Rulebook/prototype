@@ -1,0 +1,151 @@
+number: 1
+key: ky-state-registration
+title: Kentucky State Tournament Qualification and Registration
+summary: Qualifying scores, deadlines and registration for the 2026–27 Kentucky NASP® state tournaments.
+intro: >-
+  This article applies to the Kentucky NASP® State Bullseye and State 3D tournaments, in addition to
+  [[participation]]. The 2026–27 state tournaments are April 2–3, 2027, in Louisville.
+introSrc: [KYPQB 2.1, KYPQB 2.2, KYPQ3D 2.1, KYPQ3D 2.2]
+rules:
+  - key: tiers
+    text: Qualification tiers are set for each state tournament.
+    src: [KYPQB 2.2.1, KYPQ3D 2.2.1]
+    change: editorial
+    was: Qualification tiers will be established for each event
+
+  - key: qualifying-tournaments
+    title: Qualifying
+    text: >-
+      Teams and individuals can qualify for a state tournament only by competing in at least one Kentucky
+      NASP®-approved state qualifying tournament in the same discipline.
+    src: [KYPQB 2.2.2, KYPQB 2.2.3, KYPQ3D 2.2.2, KYPQ3D 2.2.3]
+    change: editorial
+    was: >-
+      2.2.2. Team and Individual qualifications for state tournaments are only possible through participation in
+      KyNASP® approved state qualifying tournaments. 2.2.3. Team and Individual qualifications for state tournaments are
+      determined by participation in at least one KyNASP® approved state qualifying tournament.
+    children:
+      - key: window
+        text: >-
+          For 2026–27, state qualifying tournaments run from the first weekend of December 2026 until 9 p.m. Eastern
+          Time on Saturday, February 27, 2027. Cancellations for bad weather do not extend this deadline.
+        src: [KYPQB 2.2.3, KYPQ3D 2.2.3]
+        change: editorial
+        was: >-
+          (The KyNASP State Qualifying tournaments will begin the first weekend of December 2026 and conclude at 9pm ET
+          Saturday, February 27th. Inclement weather cancellations will not extend the end date this year.)
+
+  - key: team-scores
+    title: Team qualifying scores
+    text: >-
+      A team (school and division) may register for the state tournament if its best state qualifying score posted by
+      the deadline meets the minimum below. That score also sets the team's registration tier. Pre-registration begins
+      January 1, 2027.
+    src: [KYPQB 2.2.4, KYPQ3D 2.2.4]
+    change: editorial
+    was: >-
+      A qualified team (school/division) may register to participate in the state bullseye tournament if they meet the
+      minimum qualifying score. (a school team's best state qualifying tournament score posted by 9pm ET February 27th,
+      2027 will be used to determine eligibility of participation and qualification/registration tier. [...]
+      Pre-registration will begin on January 1, 2027.)
+    children:
+      - key: bullseye
+        disciplines: [bullseye]
+        text: 'Bullseye: high school 3,100; middle school 3,000; elementary 2,500.'
+        src: [KYPQB 2.2.4]
+        change: editorial
+        was: >-
+          High school team scores of 3100 or more, middle school team scores of 3000 or more, and elementary team
+          scores of 2500 or more will have the opportunity to register for the 2027 KyNASP® State Bullseye Tournament.
+      - key: 3d
+        disciplines: [3d]
+        text: '3D: high school 1,475; middle school 1,425; elementary 1,225.'
+        src: [KYPQ3D 2.2.4]
+        change: editorial
+        was: >-
+          High school team scores of 1475 or more, middle school team scores of 1425 or more, and elementary team scores
+          of 1225 or more will have the opportunity to register for the 2027 KyNASP® State 3D Tournament.
+
+  - key: individual-scores
+    title: Individual qualifying scores
+    text: >-
+      An archer who is not on an advancing team may register as an individual if their best state qualifying score
+      posted by the deadline is at least: high school 285, middle school 275, elementary 260. These minimums are the
+      same for Bullseye and 3D.
+    src: [KYPQB 2.2.5, KYPQ3D 2.2.5]
+    change: correction
+    was: >-
+      A qualified individual may register to participate in the KyNASP® State Bullseye tournament if they meet the
+      minimum qualifying score. (An individual's best state qualifying tournament score posted by 9pm ET February 27th,
+      2027 will be used to determine eligibility of participation if they are not an archer with an advancing school
+      team. Individuals in high school with a state qualifying score of 285 or higher, middle school with a state
+      qualifying score of 275 or higher, and elementary school individuals with a state qualifying tournament score of
+      260 or higher will have the opportunity to register [...])
+    why: >-
+      Kentucky's 3D text ends this rule with a stray sentence copied from the national rules ("Individual scores from
+      one national event cannot be added to team scores from another national event"), which is left out here.
+    children:
+      - key: team-did-not-qualify
+        text: A qualified archer may compete as an individual if their team does not qualify.
+        src: [KYPQB 2.2.6, KYPQ3D 2.2.6]
+        change: editorial
+        was: Qualified individuals may participate as an individual if their team does not qualify for advancement to state.
+
+  - key: not-guaranteed
+    text: Participation in a Kentucky NASP® state tournament is not guaranteed. Flight positions are limited.
+    src: [KYPQB 2.2.7, KYPQ3D 2.2.7]
+    change: editorial
+    was: Participation is not guaranteed in any KyNASP® state tournament event. Flight positions are limited.
+
+  - key: substitutions
+    title: Substitutions
+    text: >-
+      Substitutions are permitted. A substitute may be a student who was not on the team at its state qualifying
+      tournament, but must meet the requirements of [[participation]].
+    src: [KYPQB 2.3, KYPQ3D 2.3]
+    change: editorial
+    was: >-
+      Substitutions are permitted for these events. Substitutes may be students that did not participate as part of
+      their state qualifying tournament team, but they must meet the criteria defined in section 1.
+    children:
+      - key: actual-division
+        text: >-
+          Individuals must shoot in their actual division at the state tournament, including archers who shot in a
+          higher division at state qualifying tournaments.
+        src: [KYPQB 2.3.1, KYPQ3D 2.3.1]
+        change: editorial
+        was: >-
+          2.3.1. Individuals must shoot in their actual division for state tournament. 2.3.1.1. If by meeting the
+          requirements of section 2.2. an individual that shot in a higher division at the state qualifying tournaments
+          must shoot in their actual division for the state tournament.
+        question: >-
+          Does this apply to small-school teams as well? A team formed under the small school rule includes archers from
+          a lower division; this rule would split them up at the state tournament.
+      - key: recombine
+        text: >-
+          A school that sent more than one team to state qualifying tournaments may recombine archers from those teams
+          for the state tournament. This does not apply across a whole school district or system.
+        src: [KYPQB 2.3.2, KYPQ3D 2.3.2]
+        change: editorial
+        was: >-
+          If a school sent multiple teams to state qualifying tournaments, they may recombine archers from these teams
+          for state. Not applicable to entire school districts/systems.
+
+  - key: multiple-teams
+    title: Second and third teams
+    text: >-
+      A school may register a second and third team for the state tournament if every team meets the team qualifying
+      score at the same state qualifying tournament. Second and third teams are placed in one of the last tiers for
+      flight selection, so they may not get the same flight time or day as the school's first team.
+    src: [KYPQB 2.4, KYPQ3D 2.4]
+    change: correction
+    was: >-
+      A school may register as many teams as they have qualified at their state tournament. Second and Third teams must
+      qualify at the same state qualifying tournament. KENTUCKY: second and third teams will be allowed to register for
+      the 2027 KyNASP® State Bullseye Tournament (all teams must have state qualifying scores of 3100+ high, 3000+
+      middle, 2500+ elem at the same state qualifying tournament). Keep in mind that second and third teams will be
+      placed in one of the last tiers for flight selection making it difficult to receive the same flight time or flight
+      day as first teams. Participation is not guaranteed at the state tournament. Flight positions are limited.
+    why: >-
+      Kentucky's 3D document says second and third teams may register for the "State Bullseye Tournament"; it means the
+      State 3D Tournament.

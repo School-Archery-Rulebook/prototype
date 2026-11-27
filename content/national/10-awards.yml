@@ -1,0 +1,132 @@
+number: 10
+key: awards
+title: National Awards and Recognition
+summary: Scholarship shoot-off, national awards, Grand Champion and the All-American Academic Team.
+rules:
+  - key: scholarship
+    title: Individual scholarship shoot-off
+    text: >-
+      The scholarship shoot-off takes place before the awards at the Championship tournament in June. Coaches of
+      qualifying archers are notified by email.
+    src: [PQB 3, PQ3D 3]
+    change: editorial
+    was: >-
+      Individual Scholarship Shoot-Off: The Scholarship shoot-off takes place prior to the awards at the Championship
+      tournament in June. The coaches of qualifying archers will be notified via email.
+    children:
+      - key: qualify
+        text: >-
+          The top 5 male and top 5 female archers overall (including ties), from the Eastern and Western Nationals
+          combined, qualify.
+        src: [PQB 3.1, PQ3D 3.1]
+        change: editorial
+        was: The combined over-all top 5 male and top 5 female archers (including ties) from Eastern and Western nationals qualify.
+      - key: ends
+        text: >-
+          Each archer shoots a 5-arrow practice end and then a 5-arrow scoring end at 15 meters (in 3D, at the stone
+          sheep).
+        src: [PQB 3.2, PQB 3.3, PQ3D 3.2, PQ3D 3.3]
+        change: editorial
+        was: Each will shoot a practice end of 5 arrows at 15 meters. Each will shoot a 5-arrow scoring end at 15 meters.
+      - key: levels
+        text: Scholarship award levels are based on the order in which archers are eliminated.
+        src: [PQB 3.4, PQ3D 3.4]
+        change: editorial
+        was: Scholarship award levels will be based upon the order of elimination among these contestants.
+        question: >-
+          The shoot-off is one practice end and one scoring end, which does not obviously eliminate archers in order.
+          How is the order of elimination determined?
+      - key: info
+        text: Current scholarship information is posted at naspschools.org under tournaments.
+        src: [PQB 3.5, PQ3D 3.5]
+        change: correction
+        was: 2026 Scholarship information will be posted at www.naspschools.org under tournaments.
+        why: The 2027 documents refer to "2026" scholarship information.
+
+  - key: national-awards
+    title: National awards
+    text: 'At each national tournament, in each discipline:'
+    src: [PQB 4, PQ3D 4]
+    change: editorial
+    was: 'National level awards:'
+    children:
+      - key: team-trophies
+        text: The 1st, 2nd and 3rd place teams in each of the 3 divisions receive a team trophy.
+        src: [PQB 4.1, PQ3D 4.1]
+        change: editorial
+        was: One team trophy will be awarded to the 1st, 2nd, and 3rd place teams in each of 3 divisions.
+      - key: team-medals
+        text: Members of each 1st- to 3rd-place team, and up to 6 of its coaches, also receive medals.
+        src: [PQB 4.2, PQ3D 4.2]
+        change: editorial
+        was: Each 1st through 3rd place team's members + up to 6 coaches will also receive a medal.
+      - key: individual
+        text: >-
+          The 1st- to 5th-place male and female individual archers in the elementary, middle and high school
+          divisions receive plaques and medals. Archers tied for 1st to 5th place receive duplicate awards.
+        src: [PQB 4.3, PQ3D 4.3]
+        change: editorial
+        was: >-
+          Plaques, and medals will be awarded to 1st - 5th place individual male & female archers in the elementary,
+          middle & high school divisions. Individuals tied for 1st through 5th place will receive duplicate awards.
+      - key: genesis-bow
+        text: The male and female individual champions in each division receive a Genesis bow.
+        src: [PQB 4.4, PQ3D 4.4]
+        change: editorial
+        was: Individual male and female champions in each division will be awarded a Genesis Bow.
+      - key: overall
+        text: The tournament's overall and runner-up male and female champions are also recognized.
+        src: [PQB 4.5, PQ3D 4.5]
+        change: editorial
+        was: Tournament Overall and Runner-Up Champion male and female archers will also be recognized.
+      - key: prizes
+        text: Additional prizes may be awarded to teams and individuals as available.
+        src: [PQB 4.6, PQ3D 4.6]
+        change: editorial
+        was: Additional prizes may be awarded to teams and individuals as they are available.
+
+  - key: grand-champion
+    title: Grand Champion Award
+    text: >-
+      The Grand Champion Award goes to the top male and top female archer, based on composite scores from the NASP®
+      National tournament, NASP® 3D National tournament, NASP® Championship and NASP® 3D Championship. It is
+      presented at the NASP® Championship awards ceremony.
+    src: [PQB 5, PQ3D 5]
+    change: editorial
+    was: >-
+      5.1. The Grand Champion Award will be presented at the NASP® Championship Tournament award ceremony. 5.2. Awards
+      will be presented to the top male archer and the top female archer. 5.3. The winning composite scores are based
+      on each archer's scores from the following tournaments: NASP® National Tournament, NASP® 3D National
+      Tournament, NASP® Championship, and the NASP® 3D Championship.
+
+  - key: academic-team
+    title: NASP® All-American Academic Team
+    text: >-
+      Final scores from the Eastern and Western Nationals are combined. The top 24 archers in each division who are
+      registered with NASP® as Academic Archers are named to the NASP® All-American Academic Team, in each discipline.
+    src: [PQB 6, PQ3D 6]
+    change: editorial
+    was: >-
+      NASP® All-American Academic Team: The final scores from the Eastern and Western NASP® National will be combined.
+      The top 24 scoring archers in each division from those combined scores, who are registered with NASP® as
+      Academic Archers, will be named to the NASP® All-American Academic Team".
+    children:
+      - key: registration
+        text: >-
+          Teachers register Academic Archers using the criteria on the NASP® website. Academic Archers must be
+          registered before midnight Eastern Time on April 1 each year.
+        src: [PQB 6.1, PQ3D 6.1]
+        change: editorial
+        was: >-
+          Academic Archers are registered by their teacher according to criteria provided on the NASP® website.
+          Academic Archers must be registered before Midnight Eastern Time, April 1 each year.
+      - key: indicator
+        text: >-
+          To be eligible, the Academic Archer box must be checked on the archer's national tournament registration.
+          The teacher or coach is responsible for confirming the archer's Academic Archer status.
+        src: [PQB 6.2, PQ3D 6.2]
+        change: editorial
+        was: >-
+          The Academic Archer indicator box must be checked on the National Tournament registration, for All-Academic
+          Team eligibility. We assign this responsibility of cross checking the archer's AA status to the teacher or
+          coach.

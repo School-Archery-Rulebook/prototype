@@ -1,0 +1,57 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { buildBook } from '../../lib/rulebook.mjs';
+import { inline } from '../../lib/format.mjs';
+import { scopes, sidebarFor } from '../../lib/site.mjs';
+import { questions } from '../../lib/review.mjs';
+
+export function getStaticPaths() {
+	return scopes().map((scope) => ({ params: { scope } }));
+}
+const { scope } = Astro.params;
+const book = buildBook(scope);
+const base = import.meta.env.BASE_URL;
+const qs = questions(book);
+const national = qs.filter((q) => q.from === 'national');
+const state = qs.filter((q) => q.from === 'state');
+const general = [
+	'The documents use "range official," "lane official," "tournament director," "tournament officials" and "NASP® officials" without defining how they differ. What are the roles, and who decides what?',
+	'Many rules use "will," "should," "is expected to" and "must" for what appear to be the same strength of requirement. This version uses "must" for requirements and "should" only for advice; where that choice changes meaning, a question is listed below.',
+];
+const fmt = (t) => inline(t, book, base);
+---
+
+<StarlightPage
+	frontmatter={{ title: 'Open questions', description: 'Points where the official intent is unclear and needs a ruling before this text is final.' }}
+	sidebar={sidebarFor(scope)}
+	headings={[
+		{ depth: 2, slug: 'general', text: 'General' },
+		{ depth: 2, slug: 'national', text: 'National rules' },
+		...(book.state ? [{ depth: 2, slug: 'state', text: book.state.name }] : []),
+	]}
+>
+	<p>
+		Rewriting rules for clarity must not change what they mean. Wherever the official meaning is uncertain, the question
+		is listed here instead of being decided. {qs.length + general.length} questions are open.
+	</p>
+	<h2 id="general">General ({general.length})</h2>
+	<ol>{general.map((g) => <li>{g}</li>)}</ol>
+	<h2 id="national">National rules ({national.length}), for NASP®</h2>
+	<ol>
+		{national.map((q) => (
+			<li><a href={`${base}${scope}/${q.article.id}/#${q.node.id}`}>Rule {q.node.num}</a>: <span set:html={fmt(q.text)} /></li>
+		))}
+	</ol>
+	{
+		book.state && (
+			<>
+				<h2 id="state">{book.state.name} rules ({state.length}), for {book.state.program}</h2>
+				<ol>
+					{state.map((q) => (
+						<li><a href={`${base}${scope}/${q.article.id}/#${q.node.id}`}>Rule {q.node.num}</a>: <span set:html={fmt(q.text)} /></li>
+					))}
+				</ol>
+			</>
+		)
+	}
+</StarlightPage>

@@ -1,0 +1,419 @@
+number: 5
+key: scoring
+title: Scoring
+summary: Arrow values, the official scoring protocol, scorecards and team scores.
+rules:
+  - key: downrange
+    text: >-
+      Only archers, tournament officials and approved advocates may go downrange of the waiting line. An advocate
+      needs prior approval to assist an archer.
+    src: [B 5.1, 3D 5.1]
+    change: editorial
+    was: >-
+      Bullseye: 5.1. Only archers and tournament officials will be allowed downrange of the waiting line. 5.1.1.
+      Except for circumstances where advocates have received prior approval to assist an archer. 3D: Only archers,
+      approved advocates, and tournament officials will be allowed downrange of the waiting line.
+
+  - key: score-first
+    title: Score before touching
+    text: All arrows should be scored before any arrow, the target or the target face is touched.
+    src: [B 5.2, 3D 5.2]
+    change: editorial
+    was: All arrows should be scored before any arrow or the target's face is touched.
+    question: >-
+      "Should be scored" reads as advice, but 5.2.1 and 5.2.2 treat it as a rule that can be violated. Should it
+      read "must"?
+    children:
+      - key: move-face
+        disciplines: [bullseye]
+        text: Moving the target face to change an arrow's score violates this rule.
+        src: [B 5.2.1]
+        change: editorial
+        was: Moving the target face to affect an arrow's score is a violation of 5.2.
+      - key: push-arrow
+        text: Moving or pushing an arrow into the target to change its score violates this rule.
+        src: [B 5.2.2, 3D 5.2.1]
+        change: editorial
+        was: Moving or pushing an arrow into the target face to affect an arrow's score violates 5.2.
+
+  - key: values
+    title: Arrow values
+    text: Arrows are scored as follows.
+    src: [B 5.3, 3D 5.3]
+    change: restructured
+    why: Groups each discipline's ring values under one section.
+    children:
+      - key: bullseye
+        title: Bullseye
+        disciplines: [bullseye]
+        text: From the center out, the scoring rings are worth 10, 9, 8, 7, 6, 5, 4, 3, 2 and 1.
+        src: [B 5.3]
+        change: editorial
+        was: Beginning in the center of the target, scoring rings are 10, 9, 8, 7, 6, 5, 4, 3, 2, & 1.
+        children:
+          - key: line
+            disciplines: [bullseye]
+            text: >-
+              An arrow whose shaft touches a ring line scores the higher value. Only the shaft counts, not the hole
+              it makes.
+            note: >-
+              Figure in the official document, described: a gold arrow whose shaft touches the 10-ring line scores
+              10; a blue arrow whose hole, but not its shaft, touches the line scores 9.
+            src: [B 5.3.1]
+            change: editorial
+            was: >-
+              An arrow shaft touching a scoring ring line is awarded the higher point value. In the picture below the
+              gold arrow is scored a 10 because the shaft touches the line. The black arrow is a 9 because the shaft
+              does not touch the scoring line, only the hole made by the shaft touches.
+            why: >-
+              The official text calls the second arrow "black" while the figure's caption calls it "blue"; the
+              figure's color is used here.
+          - key: outside
+            disciplines: [bullseye]
+            text: An arrow outside all scoring rings scores 0.
+            src: [B 5.3.2]
+            change: editorial
+            was: An arrow outside all scoring rings is awarded '0' points.
+          - key: x-ring
+            disciplines: [bullseye]
+            text: The X ring in the center of the 10 scores 10.
+            src: [B 5.3.7]
+            change: editorial
+            was: The 'X' ring in the center of the 10 is simply scored as a 10.
+      - key: 3d
+        title: 3D
+        disciplines: [3d]
+        text: >-
+          The scoring rings are worth 10, 9 and 8. An arrow outside the 8 ring but on the animal scores 7. An arrow
+          in the horns (sheep and antelope), antlers (deer) or stump (turkey) scores 0.
+        note: >-
+          Figure in the official document, described: on a target's scoring rings, an arrow in the 9 ring scores 9;
+          an arrow touching the 10-ring line scores 10; an arrow breaking the 10-ring line scores 10.
+        src: [3D 5.3]
+        change: editorial
+        was: >-
+          The scoring rings are scored as 10, 9, and 8. Any arrow outside the 8-ring but on the animal is scored as
+          a 7. Arrows in the horns (sheep & antelope), antlers (deer), or stump (turkey) are scored as a zero as
+          shown below.
+        children:
+          - key: line
+            disciplines: [3d]
+            text: An arrow whose shaft (not its hole) touches a ring line scores the higher value.
+            src: [3D 5.3.1]
+            change: editorial
+            was: An arrow shaft (not the hole) touching a scoring ring line is awarded the higher point value as shown above.
+          - key: miss
+            disciplines: [3d]
+            text: An arrow that misses the target, or glances off and past it, scores 0.
+            src: [3D 5.3.2]
+            change: editorial
+            was: An arrow is scored as zero (0) if the arrow misses the target or glances off and past the target.
+          - key: mounting-tube
+            disciplines: [3d]
+            text: An arrow that sticks in the mounting tube scores 0.
+            src: [3D 5.3.7]
+            change: editorial
+            was: An arrow that sticks into the mounting tube is scored as a zero (0).
+
+  - key: target-changes
+    title: Worn targets
+    text: >-
+      Before a target face (Bullseye) or target core (3D) is changed, both archers and both coaches must be
+      told.
+    src: [B 5.3.4, 3D 5.3.4]
+    change: editorial
+    was: >-
+      Bullseye: Before changing any target face, both archers and both coaches must be notified of the change. 3D:
+      Before changing any target core, both archers and both coaches must be notified of the change.
+    children:
+      - key: worn-face
+        disciplines: [bullseye]
+        text: >-
+          A target face may be changed when it has been shot so much that even the lane official cannot tell where
+          a scoring ring is.
+        src: [B 5.3.3]
+        change: editorial
+        was: >-
+          If the target face has been shot enough that the scoring ring cannot be determined, even by the lane
+          official, the target face may be changed.
+
+  - key: wrong-target
+    text: An arrow shot into any target other than the archer's assigned target scores 0.
+    src: [B 5.3.5, 3D 5.3.5]
+    change: editorial
+    was: Any arrow shot into a target other than the assigned target will receive a zero.
+
+  - key: extra-arrows
+    text: >-
+      If an archer shoots more than 5 arrows in an end, the highest-scoring arrow in the target is removed from the
+      score for each extra arrow.
+    src: [B 5.3.6, 3D 5.3.6]
+    change: editorial
+    was: >-
+      If an archer shoots more than 5 arrows in an end, each additional arrow will result in the highest scoring
+      arrow(s) in the target to be eliminated.
+
+  - key: bounce-situations
+    title: Arrows that hit other arrows, the floor, or fall out
+    text: The following situations are scored or replaced as shown.
+    src: [B 5.3, 3D 5.3]
+    change: restructured
+    why: Groups the deflection and bounce-out situations (official 5.3.8 to 5.3.14) under one heading.
+    children:
+      - key: robin-hood
+        text: An arrow that sticks in the back of another arrow's shaft (a "Robin Hood") scores the value of the arrow it is in.
+        src: [B 5.3.8, 3D 5.3.8]
+        change: editorial
+        was: An arrow that 'robin-hoods' (sticks in the back of another arrow shaft) receives the value of the arrow in the target.
+      - key: in-vane
+        text: An arrow that sticks in another arrow's vane is treated as a bounce-out, and the archer may reshoot it.
+        src: [B 5.3.9, 3D 5.3.9]
+        change: editorial
+        was: An arrow that sticks in the vane of another arrow will be treated as a bounce out.
+        children:
+          - key: when-bullseye
+            disciplines: [bullseye]
+            text: In Bullseye, the archer makes up the arrow in the next end, or before the final end concludes.
+            src: [B 5.3.9]
+            change: editorial
+            was: The archer will be permitted to make that arrow up in the next end or before concluding the final end.
+            question: >-
+              Who decides between "the next end" and "before the final end concludes"? In 3D the range official
+              decides. Should Bullseye work the same way?
+          - key: when-3d
+            disciplines: [3d]
+            text: In 3D, the range official decides when the arrow is reshot.
+            src: [3D 5.3.9]
+            change: editorial
+            was: The archer will be permitted to reshoot that arrow. The range official will determine the proper time.
+      - key: deflect-stick
+        text: An arrow that deflects off another arrow and sticks in the target is scored where it sticks.
+        src: [B 5.3.10, 3D 5.3.10]
+      - key: deflect-bounce
+        text: An arrow that deflects off another arrow and does not stick in the target is treated as a bounce-out.
+        src: [B 5.3.11, 3D 5.3.11]
+        change: editorial
+        was: An arrow that deflects off another arrow and fails to stick in the target is treated as a bounce out.
+      - key: deflect-back
+        disciplines: [3d]
+        text: An arrow that deflects back toward the archer is a bounce-out, and a replacement arrow may be shot.
+        src: [3D 5.3.3]
+        change: editorial
+        was: A deflection back towards the archer is a bounce out and a replacement arrow may be shot.
+      - key: floor-stick
+        text: An arrow that skips off the floor and sticks in the target is scored where it sticks.
+        src: [B 5.3.12, 3D 5.3.12]
+        change: editorial
+        was: An arrow that skips off the floor and imbeds in the target is scored where it sticks.
+      - key: floor-bounce
+        text: An arrow that skips off the floor and bounces off the target is treated as a bounce-out.
+        src: [B 5.3.13, 3D 5.3.13]
+        change: editorial
+        was: An arrow that skips off the floor and bounces off the target is treated as a bounce out.
+      - key: falls-out
+        text: >-
+          An arrow that sticks in the target but falls completely out while shooting continues is treated as a
+          bounce-out, and a replacement arrow may be shot. See also [[competitive-format.shooting.bounce-out.falls-out-later]]
+          for 3D.
+        src: [B 5.3.14, 3D 5.3.14]
+        change: editorial
+        was: >-
+          An arrow that sticks in the target, but falls completely out as shooting continues, is treated as a
+          bounce-out and a replacement arrow may be shot.
+
+  - key: scorecards
+    title: Scorecards and scoreboards
+    text: >-
+      Scannable (bubble-type) scorecards are used. Archers should practice with this type of scorecard before the
+      tournament.
+    note: A practice scorecard is linked from the official rules document.
+    src: [B 5.4, 3D 5.4]
+    change: editorial
+    was: >-
+      Scannable (bubble-type) scorecards will be used. Archers should practice with this type of scorecard before
+      coming to the tournament. CLICK HERE for a practice scorecard.
+    children:
+      - key: scoreboard
+        text: >-
+          Both archers' scorecards are on the same scoreboard, placed on the target line anywhere within the
+          archers' lane.
+        src: [B 5.5, 3D 5.5]
+        change: editorial
+        was: >-
+          5.5. Both archers' scorecards will be on the same score board. 5.5.1.1. The score board will be placed on
+          the target line, anywhere within the archer's lane.
+
+  - key: protocol
+    title: Official scoring protocol
+    text: Both archers walk to the target in their lane to record scores. One or both may approach the target to score.
+    src: [B 5.6, 3D 5.6.1]
+    change: correction
+    was: >-
+      5.6. Both archers will walk to the target in their lane to record arrow scores. 5.6.1. One or both archers
+      may approach the target face to score arrows. 5.6.1. OFFICIAL SCORING PROTOCOL: Both archers will walk to the
+      target in their lane to record arrow scores. One or both archers may approach the target to score arrows.
+    why: >-
+      The Bullseye document repeats this rule twice and numbers two clauses 5.6.1; its sub-clauses are numbered
+      5.6.2.1 to 5.6.2.3 and 5.6.1.1.1 to 5.6.1.1.2. The 3D document's numbering is used as the model here.
+    children:
+      - key: call-bubble
+        text: Archer A calls and bubbles Archer B's arrow values.
+        src: [B 5.6.2.1, 3D 5.6.2]
+        change: editorial
+        was: Archer A will CALL and BUBBLE Archer B's arrows, then hand the scorecard board to archer B.
+        children:
+          - key: check
+            text: >-
+              Archer B checks that every arrow value in the 5-arrow end is bubbled, and bubbled correctly, then marks
+              the checkbox to the right of that end.
+            src: [B 5.6.2.2, B 5.6.2.3, 3D 5.6.2.1, 3D 5.6.2.2, 3D 5.6.2.3]
+            change: editorial
+            was: >-
+              Archer B should examine the 5-arrow end to make sure the scores have been bubbled correctly. The
+              scorecard has a "Checkbox" to the right of each 5-arrow end. Archer B should check the appropriate
+              box indicating he or she has examined each 5-arrow end, and the scores are correct. Also check to
+              assure that ALL ARROW VALUES are bubbled.
+      - key: reverse
+        text: The archers then switch roles.
+        src: [B 5.6.2, 3D 5.6.3]
+        change: editorial
+        was: Then archer B will call and bubble archer A's arrows - the archers will reverse roles.
+      - key: disagree
+        text: If the archers cannot agree on an arrow's value, they must ask a range official, whose decision is final.
+        src: [B 5.6.3, 3D 5.6.4]
+        change: editorial
+        was: If archers cannot agree on an arrow's score, a range official must be asked for the final decision.
+      - key: erasers
+        text: >-
+          Only range officials may have erasers on the range. If a score needs erasing, the official does it and
+          should record the change on the back of the scorecard.
+        src: [B 5.6.4, 3D 5.6.5]
+        change: editorial
+        was: >-
+          Only range officials may have erasers on the range. If the archer needs a score erased, the official will
+          perform the task. The lane official should document such action on the back of the scorecard.
+      - key: final
+        text: Once both archers agree the values are recorded accurately, the scores are final.
+        src: [B 5.6.5, 3D 5.6.6]
+        change: editorial
+        was: After both archers are satisfied that arrow values have been accurately recorded, scores are considered final.
+      - key: pull
+        text: Once scores are final, arrows may be pulled following [[competitive-format.movement.pulling]].
+        src: [B 5.6.6, 3D 5.6.7]
+        change: correction
+        was: Once scores are final arrows may be pulled in accordance with rule 4.3.6.
+        why: >-
+          The Bullseye text points to 4.3.6 (staying off your knees); the rules on pulling arrows are 4.3.5 to
+          4.3.9. The 3D text points to 4.3.6 to 4.3.9.
+      - key: sign
+        text: At the end of the flight, both archers must sign the scorecard.
+        src: [B 5.6.7, 3D 5.6.8]
+        change: editorial
+        was: At the conclusion of the flight both archers must sign the scorecard.
+        children:
+          - key: unsigned
+            text: >-
+              If an archer does not sign their scorecard, it is treated as approved and final. The archer is not
+              disqualified for failing to sign.
+            src: [B 5.6.7.1, B 5.6.7.2, 3D 5.6.8.1, 3D 5.6.8.2]
+            change: editorial
+            was: >-
+              If an archer fails to sign his/her scorecard, the scorecard will be considered approved and final. The
+              archer represented by the unsigned scorecard will not be disqualified for neglecting to sign.
+          - key: alone
+            text: >-
+              When only one archer is in a lane, the lane official, or an archer from an adjacent lane on a different
+              team, may help with scoring. Archers may not score their own arrows.
+            src: [B 5.6.7.3, 3D 5.6.8.3]
+            change: editorial
+            was: >-
+              In instances where only one archer is in a lane, the lane official or an adjacent lane archer may assist
+              with scoring. Archers are not permitted to score their own arrows.
+            why: '"On a different team" comes from the 3D text; the Bullseye text omits it.'
+            question: Confirm that in Bullseye, too, an adjacent-lane archer who helps score must be from a different team.
+
+  - key: scoring-room
+    title: Scorecard problems found in the scoring room
+    text: The scoring room handles scorecard problems as follows.
+    src: [B 5.7, 3D 5.7]
+    change: editorial
+    was: 'Scorecard deficiencies that may be found in the scoring room:'
+    children:
+      - key: double
+        text: If a scoring line has more than one value bubbled, the higher value is erased.
+        src: [B 5.7.1, 3D 5.7.1]
+        change: editorial
+        was: Scorecard has more than one value on a scoring line. The higher value will be erased.
+      - key: double-with-blank
+        text: >-
+          If a scoring line has more than one value and another of the 5 lines is blank, one of the double values is
+          moved to the blank line.
+        src: [B 5.7.2, 3D 5.7.2]
+        change: editorial
+        was: >-
+          Scorecard has more than one value on a scoring line but there is a blank line among the 5 scoring lines. One
+          of the double values will be moved to the blank line.
+      - key: blank
+        text: Otherwise, a blank scoring line scores 0.
+        src: [B 5.7.3, 3D 5.7.3]
+        change: editorial
+        was: If a scoring line is blank. Except in 5.7.2 above, the blank line will be scored zero.
+
+  - key: one-team
+    text: >-
+      An archer's score may count for only one team. The same score also determines the archer's individual
+      placement.
+    src: [B 5.8, 3D 5.8]
+    change: editorial
+    was: An archer's score may only be counted for a single team. The score will also be used to determine the archer's individual placement.
+
+  - key: collect-cards
+    text: Range officials collect the signed scorecards at the target after each flight.
+    src: [B 5.9, 3D 5.9]
+    change: editorial
+    was: Range officials will gather signed scorecards after each flight at the target.
+
+  - key: card-custody
+    text: >-
+      An archer may be disqualified for taking the scorecard up-range of the shooting line (in Bullseye, the
+      10-meter line), or to a coach or other unofficial person.
+    src: [B 5.10, 3D 5.10]
+    change: editorial
+    was: >-
+      Disqualification may occur if an archer takes the scorecard up-range of the 10-meter shooting line or to the
+      coach or other unofficial person(s).
+
+  - key: false-score
+    text: An archer who sees another archer record a false score must alert a range official.
+    src: [B 5.11, 3D 5.11]
+    change: editorial
+    was: If an archer observes another recording a false score, a range official must be alerted.
+
+  - key: team-score
+    title: Team score
+    text: A team's score is the sum of its highest individual scores, as follows.
+    src: [B 5.12, 3D 5.12]
+    change: restructured
+    why: Combines the two disciplines' team score rules with a clause for each.
+    children:
+      - key: bullseye
+        disciplines: [bullseye]
+        text: In Bullseye, the team's 12 highest scores count, including at least 4 from each gender.
+        src: [B 5.12]
+        change: editorial
+        was: >-
+          Summation of the team's highest 12 individual scores, with at least 4 of both genders, will comprise the
+          team score.
+      - key: 3d
+        disciplines: [3d]
+        text: In 3D, the team's 6 highest scores count, including at least 2 from each gender.
+        src: [3D 5.12]
+        change: editorial
+        was: >-
+          Summation of the team's highest 6 individual scores, with at least 2 of both genders will comprise the team
+          score.
+      - key: single-gender
+        text: For a single-gender school, all counted scores (12 in Bullseye, 6 in 3D) come from the one gender. See [[participation.single-gender]].
+        src: [B 5.12, 3D 5.13]
+        change: editorial
+        was: For single gender schools, all 12 individual scores will be from a single gender.

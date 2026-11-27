@@ -1,0 +1,566 @@
+number: 1
+key: participation
+title: Participation and Eligibility
+summary: Which schools and students may compete, divisions, team size, and the small school rule.
+intro: >-
+  NASP® is an in-school program, so that as many students as possible discover their aptitude and interest
+  in archery. It emphasizes team participation to involve more students and to promote positive social
+  interaction among students and faculty. This article applies to all state, provincial and national
+  tournaments and the Championship.
+introSrc: [PQB 1, PQ3D 1]
+rules:
+  - key: active-school
+    title: Active NASP® school
+    text: >-
+      An active NASP® school teaches NASP® in school as part of the normal school day and follows the
+      training, equipment, safety requirements and operating principles NASP® has established. All NASP®
+      schools and teams must follow NASP® safety protocols.
+    src: [PQB 1.1, PQ3D 1.1]
+    change: editorial
+    was: >-
+      Definition of an active NASP® School: A NASP® school is one that teaches NASP® in school as a part of the
+      normal school day and adheres to the training, equipment, safety requirements, and operating principles
+      established by NASP®. NASP® safety protocols must be followed by all NASP® schools and teams to preserve
+      the experience for current and future students.
+    children:
+      - key: certified-instructors
+        text: School lessons must be taught by NASP®-certified faculty or volunteers.
+        src: [PQB 1.1.1, PQ3D 1.1.1]
+        change: editorial
+        was: School lessons must be presented by NASP® certified faculty or volunteers.
+      - key: certified-coach
+        text: At least one coach of the team must be NASP®-certified.
+        src: [PQB 1.1.2, PQ3D 1.1.2]
+      - key: registration
+        text: Only NASP®-certified teachers or coaches may register student archers for tournaments.
+        src: [PQB 1.1.3, PQ3D 1.1.3]
+      - key: protocols
+        text: Schools must follow NASP® equipment requirements and range protocols.
+        src: [PQB 1.1.4, PQ3D 1.1.4]
+        change: editorial
+        was: Equipment requirements and range protocols must be followed.
+        children:
+          - key: equipment
+            text: Only the standard Genesis™ bow and Easton 1820 arrows may be used in NASP® classes or on a NASP® range.
+            src: [PQB 1.1.4.1, PQ3D 1.1.4.1]
+            change: editorial
+            was: Only the standard Genesis™ bow & Easton 1820 arrows may be used during NASP® class or on a NASP® range.
+          - key: range-design
+            text: NASP® ranges must be set up and designed according to the protocols taught in the NASP® Basic Archery Instructor course.
+            src: [PQB 1.1.4.2, PQ3D 1.1.4.2]
+            change: editorial
+            was: >-
+              NASP® range specifications and design must follow protocols provided in the NASP® Basic Archery
+              Instructor's course.
+          - key: consequences
+            text: >-
+              A school that does not follow these protocols is ineligible for NASP® tournaments. Failing to
+              follow safety protocols, such as those for bows, arrows and the safety curtain, may also lead to
+              decertification of the school's NASP®-certified teacher or coach.
+            src: [PQB 1.1.4.3, PQ3D 1.1.4.3]
+            change: editorial
+            was: >-
+              Failure to follow these protocols will make the school ineligible to participate in NASP®
+              tournaments. Failure to follow safety protocols such as bows, arrows, and curtain use, may also
+              result in de-certification of the NASP® certified teacher or coach.
+
+  - key: in-school
+    title: In-school requirement
+    text: >-
+      Every archer must be enrolled in an active NASP® school. An active NASP® school teaches NASP® lessons
+      during normal school hours according to NASP® operating principles.
+    src: [PQB 1.2, PQ3D 1.2]
+    change: editorial
+    was: >-
+      In School Requirement: Every archer must attend (be enrolled in) an active NASP® school. An active NASP®
+      school conducts NASP® lessons during normal school hours in accordance with the NASP® operating
+      principles.
+    children:
+      - key: primary-enrollment
+        text: >-
+          A student's school is the school of primary enrollment, where the student receives most of their
+          in-school lessons and hours.
+        src: [PQB 1.2.1, PQ3D 1.2.1]
+        change: editorial
+        was: >-
+          The student's school of primary enrollment, where they receive the majority of their in-school
+          educational lessons/hours, determines the student's "school".
+      - key: enrolled
+        text: Students must be enrolled in an active NASP® school to take part in NASP®.
+        src: [PQB 1.2.2, PQ3D 1.2.2]
+        change: editorial
+        was: Students must be enrolled in an active NASP® school to participate in NASP®.
+      - key: ten-hours
+        text: NASP® lessons must be part of the in-school curriculum, for at least 10 hours per school per year.
+        src: [PQB 1.2.3, PQ3D 1.2.3]
+        change: editorial
+        was: >-
+          NASP® lessons must be conducted as part of the in-school curriculum, a minimum of 10 hours per school,
+          per year.
+      - key: priority
+        text: >-
+          In-school lessons are NASP®'s priority. They should be thorough enough that students have a safe and
+          motivating experience.
+        src: [PQB 1.2.4, PQ3D 1.2.4]
+        change: editorial
+        was: >-
+          In-school lessons are the priority of NASP®. Ideally these lessons should be thorough enough for the
+          students to enjoy a safe and motivational experience.
+      - key: content
+        text: 'Classroom lessons must include at least:'
+        src: [PQB 1.2.5, PQ3D 1.2.5]
+        change: correction
+        was: >-
+          1.2.5. Classroom lessons must include at least the following subject material. 1.2.3.1. Determining
+          eye dominance. 1.2.3.2. Stringbow® used to teach Eleven Steps to Archery Success® 1.2.3.3. Safety
+          Orientation and shooting of bows and arrows on a NASP® range.
+        why: The three items under 1.2.5 were numbered 1.2.3.1 to 1.2.3.3 in both official documents.
+        children:
+          - key: eye-dominance
+            text: determining eye dominance;
+            src: [PQB 1.2.3.1, PQ3D 1.2.3.1]
+          - key: stringbow
+            text: using the Stringbow® to teach the Eleven Steps to Archery Success®; and
+            src: [PQB 1.2.3.2, PQ3D 1.2.3.2]
+            change: editorial
+            was: Stringbow® used to teach Eleven Steps to Archery Success®
+          - key: safety
+            text: safety orientation, and shooting bows and arrows on a NASP® range.
+            src: [PQB 1.2.3.3, PQ3D 1.2.3.3]
+            change: editorial
+            was: Safety Orientation and shooting of bows and arrows on a NASP® range.
+      - key: examples
+        text: 'For example, a school could schedule:'
+        src: [PQB 1.2.6, PQ3D 1.2.6]
+        change: editorial
+        was: 'Examples of how this might occur include:'
+        children:
+          - key: ten-classes
+            text: at least 10 separate one-hour archery classes, such as daily for 2 weeks or twice a week for 5 weeks; or
+            src: [PQB 1.2.6.1, PQ3D 1.2.6.1]
+            change: editorial
+            was: At least 10, different archery classes of 1 hour each – daily for 2 weeks, twice weekly for 5 weeks, etc.
+          - key: two-days
+            text: five one-hour classes a day on 2 different days.
+            src: [PQB 1.2.6.2, PQ3D 1.2.6.2]
+            change: editorial
+            was: 5 classes per day of 1-hour each, for 2 different days.
+      - key: whole-school
+        text: >-
+          When a school meets these requirements in a school year, every student in the school is eligible for
+          NASP® tournaments, even students who did not take the archery class. Students who did not take the
+          in-school instruction should receive safety and shooting-form instruction when they join the
+          follow-up archery club or team, before they attend a NASP® tournament.
+        src: [PQB 1.2.7, PQ3D 1.2.7]
+        change: editorial
+        was: >-
+          When a school agrees to meet or exceed the requirements mentioned above, each school year, even if not
+          every student in the school takes the archery class, EVERY student in the school is considered eligible
+          for NASP® tournaments. It is expected that even those who do not take the in-school instruction, will
+          be provided safety and shooting form instruction if they join the FOLLOW-UP archery club or team before
+          they attend a NASP® tournament.
+      - key: administration
+        text: >-
+          Tournament participation is at the discretion of the school administration, which must know about and
+          approve students' participation in NASP® tournaments.
+        src: [PQB 1.2.8, PQ3D 1.2.8]
+        change: editorial
+        was: >-
+          Participation in NASP® tournaments is at the discretion of the school Administration. The school must
+          be aware of and approve of students participating in NASP® tournaments.
+      - key: acknowledgment
+        text: >-
+          Before a school's first NASP® competition each school year, the team's head coach (or other coaches
+          associated with the school for tournaments) must log in to School Manager, acknowledge the in-school
+          teaching requirements, and commit to meeting them. Coaches must also report teaching hours and student
+          numbers each year.
+        src: [PQB 1.2.9, PQ3D 1.2.9]
+        change: editorial
+        was: >-
+          Prior to participating in any NASP® competitions during a school year, the head coach for a school's
+          team (or other coaches associated with the school for tournament purposes) will be required to log in
+          to the School Manager for the school and acknowledge that they understand the in-school teaching
+          requirements and commit to making sure all those requirements are met. They must also report hours and
+          student numbers annually.
+      - key: after-school
+        text: >-
+          After-school-only archery programs and clubs are not NASP® programs and are not eligible for any NASP®
+          event.
+        src: [PQB 1.2.10, PQ3D 1.2.10]
+        change: editorial
+        was: >-
+          After-school-only archery programs or clubs are not eligible for any NASP® events, nor can they be
+          considered a NASP® program.
+      - key: distance-learning
+        title: Distance learning
+        text: >-
+          A student's school of enrollment determines the student's NASP® school. Students taking part in a
+          school's online distance learning remain members of the school where they are enrolled.
+        src: [PQB intro, PQ3D intro]
+        change: restructured
+        was: >-
+          Special Note Concerning Distance Learning: The school of enrollment determines a students' NASP®
+          school. If schools are allowing students to participate in distance learning through on-line
+          education to maintain their progress and grades, those students are still members of the school in
+          which they are enrolled.
+        why: Moved from the documents' introduction into the in-school requirement it explains.
+
+  - key: divisions
+    title: Divisions
+    text: >-
+      NASP® has three divisions: Elementary School (grades 4 and 5), Middle School (grades 6, 7 and 8) and High
+      School (grades 9, 10, 11 and 12).
+    src: [PQB 1.3, PQ3D 1.3]
+    change: editorial
+    was: >-
+      Divisions within NASP® Schools: NASP® divisions are defined as…. Elementary School division, grades 4 and
+      5; Middle School division, grades 6, 7, and 8; High School division, grades 9, 10, 11, 12.
+    children:
+      - key: separate-schools
+        text: >-
+          Schools at separate addresses are separate schools, even if they have similar names or are in the same
+          district (for example, North Middle School and North Elementary School). They may not combine archers
+          on teams, except as follows.
+        src: [PQB 1.3.1, PQ3D 1.3.1]
+        change: editorial
+        was: >-
+          If schools have similar names but are at a separate address such as the 'North Middle School and North
+          Elementary School' even if in the same district, they are separate schools and may not mingle shooters
+          on teams.
+        children:
+          - key: elementary-split
+            text: >-
+              If grades 4 and 5 are in different schools, and both are NASP® schools, those schools may combine
+              students into one elementary team (for example, a K–4 school and a 5–8 or 5–12 school).
+            src: [PQB 1.3.1.1, PQ3D 1.3.1.1]
+            change: editorial
+            was: >-
+              Except: If elementary grades (4th & 5th) are not in the same school the schools where the two grades
+              are found may combine students to form an elementary school team if both are NASP® schools.
+              Example: this could be a school with K-4 and a school combined with a 5-8 or 5-12 school.
+          - key: middle-split
+            text: >-
+              If grades 6 to 8 are in different schools, and both are NASP® schools, those schools may combine
+              students into one middle school team (for example, a K–6 school and a 7–8 or 7–12 school).
+            src: [PQB 1.3.1.2, PQ3D 1.3.1.2]
+            change: editorial
+            was: >-
+              Except: If middle school grades (6-8) are not in the same school the schools where the three grades
+              are found may combine students to form a middle school team if both are NASP® schools. Example:
+              this could be a K-6 school combining with a 7-8 or 7-12 school.
+          - key: high-split
+            text: >-
+              If grades 9 to 12 are in different schools, and both are NASP® schools, those schools may combine
+              students into one high school team (for example, a 9–10 school and an 11–12 school).
+            src: [PQB 1.3.1.3, PQ3D 1.3.1.3]
+            change: editorial
+            was: >-
+              Except: If high school grades (9-12) are not in the same school the schools where the four grades
+              are found may combine students to form a high school team if both are NASP® schools. Example: this
+              could be a school with 9-10 combining with an 11-12 school.
+          - key: split-enrollment
+            text: >-
+              When a division is split between schools, both schools' enrollment counts toward the small school
+              rule ([[participation.small-school]]).
+            src: [PQB 1.3.1.4, PQ3D 1.3.1.4]
+            change: editorial
+            was: >-
+              Where divisions are split between schools the enrollment numbers of both schools apply to
+              eligibility of the small school rule.
+          - key: grades-in-division
+            text: >-
+              A team for any division must be made up of students enrolled in grades within that division.
+            src: [PQB 1.3.1.5, PQ3D 1.3.1.5]
+            change: editorial
+            was: >-
+              When forming a competitive team for any NASP® division, schools must include grades of enrollment
+              within the division they intend to compete in.
+            question: >-
+              The official wording ("must include grades of enrollment within the division") could mean the team
+              must include at least some students from that division, or only students from that division.
+              The small school rule allows students from other divisions. Which is meant?
+
+  - key: homeschool
+    title: Homeschool, virtual and online students
+    text: 'A homeschooled student may take part in the following ways:'
+    src: [PQB 1.4, PQ3D 1.4]
+    change: editorial
+    was: 'Homeschool: A student who is attending homeschool may participate though the following ways.'
+    children:
+      - key: become-program
+        text: >-
+          A homeschool, homeschool group or homeschool co-op may have people trained as Basic Archery Instructors
+          (BAIs) and ask its state NASP® coordinator to be recognized as an active NASP® program.
+        src: [PQB 1.4.1, PQ3D 1.4.1]
+        change: editorial
+        was: >-
+          A homeschool, homeschool group or homeschool co-op may have individuals trained as BAI's and request to
+          be an active NASP® program in their state, through their state NASP® Coordinator.
+      - key: formal-group
+        text: >-
+          A formal homeschool group or co-op that meets in one location for some or all of its students' lessons
+          may form a team if it has enrolled in its state's NASP® program, has a NASP®-certified instructor teach
+          NASP® lessons during normal educational hours, and meets and reports the requirements of
+          [[participation.active-school]] and [[participation.in-school]], the same standard every active
+          NASP® program meets.
+        src: [PQB 1.4.2, PQ3D 1.4.2]
+        change: editorial
+        was: >-
+          If an established (Formal) homeschool group or Co-op that comes together in one location to meet all or
+          part of their required educational lessons to a group of homeschool students has enrolled in their
+          state NASP® and provides in-school NASP® archery lessons during normal educational hours, by a NASP®
+          certified instructor, and meets and reports their numbers according to the requirements of sections
+          1.1 and 1.2. above, they may form a team in accordance with the standard operating principles outlined
+          in sections 1.1. and 1.2. above. The same standard required of all schools to be an active NASP®
+          program.
+      - key: groups-combine
+        text: >-
+          Two formal homeschool groups or co-ops may combine under the small school rule only if both are active
+          NASP® programs and their state NASP® coordinator approves their request.
+        src: [PQB 1.4.3, PQ3D 1.4.3]
+        change: editorial
+        was: >-
+          If an established (Formal) Homeschool group or co-op wants to join with another group utilizing the
+          small school rule, both must be active NASP® programs and they must submit a request to their state
+          NASP® Coordinator for approval.
+      - key: zoned-school
+        text: >-
+          A homeschool, virtual school or online student may compete with the public school they are zoned for,
+          if that school's administration approves and state law allows.
+        src: [PQB 1.4.4, PQ3D 1.4.4]
+        change: editorial
+        was: >-
+          A homeschool student, virtual school student, or on-line student may participate with their zoned
+          public school that they would normally be enrolled in, with the approval of the school administration.
+          In accordance with state laws.
+      - key: zoned-school-denied
+        text: >-
+          If the zoned public school's administration does not approve, an adult associated with the student's
+          own school must become a certified BAI, give the student at least 10 hours of NASP® instruction during
+          regular educational hours, and report that training each year. Once the BAI agrees to provide this
+          training, the student may compete as an individual or join a co-op under
+          [[participation.homeschool.formal-group]].
+        src: [PQB 1.4.5, PQ3D 1.4.5]
+        change: editorial
+        was: >-
+          A homeschool, virtual, or on-line student requests to be a part of their local NASP® school and the
+          administration of their zoned public school denies their participation, then an adult must be
+          associated with the school they are attending, become certified as a BAI and offer a minimum of 10
+          hours of NASP® instruction to that student during regular educational hours and report that training
+          annually. Once the BAI agrees to provide this annual training, that student may participate as an
+          individual, or join a Co-op as outlined in 1.4.2.
+
+  - key: vocational
+    title: Vocational, career, early college and technical schools
+    text: 'For students attending a vocational, career, early college or technical school:'
+    src: [PQB 1.5, PQ3D 1.5]
+    change: editorial
+    was: 'Vocational, Career, early College or Technical schools:'
+    children:
+      - key: still-enrolled
+        text: >-
+          A student who remains enrolled in, and will graduate from, an active NASP® high school may compete with
+          that high school.
+        src: [PQB 1.5.1, PQ3D 1.5.1]
+        change: editorial
+        was: >-
+          If the students attending these schools are from an active NASP® high school, remain enrolled in their
+          high school of origin and graduate from that original school, then they may participate with that
+          school.
+      - key: transferred
+        text: >-
+          A student who is no longer enrolled in their original high school and will graduate from the school
+          they now attend may compete only if that school is an active NASP® school.
+        src: [PQB 1.5.2, PQ3D 1.5.2]
+        change: editorial
+        was: >-
+          If the students attending these schools are no longer enrolled in their school of origin and will not
+          graduate from that high school but from the school they are now attending, then the school they are
+          currently attending/enrolled in must be an active NASP® school for them to participate.
+
+  - key: grades
+    title: Eligible grades
+    text: Only students in grades 4 to 12 may compete.
+    src: [PQB 1.6, PQ3D 1.6]
+    change: editorial
+    was: 'Eligible Grades: Only students who are in grades 4-12 may participate.'
+    children:
+      - key: early-graduate
+        text: >-
+          A student at a NASP® school who graduates early during the current school year may compete if the
+          school principal approves.
+        src: [PQB 1.6.1, PQ3D 1.6.1]
+        change: editorial
+        was: >-
+          A student at any NASP® school who has graduated early during the current school year may, at the
+          discretion of the school Principal, participate.
+      - key: moved
+        text: >-
+          A student who no longer attends an active NASP® school (for example, after moving or being promoted to
+          another school) may not compete unless their new school joins NASP®, and then may represent only the
+          new school. This does not apply in the situations in [[participation.homeschool.groups-combine]] and
+          [[participation.homeschool.zoned-school]].
+        src: [PQB 1.6.2, PQ3D 1.6.2]
+        change: editorial
+        was: >-
+          A student who no longer attends an active NASP® school due to having moved, being promoted, etc. is
+          ineligible to participate until/unless the student's new school joins NASP® and may then only represent
+          their NEW school. Except for situations described in sections 1.4.3. and 1.4.4.
+
+  - key: team-size
+    title: Team size
+    text: A team's size and gender balance depend on the discipline.
+    src: [PQB 1.7, PQ3D 1.7]
+    change: restructured
+    why: The two disciplines' rules are combined into one section with a clause for each.
+    children:
+      - key: bullseye
+        disciplines: [bullseye]
+        text: A Bullseye team must have 12 to 24 students, with at least 4 male and at least 4 female archers.
+        src: [PQB 1.7]
+        change: editorial
+        was: >-
+          Number of Archers Per Team: NASP® archery teams must contain 12-24 students, at least 4 of which must be
+          of the opposite gender.
+        question: >-
+          "At least 4 of which must be of the opposite gender" is read here as at least 4 of each gender,
+          matching the team score rule in [[scoring.team-score.bullseye]]. Confirm.
+      - key: 3d
+        disciplines: [3d]
+        text: A 3D team must have 6 to 24 students, with at least 2 male and at least 2 female archers.
+        src: [PQ3D 1.7]
+        change: editorial
+        was: >-
+          Number of Archers Per Team: NASP® 3D archery teams must contain 6-24 students, at least 2 of which must
+          be of the opposite gender.
+        question: >-
+          "At least 2 of which must be of the opposite gender" is read here as at least 2 of each gender,
+          matching the team score rule in [[scoring.team-score.3d]]. Confirm.
+
+  - key: single-gender
+    title: Single-gender schools
+    text: >-
+      A single-gender school competes as a single-gender team unless it may combine with another school under
+      the small school rule ([[participation.small-school]]). The coach should ask the state coordinator to set
+      the school's single-gender indicator. Once it is set, the team score is the sum of the team's top scores
+      (12 in Bullseye, 6 in 3D) regardless of gender.
+    src: [PQB 1.8, PQ3D 1.8]
+    change: correction
+    was: >-
+      Single Gender School: If a school is a single gender school, the school shall compete as a single-gender-only
+      school unless eligible to combine with another school under the small school rule (section 1.8). The coach
+      should contact the State Coordinator for their state to set the single gender indicator for the school. Once
+      set, the team score for the school/division is determined by summing the top 12 scores for the team with no
+      consideration of gender.
+    why: >-
+      The Bullseye document refers to the small school rule as "section 1.8," which is this rule; the small school
+      rule is 1.9 (the 3D document has it right). The number of scores counted (12 Bullseye, 6 3D) is combined from
+      the two documents.
+
+  - key: small-school
+    title: Small school rule
+    text: >-
+      If a division within a NASP® school (Elementary, grades 4–5; Middle, grades 6–8; or High, grades 9–12) has
+      fewer than 150 students enrolled, that division's team may add students from other divisions in its own
+      school, or from one other eligible school or division in the same city, county or school district, or in
+      one adjacent county.
+    src: [PQB 1.9, PQ3D 1.9]
+    change: editorial
+    was: >-
+      Small School: If a competitive division within a NASP® school (Elementary 4th – 5th, Middle 6th – 8th or
+      High 9th – 12th) has a total student enrollment of less than 150 students, the team for that division may
+      add students from other competitive divisions within their own school or from one other eligible
+      school/division, in the same city, or county, or school district, or one adjacent County.
+    children:
+      - key: approval
+        text: >-
+          A school using this rule must first send its state NASP® coordinator, for approval, the names of the
+          schools involved and the total enrollment of each NASP® division it plans to combine.
+        src: [PQB 1.9.1, PQ3D 1.9.1]
+        change: editorial
+        was: >-
+          Any school that meets the less than 150 student total enrollment, per division (Elementary, Middle,
+          High) will first submit school names, of the schools involved, and the total student enrollment
+          numbers per NASP® division for the divisions or school that they plan to combine with, to their state
+          NASP® Coordinator for approval.
+      - key: larger-partner
+        text: A small school may add students from a nearby active NASP® school even if that school has 150 or more students.
+        src: [PQB 1.9.2, PQ3D 1.9.2]
+        change: editorial
+        was: Small schools may add students from a nearby active NASP® school even if that school is over the 150-student threshold.
+      - key: large-division
+        text: A division with 150 or more students enrolled may not add archers from another school or division.
+        src: [PQB 1.9.3, PQ3D 1.9.3]
+        change: editorial
+        was: >-
+          A competitive division within a school with 150 students (or more) enrolled may not add archers to
+          their team from another school or division.
+      - key: shooting-up
+        text: >-
+          A student who shoots up on a higher division's team under this rule competes for team rank in that
+          higher division but keeps individual rank in the division for the student's actual grade.
+        src: [PQB 1.9.4, PQ3D 1.9.4]
+        change: editorial
+        was: >-
+          If a student shoots up for a higher division team (as allowed by 1.9.), that student will be competing
+          for team rank in that older division but retain individual rank according to the archer's actual
+          grade.
+      - key: own-school-only
+        text: >-
+          Except under this rule, [[participation.homeschool.groups-combine]] or
+          [[participation.homeschool.zoned-school]], students may shoot only on a team at the NASP® school they
+          are enrolled in.
+        src: [PQB 1.9.5, PQ3D 1.9.5]
+        change: editorial
+        was: >-
+          Unless utilizing this "small school rule" or 1.4.3. and 1.4.4., students may only shoot on a team at
+          the NASP® school they attend (are enrolled in).
+      - key: request
+        text: >-
+          A request to shoot up must be submitted in advance on the Small School Request screen in School Manager
+          and approved by the state or provincial coordinator.
+        src: [PQB 1.9.6, PQ3D 1.9.6]
+        change: editorial
+        was: >-
+          A request to "shoot-up" must be submitted using the Small School Request screen in School Manager in
+          advance to the state/provincial Coordinator schools involved to be approved.
+        question: >-
+          The official sentence is garbled ("to the state/provincial Coordinator schools involved to be
+          approved"). Does approval come from the coordinator only, or must the other school involved also
+          approve?
+      - key: deadline
+        text: >-
+          A request to shoot up or combine with another school must be made before the school's first team
+          tournament of the year. Once the school is registered in a tournament, the setting may not change for
+          the rest of the season.
+        src: [PQB 1.9.7, PQ3D 1.9.7]
+        change: editorial
+        was: >-
+          Any request to "shoot up" or combine with another school in accordance with Section 1.9. must be done
+          prior to the school's first team tournament of the year. Once registered in a tournament that setting
+          may not change for the duration of the season.
+
+  - key: ineligibility
+    title: Archer ineligibility
+    text: An archer may become ineligible as follows.
+    src: [PQB 1.10, PQ3D 1.10]
+    change: editorial
+    was: 'Archer Ineligibility:'
+    children:
+      - key: school-decision
+        text: If a school administration decides a student is unsuited to represent the school, NASP® will abide by that decision.
+        src: [PQB 1.10.1, PQ3D 1.10.1]
+        change: editorial
+        was: If a school administration deems a student unsuited to represent the school, NASP® will abide by the decision.
+      - key: disqualified
+        text: >-
+          A student disqualified for any reason at a provincial, state or regional tournament may not take part
+          in any NASP® competition until the student regains good standing in their state or province. The NASP®
+          coordinator notifies the national office of the disqualification.
+        src: [PQB 1.10.2, PQ3D 1.10.2]
+        change: editorial
+        was: >-
+          If a student archer is disqualified for any reason at a provincial, state, or regional tournament, the
+          student is ineligible to participate in any NASP® competition until such time the student has regained
+          good standing in his or her state or province. The NASP® coordinator would alert the national office of
+          such disqualification.

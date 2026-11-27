@@ -22,3 +22,56 @@
   ruling: Yes. Paracord is acceptable.
   src: [KYB 3.5.7.4, KY3D 3.5.7.4]
   was: "KENTUCKY: Paracord is acceptable."
+
+- id: KY-2627-03
+  title: Standing near the center of your space
+  rules: [competitive-format.range-setup.lanes.assignment.stand-center]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: Does "stand near the center of their assigned 30-inch space" mean an archer's feet must be exactly centered?
+  ruling: >-
+    No. The rule teaches archers not to crowd the front or back of their 30-inch space. Archers should place
+    themselves within the center of their space so they are not crowding, but their feet need not be exactly centered.
+  src: [KYB 4.1.9.1.2, KY3D 4.1.9.1.2]
+  was: >-
+    KENTUCKY: this rule is meant to teach the kids not to crowd the front of their 30" or back of their 30". Please
+    teach them to place themselves within the center of their space so they are not crowding. It doesn't mean all
+    archers feet will be exactly in the center. Even though we all come in different shapes and sizes, we can be aware
+    of our space and be sure we don't crowd.
+
+- id: KY-2627-04
+  title: Body centered over the shooting line
+  rules: [competitive-format.movement.bows-on-toes]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: How should an archer stand at the shooting line before shooting begins?
+  ruling: Centered over the shooting line, straddling it with one foot on each side.
+  src: [KYB 4.3.2, KY3D 4.3.2]
+  was: >-
+    KENTUCKY: archers should have their body centered over the shooting line. Straddling the shooting line with one
+    foot on each side.
+
+- id: KY-2627-05
+  title: Carrying arrows with two hands
+  rules: [competitive-format.movement.pulling.carrying]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: Does the arrow-carrying rule apply to every archer?
+  ruling: Yes. All archers carry arrows with two hands, covering the points with one hand and holding the shafts below the vanes with the other.
+  src: [KYB 4.3.9, KY3D 4.3.9]
+  was: "KENTUCKY: All archers will carry arrows with two hands as described."
+
+- id: KY-2627-06
+  title: Arrows that pass through a worn target
+  rules: [scoring.bounce-situations.falls-out]
+  disciplines: [bullseye]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: An arrow passes completely through the center of a worn-out target. Is it a bounce-out?
+  ruling: Yes. It is treated as a bounce-out, and a replacement arrow may be shot.
+  src: [KYB 5.3.14]
+  was: "KENTUCKY: this includes arrows that may completely pass through the center of a well shot (worn out) target."

@@ -25,7 +25,7 @@ const scopedLabel = (list: string[]) =>
 const fmt = (t: string) => inline(t, book, base);
 const srcText = (list: any[]) => list.map(sourceLabel).join(' · ');
 const hasCompare =
-	node.change !== 'none' || node.question || replace || appends.length || omit || isStateRule;
+	node.change !== 'none' || node.question || replace || appends.length || omit || isStateRule || node.flags?.length;
 const suggest = `${REPO}/issues/new?template=suggest-change.yml&title=${encodeURIComponent(
 	`Rule ${node.num}: `
 )}&rule=${encodeURIComponent(node.id)}&book=${encodeURIComponent(book.scope)}`;
@@ -73,6 +73,13 @@ const Self = Astro.self;
 						<span set:html={fmt(a.text)} />
 					</p>
 				</div>
+			))
+		}
+		{
+			(node.flags ?? []).map((f: any) => (
+				<p class="note flag">
+					<span class="label">{state?.name} source differs{scopedLabel(f.disciplines)}:</span> <span set:html={fmt(f.text)} />
+				</p>
 			))
 		}
 		{omit?.text && <p class="note"><span class="label">{state?.name}:</span> {omit.text}</p>}
@@ -133,6 +140,13 @@ const Self = Astro.self;
 								</>
 							))
 						}
+						{(node.flags ?? []).map((f: any) => (
+							<>
+								<p class="cmp-label">{state?.name} official wording ({srcText(f.src)})</p>
+								{f.was && <blockquote>{f.was}</blockquote>}
+								{f.question && <p class="question"><span class="cmp-label">Open question:</span> {f.question}</p>}
+							</>
+						))}
 						{omit && (
 							<>
 								{omit.why && <p set:html={fmt(omit.why)} />}
