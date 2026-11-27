@@ -1,0 +1,158 @@
+---
+// One rule and its sub-rules, rendered as a list item. Recursive.
+import { inline, disciplineBadge, CHANGE_LABEL, DISCIPLINE_LABEL } from '../lib/format.mjs';
+import { sourceLabel } from '../lib/rulebook.mjs';
+
+interface Props {
+	node: any;
+	book: any;
+	base: string;
+}
+const { node, book, base } = Astro.props;
+const state = book.state;
+const REPO = 'https://github.com/School-Archery-Rulebook/prototype';
+
+const omit = node.omitted;
+const omitAll = omit && node.disciplines.every((d: string) => omit.disciplines.includes(d));
+const effective = omit ? node.disciplines.filter((d: string) => !omit.disciplines.includes(d)) : node.disciplines;
+const dataDisc = (effective.length ? effective : node.disciplines).join(' ');
+const replace = (node.amendments ?? []).find((a: any) => a.mode === 'replace');
+const appends = (node.amendments ?? []).filter((a: any) => a.mode !== 'replace');
+const discBadge = disciplineBadge(node.disciplines);
+const isStateRule = node.layer === 'add';
+const scopedLabel = (list: string[]) =>
+	list.length === 1 ? ` (${DISCIPLINE_LABEL[list[0] as 'bullseye' | '3d']} only)` : '';
+const fmt = (t: string) => inline(t, book, base);
+const srcText = (list: any[]) => list.map(sourceLabel).join(' · ');
+const hasCompare =
+	node.change !== 'none' || node.question || replace || appends.length || omit || isStateRule;
+const suggest = `${REPO}/issues/new?template=suggest-change.yml&title=${encodeURIComponent(
+	`Rule ${node.num}: `
+)}&rule=${encodeURIComponent(node.id)}&book=${encodeURIComponent(book.scope)}`;
+const asHeading = node.depth === 2 && !!node.title;
+const Self = Astro.self;
+---
+
+<li
+	id={node.id}
+	class:list={['rule', `depth-${node.depth}`, { omitted: omitAll, 'state-rule': isStateRule, proposed: node.change === 'proposed' }]}
+	data-disciplines={dataDisc}
+>
+	<div class="rule-body">
+		{asHeading && (
+			<h2 class="section-title">
+				<a class="num" href={`#${node.id}`}>{node.num}</a> {node.title}
+			</h2>
+		)}
+		<p class="rule-text">
+			{!asHeading && <a class="num" href={`#${node.id}`} aria-label={`Rule ${node.num}, link to this rule`}>{node.num}</a>}
+			{node.title && !asHeading && <><strong class="rule-title">{node.title}.</strong>{' '}</>}
+			{
+				omitAll ? (
+					<span class="struck" set:html={fmt(node.text)} />
+				) : replace ? (
+					<span set:html={fmt(replace.text)} />
+				) : (
+					<span set:html={fmt(node.text)} />
+				)
+			}
+		</p>
+		<p class="badges">
+			{discBadge && <span class="badge disc">{discBadge}</span>}
+			{isStateRule && <span class="badge state">{state?.name} rule{scopedLabel(node.disciplines)}</span>}
+			{replace && <span class="badge state">{state?.name} amendment{scopedLabel(replace.disciplines)}</span>}
+			{omit && <span class="badge omit">Not used in {state?.name}{scopedLabel(omit.disciplines)}</span>}
+			{node.change === 'proposed' && <span class="badge proposed">Proposed</span>}
+			{node.change === 'correction' && <span class="badge correction">Error corrected</span>}
+		</p>
+		{
+			appends.map((a: any) => (
+				<div class="amendment" role="group" aria-label={`${state?.name} amendment`}>
+					<p>
+						<span class="label">{state?.name} adds{scopedLabel(a.disciplines)}:</span>{' '}
+						<span set:html={fmt(a.text)} />
+					</p>
+				</div>
+			))
+		}
+		{omit?.text && <p class="note"><span class="label">{state?.name}:</span> {omit.text}</p>}
+		{node.note && <p class="note"><span class="label">Note:</span> <span set:html={fmt(node.note)} /></p>}
+		{
+			(node.interpretations ?? []).map((it: any) => (
+				<details class="interp">
+					<summary>
+						{it.scope === 'national' ? 'Interpretation' : `${state?.name} interpretation`}: {it.title}
+					</summary>
+					<dl>
+						<dt>Question</dt>
+						<dd set:html={fmt(it.situation)} />
+						<dt>Ruling</dt>
+						<dd set:html={fmt(it.ruling)} />
+						<dt>Issued</dt>
+						<dd>
+							{it.issuer}, {it.issued} ({it.id}). Source: {srcText(it.src)}
+						</dd>
+					</dl>
+				</details>
+			))
+		}
+		<div class="rule-meta">
+			{node.src.length > 0 && <span class="src">Source: {srcText(node.src)}</span>}
+			{
+				hasCompare && (
+					<details class="compare">
+						<summary>
+							{isStateRule ? `${state?.name} source text` : 'Compare with official text'}
+							{node.change !== 'none' && !isStateRule && <span class="change"> · {CHANGE_LABEL[node.change as keyof typeof CHANGE_LABEL]}</span>}
+						</summary>
+						{node.was && !isStateRule && (
+							<>
+								<p class="cmp-label">Official wording</p>
+								<blockquote>{node.was}</blockquote>
+							</>
+						)}
+						{node.change === 'none' && !isStateRule && <p>This rule uses the official wording.</p>}
+						{node.change === 'proposed' && <p>This rule is not in the official documents. It is proposed by this prototype.</p>}
+						{node.why && <p><span class="cmp-label">Why changed:</span> <span set:html={fmt(node.why)} /></p>}
+						{isStateRule && node.was && <blockquote>{node.was}</blockquote>}
+						{
+							[...(replace ? [replace] : []), ...appends].map((a: any) => (
+								<>
+									<p class="cmp-label">
+										{state?.name} official wording ({srcText(a.src)}){a.marked === false && ', not labeled KENTUCKY: in the source'}
+									</p>
+									{a.was && <blockquote>{a.was}</blockquote>}
+									{a.why && <p set:html={fmt(a.why)} />}
+									{replace === a && (
+										<>
+											<p class="cmp-label">National text this replaces</p>
+											<blockquote set:html={fmt(node.text)} />
+										</>
+									)}
+									{a.question && <p class="question"><span class="cmp-label">Open question:</span> {a.question}</p>}
+								</>
+							))
+						}
+						{omit && (
+							<>
+								{omit.why && <p set:html={fmt(omit.why)} />}
+								{omit.question && <p class="question"><span class="cmp-label">Open question:</span> {omit.question}</p>}
+							</>
+						)}
+						{node.question && <p class="question"><span class="cmp-label">Open question:</span> {node.question}</p>}
+					</details>
+				)
+			}
+			<a class="suggest" href={suggest}>Suggest a change<span class="sr-only"> to rule {node.num}</span></a>
+		</div>
+	</div>
+	{
+		node.children.length > 0 && (
+			<ol class="rules" role="list">
+				{node.children.map((c: any) => (
+					<Self node={c} book={book} base={base} />
+				))}
+			</ol>
+		)
+	}
+</li>

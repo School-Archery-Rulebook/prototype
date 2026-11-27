@@ -1,0 +1,79 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { buildBook, walk } from '../../lib/rulebook.mjs';
+import { scopes, scopeName, sidebarFor } from '../../lib/site.mjs';
+
+export function getStaticPaths() {
+	return scopes().map((scope) => ({ params: { scope } }));
+}
+const { scope } = Astro.params;
+const book = buildBook(scope);
+const base = import.meta.env.BASE_URL;
+let rules = 0;
+for (const a of book.articles) for (const _ of walk(a.children)) rules++;
+const national = book.articles.filter((a) => a.layer !== 'state');
+const stateOnly = book.articles.filter((a) => a.layer === 'state');
+---
+
+<StarlightPage
+	frontmatter={{ title: `${scopeName(scope)} rulebook`, description: `All articles of the ${scopeName(scope)} rulebook.` }}
+	sidebar={sidebarFor(scope)}
+>
+	{
+		book.state ? (
+			<p>
+				The national NASP® rules with every {book.state.name} change applied: {book.applied.length} additions,
+				amendments and omissions, and {stateOnly.length} {book.state.name}-only articles. {book.state.name}
+				changes are labeled in words wherever they appear. Source: {book.state.program},{' '}
+				<a href={book.state.officialUrl}>{book.state.agency}</a>, {book.state.season} season.
+			</p>
+		) : (
+			<p>
+				The national NASP® tournament rules for Bullseye and 3D in one book: {book.articles.length} articles,{' '}
+				{rules} rules. Rules that apply to only one discipline are labeled, and you can filter by discipline on
+				each article page.
+			</p>
+		)
+	}
+	<h2>Articles</h2>
+	<ul class="card-grid" role="list">
+		{
+			national.map((a) => (
+				<li>
+					<a href={`${base}${scope}/${a.id}/`}>
+						<strong>
+							{a.num}. {a.title}
+						</strong>
+						{a.summary && <span>{a.summary}</span>}
+					</a>
+				</li>
+			))
+		}
+	</ul>
+	{
+		stateOnly.length > 0 && (
+			<>
+				<h2>{book.state.name}-only articles</h2>
+				<ul class="card-grid" role="list">
+					{stateOnly.map((a) => (
+						<li>
+							<a href={`${base}${scope}/${a.id}/`}>
+								<strong>
+									{a.num}. {a.title}
+								</strong>
+								{a.summary && <span>{a.summary}</span>}
+							</a>
+						</li>
+					))}
+				</ul>
+			</>
+		)
+	}
+	<h2>Review tools</h2>
+	<ul class="card-grid" role="list">
+		<li><a href={`${base}${scope}/differences/`}><strong>Differences</strong><span>Every place this text departs from the official documents, and why.</span></a></li>
+		<li><a href={`${base}${scope}/questions/`}><strong>Open questions</strong><span>Points where the official intent is unclear and needs a ruling.</span></a></li>
+		<li><a href={`${base}${scope}/interpretations/`}><strong>Interpretations</strong><span>Rulings on how rules are applied.</span></a></li>
+		<li><a href={`${base}${scope}/concordance/`}><strong>Number finder</strong><span>Look up an old rule number and find it here.</span></a></li>
+	</ul>
+</StarlightPage>

@@ -1,0 +1,42 @@
+---
+// Lets readers show rules for both disciplines, Bullseye only, or 3D only. Works without JavaScript
+// (all rules shown); the choice is remembered in this browser when storage is available.
+---
+<fieldset class="discipline-filter" data-pagefind-ignore>
+	<legend>Show rules for</legend>
+	<label><input type="radio" name="discipline" value="all" checked /> Both disciplines</label>
+	<label><input type="radio" name="discipline" value="bullseye" /> Bullseye</label>
+	<label><input type="radio" name="discipline" value="3d" /> 3D</label>
+	<p class="filter-status" aria-live="polite"></p>
+</fieldset>
+<script>
+	const KEY = 'rulebook-discipline';
+	const apply = (value: string) => {
+		document.documentElement.dataset.discipline = value;
+		let hidden = 0;
+		document.querySelectorAll<HTMLElement>('[data-disciplines]').forEach((el) => {
+			const show = value === 'all' || (el.dataset.disciplines ?? '').split(' ').includes(value);
+			el.hidden = !show;
+			if (!show) hidden++;
+		});
+		document.querySelectorAll('.filter-status').forEach((s) => {
+			s.textContent =
+				value === 'all' ? '' : `Showing ${value === '3d' ? '3D' : 'Bullseye'} rules. ${hidden} rules for the other discipline are hidden.`;
+		});
+	};
+	let saved = 'all';
+	try {
+		saved = localStorage.getItem(KEY) ?? 'all';
+	} catch {}
+	document.querySelectorAll<HTMLInputElement>('input[name="discipline"]').forEach((r) => {
+		r.checked = r.value === saved;
+		r.addEventListener('change', () => {
+			if (!r.checked) return;
+			try {
+				localStorage.setItem(KEY, r.value);
+			} catch {}
+			apply(r.value);
+		});
+	});
+	apply(saved);
+</script>

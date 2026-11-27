@@ -1,0 +1,72 @@
+# Official documents this rulebook is built from. Every rule cites one or more of these by key.
+# "short" is the label shown beside each rule.
+
+- key: B
+  short: NASP Bullseye
+  title: 2027 NASP® National & Championship Tournament Rules (Bullseye)
+  publisher: National Archery in the Schools Program (NASP®)
+  edition: "2027"
+  url: https://nasptournaments.org/rules
+
+- key: 3D
+  short: NASP 3D
+  title: 2027 NASP® 3D National & Championship Tournament Rules
+  publisher: National Archery in the Schools Program (NASP®)
+  edition: "2027"
+  url: https://nasptournaments.org/rules
+
+- key: PQB
+  short: NASP Bullseye P&Q
+  title: 2027 NASP® National Bullseye Participation and Qualification Rules
+  publisher: National Archery in the Schools Program (NASP®)
+  edition: "2027"
+  url: https://nasptournaments.org/rules
+
+- key: PQ3D
+  short: NASP 3D P&Q
+  title: 2027 NASP® 3D National & Championship Participation and Qualification Rules
+  publisher: National Archery in the Schools Program (NASP®)
+  edition: "2027"
+  url: https://nasptournaments.org/rules
+
+- key: KYB
+  short: KY Bullseye
+  title: 2026–2027 KyNASP® Bullseye Tournament Rules (Local, State Qualifying & State)
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp
+
+- key: KY3D
+  short: KY 3D
+  title: 2026–2027 KyNASP® 3D Tournament Rules (Local, State Qualifying & State)
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp
+
+- key: KYPQB
+  short: KY Bullseye P&Q
+  title: 2026–2027 KyNASP® Bullseye Participation and Qualification Rules
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp
+
+- key: KYPQ3D
+  short: KY 3D P&Q
+  title: 2026–2027 KyNASP® 3D Participation and Qualification Rules
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp
+
+- key: KYHB
+  short: KY Bullseye hosting
+  title: 2026–2027 Official Criteria for Hosting a KyNASP® Bullseye State Qualifying Tournament
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp
+
+- key: KYH3D
+  short: KY 3D hosting
+  title: 2026–2027 Official Criteria for Hosting a KyNASP® 3D State Qualifying Tournament
+  publisher: Kentucky Department of Fish and Wildlife Resources (KyNASP®)
+  edition: "2026–27"
+  url: https://fw.ky.gov/nasp

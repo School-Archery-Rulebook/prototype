@@ -1,0 +1,52 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import RuleNode from '../../components/RuleNode.astro';
+import DisciplineFilter from '../../components/DisciplineFilter.astro';
+import { buildBook } from '../../lib/rulebook.mjs';
+import { inline } from '../../lib/format.mjs';
+import { scopes, scopeName, sidebarFor } from '../../lib/site.mjs';
+
+export function getStaticPaths() {
+	return scopes().flatMap((scope) =>
+		buildBook(scope).articles.map((a) => ({ params: { scope, article: a.id } }))
+	);
+}
+
+const { scope, article: articleId } = Astro.params;
+const book = buildBook(scope);
+const article = book.articles.find((a) => a.id === articleId);
+const base = import.meta.env.BASE_URL;
+const idx = book.articles.indexOf(article);
+const prev = book.articles[idx - 1];
+const next = book.articles[idx + 1];
+const headings = article.children
+	.filter((n) => n.title)
+	.map((n) => ({ depth: 2, slug: n.id, text: `${n.num} ${n.title}` }));
+const stateArticle = article.layer === 'state';
+const isProposed = article.children.length > 0 && article.children.every((n) => n.change === 'proposed');
+---
+
+<StarlightPage
+	frontmatter={{
+		title: `Article ${article.num}: ${article.title}`,
+		description: article.summary ?? `${scopeName(scope)} rulebook, Article ${article.num}`,
+		tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
+	}}
+	headings={headings}
+	sidebar={sidebarFor(scope)}
+>
+	<p class="book-label">
+		{scopeName(scope)} rulebook{book.state && ` (national rules with ${book.state.name} changes)`}
+		{stateArticle && <span class="badge state">{book.state.name} article</span>}
+		{isProposed && <span class="badge proposed">Proposed article</span>}
+	</p>
+	{article.intro && <p class="article-intro" set:html={inline(article.intro, book, base)} />}
+	<DisciplineFilter />
+	<ol class="rules top" role="list">
+		{article.children.map((n) => <RuleNode node={n} book={book} base={base} />)}
+	</ol>
+	<nav class="article-nav" aria-label="Previous and next article">
+		{prev && <a href={`${base}${scope}/${prev.id}/`} rel="prev">← Article {prev.num}: {prev.title}</a>}
+		{next && <a href={`${base}${scope}/${next.id}/`} rel="next">Article {next.num}: {next.title} →</a>}
+	</nav>
+</StarlightPage>

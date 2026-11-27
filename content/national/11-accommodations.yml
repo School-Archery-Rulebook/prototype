@@ -1,0 +1,96 @@
+number: 11
+key: accommodations
+title: Accommodations
+summary: "Proposed: how archers with disabilities take part in the same competition as everyone else."
+intro: >-
+  NASP® is designed so that every archer competes the same way: the same bow and arrows, the same
+  distances and targets, and the same scoring. Accommodations give an archer access to that one
+  competition. They do not create separate classes or divisions.
+rules:
+  - key: principle
+    title: What an accommodation may change
+    text: >-
+      An accommodation may change how an archer gets to and stands or sits at the shooting line, how the
+      archer receives range commands, and who helps the archer handle equipment and arrows. It may not
+      change the approved equipment (except as [[equipment.accessories.special-allowances]] allows), the
+      shooting distances, the targets or the scoring.
+    change: proposed
+    why: >-
+      New. States NASP®'s principle that everyone competes the same way, so officials can judge requests
+      against it consistently.
+    question: >-
+      Should extra time to shoot an end ever be an accommodation, or does the 2-minute limit apply to every
+      archer?
+
+  - key: no-effect-on-others
+    text: An accommodation must not disadvantage or distract other archers.
+    change: proposed
+    why: Restates the condition already in [[equipment.accessories.special-allowances]] so it applies to every accommodation.
+
+  - key: requests
+    title: Requesting an accommodation
+    text: >-
+      The archer's head coach requests an accommodation before the tournament from the tournament director,
+      describing what the archer needs and what is being requested. The request must be approved before
+      the archer's flight, and a lane official must be told before shooting begins.
+    change: proposed
+    why: >-
+      New. The official rules require prior approval but do not say who approves or when. The lane-official
+      notice comes from [[equipment.accessories.special-allowances.hearing-vision]].
+    question: >-
+      Who should approve requests for state and national events: the tournament director, the state
+      coordinator, or NASP®?
+    children:
+      - key: season-long
+        text: >-
+          An approved accommodation for a lasting condition should be recorded so it applies for the rest of
+          the season without a new request at each tournament.
+        change: proposed
+        why: New. Saves families and coaches from repeating the same request at every event.
+      - key: privacy
+        text: >-
+          Information about an archer's disability is shared only with the officials who need it to approve or
+          carry out the accommodation.
+        change: proposed
+        why: New. Protects student privacy.
+
+  - key: common
+    title: Commonly approved accommodations
+    text: >-
+      In addition to the allowances in [[equipment.accessories.special-allowances]], the following are
+      commonly approved:
+    change: proposed
+    why: New list. Each item keeps the archer in the same competition.
+    children:
+      - key: seating
+        text: Shooting from a chair or stool, within the archer's assigned 30-inch space.
+        change: proposed
+        why: Extends the crutches allowance to any archer who cannot stand for a full flight.
+      - key: visual-signals
+        text: >-
+          A visual or touch signal, given by an approved assistant, that repeats each whistle command for an
+          archer who is deaf or hard of hearing.
+        change: proposed
+        why: New. Makes the whistle commands in [[competitive-format.whistles]] accessible.
+      - key: arrow-handling
+        text: >-
+          An approved assistant who carries the archer's arrows, pulls them after scoring, or places the
+          scorecard, while the archer calls and checks scores as usual.
+        change: proposed
+        why: New. Adapted from the assistant procedures in World Archery's para-archery rules (Book 5.1).
+
+  - key: assistants
+    title: Assistants
+    text: >-
+      An approved assistant must follow every range safety rule, stay within the archer's lane space, and may
+      not coach the archer while the archer is on the shooting line, as [[competitive-format.coaching.no-coaching-on-line]]
+      requires of coaches.
+    change: proposed
+    why: New. Applies the existing coaching and safety rules to assistants.
+
+  - key: review
+    text: >-
+      If a request is denied, the head coach may ask the state coordinator (or NASP® for national events) to
+      review the decision before the tournament.
+    change: proposed
+    why: New. Gives families a clear next step.

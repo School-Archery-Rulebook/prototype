@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official NASP® rules
+    url: https://nasptournaments.org/rules
+    about: This site is unofficial. For the rules that govern tournaments, use the official documents.
+  - name: Official Kentucky NASP® rules
+    url: https://fw.ky.gov/nasp
+    about: Official KyNASP® documents from the Kentucky Department of Fish and Wildlife Resources.

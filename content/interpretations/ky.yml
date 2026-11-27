@@ -1,0 +1,24 @@
+# Kentucky interpretations: rulings that explain how a rule is applied in Kentucky without changing it.
+# Each comes from a KENTUCKY: note in the 2026–27 KyNASP® documents.
+
+- id: KY-2627-01
+  title: Metal or hard plastic sling yokes are rigid
+  rules: [equipment.accessories.slings.non-rigid]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: May a wrist sling be attached with a metal or hard plastic yoke?
+  ruling: No. A metal or hard plastic yoke is rigid, so it is not allowed.
+  src: [KYB 3.5.7.2, KY3D 3.5.7.2]
+  was: "KENTUCKY: a metal or hard plastic yoke would be considered rigid and disallowed."
+
+- id: KY-2627-02
+  title: Paracord wrist slings
+  rules: [equipment.accessories.slings.tying]
+  issuer: Kentucky NASP®
+  issued: 2026–27 season
+  status: active
+  situation: May a wrist sling be made of paracord and tied to the riser?
+  ruling: Yes. Paracord is acceptable.
+  src: [KYB 3.5.7.4, KY3D 3.5.7.4]
+  was: "KENTUCKY: Paracord is acceptable."

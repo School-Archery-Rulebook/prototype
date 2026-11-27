@@ -1,0 +1,43 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { listStates } from '../lib/rulebook.mjs';
+const base = import.meta.env.BASE_URL;
+const states = listStates();
+---
+
+<StarlightPage
+	frontmatter={{
+		title: 'Unofficial NASP® Rulebook Prototype',
+		description: 'A prototype of an online, living rulebook for NASP® archery tournaments.',
+		tableOfContents: false,
+	}}
+>
+	<p class="article-intro">
+		A working prototype of the NASP® tournament rules as one online rulebook: amended in place instead of
+		republished each year, with state rules layered on top and every difference from the official documents
+		shown.
+	</p>
+	<h2>Choose a rulebook</h2>
+	<ul class="card-grid" role="list">
+		<li><a href={`${base}national/`}><strong>National rules</strong><span>NASP® Bullseye and 3D tournament rules, with participation and qualification.</span></a></li>
+		{
+			states.map((s) => (
+				<li>
+					<a href={`${base}${s.code}/`}>
+						<strong>{s.name} rules</strong>
+						<span>National rules with every {s.program} change applied, plus {s.name}-only articles.</span>
+					</a>
+				</li>
+			))
+		}
+	</ul>
+	<h2>How to read it</h2>
+	<ul>
+		<li>Every rule has a permanent link. Rule numbers are generated, and a state never renumbers national rules.</li>
+		<li>State changes are labeled in words: <span class="badge state">Kentucky rule</span>, <span class="badge state">Kentucky amendment</span>, or <span class="badge omit">Not used in Kentucky</span>.</li>
+		<li>Rules for one discipline are labeled <span class="badge disc">Bullseye only</span> or <span class="badge disc">3D only</span>. Each article page has a filter.</li>
+		<li>Open <strong>Compare with official text</strong> under any rule to see the official wording, the source document and why it changed.</li>
+		<li>Rules marked <span class="badge proposed">Proposed</span> are suggestions from this prototype, not current rules.</li>
+	</ul>
+	<p><a href={`${base}about/`}>About this prototype</a> · <a href={`${base}accessibility/`}>Accessibility</a></p>
+</StarlightPage>

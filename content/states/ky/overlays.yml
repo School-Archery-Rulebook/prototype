@@ -1,0 +1,147 @@
+# Kentucky's changes to the national rules. Kentucky may only add to or tighten national rules.
+#   add   — a new Kentucky rule under a national rule (numbered KY1, KY2 ... after national siblings)
+#   amend — Kentucky text that tightens a national rule (tightens: true is required)
+#             mode: append  — national text stays; Kentucky's requirement is added to it
+#             mode: replace — Kentucky's text takes the place of the national text
+#   omit  — a national rule Kentucky does not use; its number stays reserved
+# "was" holds the official KENTUCKY: wording. "marked: false" flags a difference the source document
+# does not label with KENTUCKY:.
+
+# ------------------------------------------------------------------ Article 3, Equipment
+
+- target: equipment.disqualification-after-practice
+  type: add
+  key: compliant-equipment
+  text: >-
+    Coaches, archers and parents are responsible for reading the rules and bringing tournament-compliant
+    equipment.
+  src: [KYB 3.2, KY3D 3.2]
+  was: >-
+    KENTUCKY: It is the responsibility of the coach, archer, and parent to have read the rules and present
+    tournament compliant equipment.
+  change: editorial
+
+- target: equipment.bows.sight-marks.covering
+  type: amend
+  mode: append
+  tightens: true
+  text: >-
+    Tape may not be used to cover sight marks. Cover marks on the face of the sight window with a die-cut
+    decal, paint or an industrial permanent marker, from the top of the grip to at least 6 inches (15 cm) up.
+  src: [KYB 3.3.7.1, KY3D 3.3.7.1]
+  was: >-
+    KENTUCKY: Using tape as a mark cover is no longer used in KyNASP® tournaments. If a bow has marks on the
+    face of the site window; all archers are encouraged to either apply a die-cut decal, paint, or use an
+    industrial "sharpie" type marker to cover the face of the sight window from the top of the grip extending
+    at least 6" up.
+  change: editorial
+  question: >-
+    Kentucky's text says archers are "encouraged" to use a decal, paint or marker. Since marks must be
+    covered under national rules and tape is no longer accepted, this version treats one of those three as
+    required. Confirm.
+
+- target: equipment.bows.sight-window-edges
+  type: amend
+  mode: append
+  tightens: true
+  text: >-
+    The inside and outside of the sight window must be free of all tape, stickers and logos, even when their
+    edges are barely raised. All stickers and decals in the sight window area must be removed before
+    competition.
+  src: [KYB 3.3.8, KY3D 3.3.8]
+  was: >-
+    KENTUCKY: The outside and inside of the sight window will be free of any tape, stickers, or logos even if
+    the raised edges are not prominent. All stickers/decals on the inside or outside of the sight window area
+    must be removed prior to competition.
+  change: editorial
+
+- target: equipment.bows.arrow-rest
+  type: amend
+  mode: append
+  tightens: true
+  disciplines: [bullseye]
+  text: >-
+    A flipper rest arm may be only slightly bent, and may not be bent around the arrow shaft. If the slight
+    bend at the end of the arm is missing, it may be restored. The rest may not be shortened or cut.
+  src: [KYB 3.3.14]
+  was: >-
+    A flipper rest arm that is missing the sleeve or slightly bent is acceptable. [...] KENTUCKY: Bending the
+    flipper arrow rest around the shaft is not allowed. If the slight bend at the end of the flipper rest is
+    missing, it may be added. The arrow rest may not be shortened/cut.
+  why: >-
+    Kentucky's Bullseye text also changes "bent" to "slightly bent" without a KENTUCKY: label. Kentucky's 3D
+    rules have neither change.
+  change: editorial
+  question: >-
+    Should this Kentucky rule apply to 3D as well? It appears only in Kentucky's Bullseye rules.
+
+- target: equipment.bows.repairs
+  type: add
+  key: repair-time
+  disciplines: [bullseye]
+  text: >-
+    A repair should take no more than 5 minutes. If a repair would take longer, the coach should provide a
+    spare bow for the archer to use for the rest of the competition.
+  src: [KYB 3.3.19]
+  was: >-
+    KENTUCKY: a repair should take no more than 5 minutes. If a repair is needed that would take longer,
+    coaches should have spare bows an archer could use throughout the remainder of the competition.
+  change: editorial
+  question: Should the 5-minute repair limit apply to 3D as well? It appears only in Kentucky's Bullseye rules.
+
+- target: equipment.arrows.identification
+  type: add
+  key: two-sets
+  text: >-
+    Archers using personal arrows should have two sets, each with a different shaft color. Archers will be
+    asked to shoot a shaft color, or easily identifiable fletching, different from their lane partner's. If
+    an archer cannot, a lane official may score the target to keep scoring moving.
+  src: [KYB 3.4.6, KY3D 3.4.6]
+  was: >-
+    KENTUCKY: Archers with personal arrows should have two sets of arrows, each set with different color
+    shafts. Archers will be asked to shoot with a different color shaft than their lane partner or easily
+    identifiable fletchings to expedite scoring. If they cannot provide a set of arrows with a different color
+    shaft as their lane mate, a lane official may step in to score the target to expedite scoring.
+  change: editorial
+
+- target: equipment.arrows.marking
+  type: amend
+  mode: append
+  tightens: true
+  disciplines: [bullseye]
+  marked: false
+  text: Kentucky describes an arrow wrap as an "approved" plastic sleeve.
+  src: [KYB 3.4.7]
+  was: >-
+    *An arrow wrap is a small piece of unweighted self-adhesive vinyl that is wrapped around the rear of the
+    arrow to coat the shaft in a very low weight approved plastic sleeve.
+  why: >-
+    The word "approved" is added in Kentucky's Bullseye rules without a KENTUCKY: label.
+  question: Who approves arrow wraps, and is there a list of approved wraps?
+
+- target: equipment.arrows.own-arrows
+  type: amend
+  mode: replace
+  tightens: true
+  text: >-
+    Archers or their schools must provide their own arrows at every tournament. Coaches and archers should
+    bring extra arrows with different shaft colors or easily identifiable fletching. A lane official may score
+    a target if archers are taking too long to score.
+  src: [KYB 3.4.8, KY3D 3.4.8]
+  was: >-
+    Archers/schools are required to provide their own arrows at any NASP tournaments. KENTUCKY:
+    archers/schools must provide their own arrows at tournaments. Coaches/archers should try to be prepared
+    with extra arrows of different shaft colors or easily identifiable fletchings. A lane official may step in
+    to score a target to expedite scoring if archers are taking too much time to score.
+  change: editorial
+
+- target: equipment.accessories.target-zone-cards
+  type: omit
+  disciplines: [bullseye]
+  marked: false
+  text: Kentucky's Bullseye rules do not include this rule. Kentucky's 3D rules keep it.
+  src: [KYB 3.5]
+  why: >-
+    Kentucky's Bullseye accessories list leaves out the national Target Zone card rule (national Bullseye
+    3.5.6) without a KENTUCKY: label, which renumbers every accessory rule after it.
+  question: Are Target Zone cards prohibited on Kentucky Bullseye ranges, or was the rule left out by mistake?

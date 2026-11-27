@@ -1,0 +1,49 @@
+name: Suggest a change to a rule
+description: Propose a wording fix, flag an error, or question what a rule means.
+title: "Rule: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve this **unofficial** prototype rulebook. The rule's ID is filled in for you when you use the "Suggest a change" link on the site.
+  - type: input
+    id: rule
+    attributes:
+      label: Rule ID
+      description: The permanent ID of the rule (filled in automatically from the site).
+    validations:
+      required: true
+  - type: dropdown
+    id: book
+    attributes:
+      label: Rulebook
+      options:
+        - national
+        - ky
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of suggestion is this?
+      options:
+        - The wording is unclear (meaning stays the same)
+        - The text does not match the official rule
+        - There is an error (number, cross-reference, typo)
+        - I have a question about what the rule means
+        - I propose changing the rule itself
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change, and why? Suggested wording is welcome.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role (optional)
+      placeholder: Coach, BAI, coordinator, parent, archer...

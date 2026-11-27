@@ -1,0 +1,577 @@
+number: 3
+key: equipment
+title: Equipment
+summary: Approved bows, arrows and accessories, and how equipment is inspected.
+intro: >-
+  Only equipment specified and approved for use in NASP® may be used in tournaments.
+introSrc: [B 3, 3D 3]
+rules:
+  - key: inspection
+    title: Inspection
+    text: >-
+      Tournament officials may inspect any bow, arrow or accessory at any time. An archer found using
+      disallowed equipment or modifications is disqualified and forfeits any awards. The disqualification
+      may affect the team's rank.
+    src: [B 3.1, 3D 3.1]
+    change: editorial
+    was: >-
+      At tournament officials' discretion, any bow, arrow, or accessory may be subjected to complete
+      inspection at any time. Anyone found using disallowed equipment or modifications will forfeit
+      awards and be disqualified. Disqualification may affect their team's rank.
+    note: >-
+      NASP® equipment was chosen to fit as many students as possible so the program is practical to teach
+      in school. Tournaments follow the in-school program design as closely as practical.
+
+  - key: disqualification-after-practice
+    title: Disallowed equipment after practice begins
+    text: >-
+      An archer found using disallowed equipment after the practice end begins may be disqualified.
+    src: [B 3.2, 3D 3.2]
+    change: editorial
+    was: >-
+      If after the 10-meter practice end begins an archer is found to be using disallowed equipment, the
+      archer is subject to disqualification.
+    why: >-
+      The Bullseye text says "10-meter practice end"; the 3D text says "practice end". "The practice end"
+      covers both.
+
+  - key: bows
+    title: Bows
+    text: Archers are expected to bring their own NASP® Genesis™ bows.
+    src: [B 3.3, 3D 3.3]
+    question: >-
+      "Expected to bring" reads as a recommendation. Is bringing your own bow required, or may a school or
+      tournament supply bows?
+    children:
+      - key: stock-bow
+        text: >-
+          Only the stock (original), unmodified Genesis™ bow approved for NASP® may be used, except for
+          the allowances in this section.
+        src: [B 3.3.1, 3D 3.3.1]
+        change: editorial
+        was: >-
+          Only the stock (original) unmodified Genesis™ bow approved for NASP® may be used, except for
+          allowances described below.
+      - key: racking
+        text: >-
+          When the announcer calls for it, archers must place their bows on the racks provided for
+          inspection. After inspection, a bow must stay on the range unless a lane official approves a
+          repair.
+        src: [B 3.3.2, 3D 3.3.2]
+        change: editorial
+        was: >-
+          When called by the announcer archers will place bows on the provided racks for inspection. Once
+          inspected, the bow must remain on the range unless a repair is needed and approved by a lane
+          official.
+      - key: prohibited-models
+        text: The Genesis™ Mini, Pro and Gen-X bows are prohibited in NASP® programs and tournaments.
+        src: [B 3.3.3, 3D 3.3.3]
+      - key: axle-to-axle
+        text: >-
+          The bow's axle-to-axle length, measured from the center of each axle, must be at least 35.25
+          inches (89.5 cm).
+        src: [B 3.3.4, 3D 3.3.4]
+        change: editorial
+        was: >-
+          The bow's axle-to-axle length, measured from the center of each axle, must be no shorter than
+          35.25".
+      - key: grip
+        text: >-
+          The bow's grip must be in place and unmodified. Changing the grip's shape by removing or adding
+          material, including tape, is prohibited. The grip may be painted for personalization, but only
+          with color-only paint. Paint with added texture, or paint that dries to a textured finish (such
+          as bed-liner coatings), is prohibited.
+        src: [B 3.3.5, 3D 3.3.5]
+        change: editorial
+        was: >-
+          The bow's grip must be in place and unmodified. Changing the grips shape by removing material or
+          adding material, including tape, is prohibited. The grip may be painted for personalization.
+          However, paint used must be "color only". The use of paint with added texture material or paint
+          that dries with a multi-texture finish (including but not limited to those designed as bed liner
+          material) is disallowed.
+      - key: nock-locators
+        title: Nock locators
+        text: >-
+          Only tied-on or heat-shrink nock locators may be used.
+        note: >-
+          Instructions for tying on a nock locator are at naspschools.org, under Resources, in the
+          Information/Learning Center.
+        src: [B 3.3.6, 3D 3.3.6]
+        change: editorial
+        was: >-
+          Only tied on or heat shrink nock locators may be used. Instructions for tying on a nock locator
+          are available at www.naspschools.org under the "Resources" tab, in the "Information/Learning
+          Center".
+        children:
+          - key: number
+            text: A bow may have one nock locator above the arrow nock and one below it.
+            src: [B 3.3.6.1, 3D 3.3.6.1]
+            change: editorial
+            was: There may be one nock locator above and one below the arrow nock.
+          - key: gap
+            text: >-
+              With two nock locators, the gap between them must be no more than 1.5 nock widths, and the
+              archer must nock the arrow between them.
+            note: >-
+              Figure in the official document: an arrow nocked between two locators. Text equivalent: the
+              arrow's nock sits in the space between the upper and lower locator.
+            src: [B 3.3.6.2, 3D 3.3.6.2]
+            change: editorial
+            was: >-
+              If using two nock locators, the gap between them must be no greater than 1.5 nock widths.
+              The archer must nock the arrow between the 2 nock locators.
+          - key: single
+            text: With one nock locator, the archer must nock the arrow below the locator and touching it.
+            src: [B 3.3.6.3, 3D 3.3.6.3]
+            change: editorial
+            was: If using one nock locator, the archer must nock the arrow below and touching the nock locator.
+          - key: temporary-fix
+            text: >-
+              As a quick or temporary fix, a tied-on nock locator may be placed directly above and against
+              the bow's original shrink-tube locator to hold it in position.
+            src: [B 3.3.6.4, 3D 3.3.6.4]
+            change: editorial
+            was: >-
+              If desired, a tied-on nock locator may be used directly above and against the original shrink
+              tube locator that comes on the bow to maintain its position, as a quick or temporary fix.
+          - key: brass
+            text: Brass nock locators are prohibited for safety reasons.
+            src: [B 3.3.6.5, 3D 3.3.6.5]
+      - key: sight-marks
+        title: Sights and sight marks
+        text: The bow, including its riser, cables and string, must be free of sights and sight marks.
+        src: [B 3.3.7, 3D 3.3.7]
+        change: editorial
+        was: The bow must be sight and sight-mark free (riser, cable, string).
+        children:
+          - key: covering
+            text: >-
+              If the face of the sight window is multi-colored or has marks on it, the marks may be covered
+              with solid-color tape, paint or permanent marker. The cover must start at the top of the grip
+              and run at least 6 inches (15 cm) up the face of the sight window toward the top limb. Tape
+              must be a single piece applied vertically to the face of the sight window only. A single-piece,
+              die-cut, solid-color sticker shaped to match the sight window is also permitted. Wrapping tape
+              around the riser is prohibited.
+            src: [B 3.3.7.1, 3D 3.3.7.1]
+            change: editorial
+            was: >-
+              If the face of the sight window is multi-colored or marks are present, solid color tape,
+              paint, or "sharpie" to cover marks may be applied to the face of the sight window at a point
+              starting at the top of the bow's grip and running at least 6" up the face of the sight window
+              towards the top limb. Any tape used must be a single piece of tape applied vertically to the
+              face of the sight window only. Single piece die cut solid color stickers that match the shape
+              of the sight window are also permitted. Wrapping tape around the riser is prohibited.
+          - key: camouflage
+            text: >-
+              Camouflage bows may be used, but the face of the sight window must be covered as described in
+              [[equipment.bows.sight-marks.covering]].
+            src: [B 3.3.7.2, 3D 3.3.7.2]
+            change: editorial
+            was: >-
+              Camouflage bows may be used, but the face of the sight window must be covered. As described in
+              3.3.7.1.
+          - key: stays-on
+            text: Any tape, paint or sticker covering sight marks must stay in place for the whole competition.
+            src: [B 3.3.7.3, 3D 3.3.7.3]
+            change: editorial
+            was: Any tape, paint or sticker used to cover sight marks must remain throughout the competition.
+            children:
+              - key: before-flight
+                text: Archers and coaches should make bows comply with this rule before their flight time.
+                src: [B 3.3.7.3.1, 3D 3.3.7.3.1]
+                change: editorial
+                was: Archers and coaches should comply with this rule before their flight time.
+              - key: discovered
+                text: If sight marks are found, the archer or coach will be asked to cover them.
+                src: [B 3.3.7.3.2, 3D 3.3.7.3.2]
+                change: editorial
+                was: If sight marks are discovered the archer or coach will be asked to cover them.
+      - key: sight-window-edges
+        text: >-
+          The outside and inside of the sight window must be free of anything with a raised edge, such as
+          tape, stickers or logos.
+        src: [B 3.3.8, 3D 3.3.8]
+        change: editorial
+        was: >-
+          The outside and inside of the sight window must be kept free of any raised edges, such as tape,
+          stickers, or logos.
+      - key: draw-stops
+        text: The bow must be free of draw stops and stabilizers.
+        src: [B 3.3.9, 3D 3.3.9]
+        change: editorial
+        was: The bow must be free of draw stops or stabilizers.
+      - key: strings-cables
+        text: >-
+          The bowstring and cables may be aftermarket, but must be about the same length and diameter as
+          the originals.
+        src: [B 3.3.10, 3D 3.3.10]
+        change: editorial
+        was: The bowstring and cables may be 'after-market' but of the same approximate length and diameter.
+      - key: original-parts
+        text: >-
+          The standard cable guard, cable guard slide (black only), wheel, cam, bearings, riser and limbs
+          must be original or original factory replacements, and unmodified except as this section allows.
+        src: [B 3.3.11, 3D 3.3.11]
+        change: editorial
+        was: >-
+          The standard cable guard, cable guard slide (black only), wheel, cam, bearings, riser, and limbs
+          must be original (or original factory replacement) and unmodified, other than the few allowances
+          stated within section 3.
+      - key: draw-weight-gauge
+        text: >-
+          A Morrell Manufacturing draw weight gauge may be mounted on the riser to show the turns of the limb
+          bolts used to set draw weight.
+        src: [B 3.3.12, 3D 3.3.12]
+        change: editorial
+        was: >-
+          A bow may have the Morrell Manufacturing draw weight gauge mounted on the riser, for determining
+          turns of limb bolts for draw weight setting.
+      - key: personalization
+        text: A bow may be personalized with paint, stickers and similar decoration, as long as it adds no sight marks.
+        src: [B 3.3.13, 3D 3.3.13]
+        change: editorial
+        was: A bow may be personalized by painting, stickers, et cetera, but without sight-marks.
+        children:
+          - key: attachments
+            text: Attaching carabiners or other devices to the bow during a flight, even temporarily, is prohibited.
+            src: [B 3.3.13.1, 3D 3.3.13.1]
+            change: editorial
+            was: Temporarily attaching carabineers or other devices to the bow during any flight is prohibited.
+          - key: joined-limbs
+            text: Wrapping anything around both limbs to join them is prohibited.
+            src: [B 3.3.13.2, 3D 3.3.13.2]
+            change: editorial
+            was: Wrapping anything around both limbs to "join them" is disallowed.
+      - key: arrow-rest
+        title: Arrow rest
+        text: >-
+          Only the standard NASP® flipper rest or the Genesis Competition rest may be used. The rest must be
+          installed as intended, seated against the riser with no shims or spacers. A flipper rest arm that
+          is bent or missing its sleeve is acceptable. The sleeve may be original, absent, or replaced with
+          heat-shrink tubing similar to the original.
+        note: >-
+          The official document includes a photo of the Genesis Competition rest.
+        src: [B 3.3.14, 3D 3.3.14]
+        change: editorial
+        was: >-
+          The standard NASP® flipper rest or the new Genesis Competition rest* are the only rests permitted
+          for use. The rest must be in place and installed as intended, seated against the riser without any
+          shims or spacers. A flipper rest arm that is missing the sleeve or bent is acceptable. The sleeve
+          may be original, absent, or replaced with heat shrink tubing that is similar to the original rest
+          arm sleeve.
+      - key: draw-weight-fixed
+        text: The bow's draw weight must not be changed during a flight after the first scored arrow is shot.
+        src: [B 3.3.15, 3D 3.3.15]
+        change: editorial
+        was: >-
+          The bow's draw weight must remain unchanged throughout the flight after the 1st scored arrow is
+          shot at 10 meters.
+        why: >-
+          The Bullseye text says "after the 1st scored arrow is shot at 10 meters"; the 3D text has no
+          distance. "The first scored arrow" covers both, since Bullseye scoring starts at 10 meters.
+      - key: bows-downrange
+        text: Once shooting begins, bows must stay downrange of the waiting line unless a bow malfunctions.
+        src: [B 3.3.16, 3D 3.3.16]
+        change: editorial
+        was: Except for a malfunction, bows must remain downrange of the waiting line once shooting begins.
+      - key: same-bow
+        text: An archer must use the same bow for the whole competition unless it has a major malfunction.
+        src: [B 3.3.17, 3D 3.3.17]
+        change: editorial
+        was: Except for a major malfunction the same bow must be used throughout the competition.
+      - key: non-compliant
+        text: >-
+          A non-compliant bow is removed from competition until the head coach restores it to a compliant
+          condition. This must be done before the archer begins or resumes competing.
+        src: [B 3.3.18, 3D 3.3.18]
+        change: editorial
+        was: >-
+          A non-compliant bow will be removed from the competition until it is restored to a compliant
+          condition by the head coach. This must be completed before the archer begins or resumes
+          competition.
+      - key: repairs
+        text: >-
+          Coaches should be ready to make timely repairs, with items such as a spare arrow rest, serving
+          material or a spare bow. The tournament will stay on schedule.
+        src: [B 3.3.19, 3D 3.3.19]
+        change: editorial
+        was: >-
+          Coaches should be prepared to complete timely repairs if necessary (spare arrow rest, serving
+          material or spare bow). The tournament will remain on schedule.
+
+  - key: arrows
+    title: Arrows
+    text: Only original Easton aluminum 1820 arrows approved for NASP® may be used.
+    src: [B 3.4, 3D 3.4]
+    change: editorial
+    was: Only the original Easton aluminum 1820 arrows approved for NASP® may be used.
+    children:
+      - key: length
+        text: Arrow shafts must be the standard NASP® length.
+        src: [B 3.4.1, 3D 3.4.1]
+        change: editorial
+        was: The length of the arrow shaft must be the standard NASP® length.
+      - key: replacements
+        text: >-
+          Archers must have a supply of replacement arrows readily available. Once the flight begins, all
+          arrows must stay forward of the waiting line except when being replaced.
+        src: [B 3.4.2, 3D 3.4.2]
+        change: editorial
+        was: >-
+          A readily accessible supply of replacements must be on hand. Once the flight begins all arrows will
+          remain forward of the waiting line unless being replaced.
+      - key: nocks
+        text: >-
+          Arrow nocks must be the Easton N nocks that Easton currently uses on 1820 aluminum Genesis arrows.
+        src: [B 3.4.3, 3D 3.4.3]
+        change: editorial
+        was: >-
+          Arrow nocks must be the Easton N nocks currently used by Easton in the production of the 1820
+          aluminum Genesis arrows.
+      - key: points
+        text: >-
+          Arrow points must be the NASP® standard point that Easton currently uses on 1820 aluminum Genesis
+          arrows: glue-in, cone-shaped, 60 grains.
+        src: [B 3.4.4, 3D 3.4.4]
+        change: editorial
+        was: >-
+          Arrow points must be the NASP® standard currently used by Easton in the production of the 1820
+          aluminum Genesis arrows; glue-in, cone shaped and weighing 60 grains.
+      - key: vanes
+        text: >-
+          Each arrow must have 3 soft plastic vanes, 2.5 to 3.0 inches (6.4 to 7.6 cm) long and 0.4 to 0.6
+          inches (1.0 to 1.5 cm) high. Vanes may be any brand, shape or cut within these dimensions. New
+          Archery Products NASP® SPEEDFLETCH is also permitted.
+        src: [B 3.4.5, 3D 3.4.5]
+        change: editorial
+        was: >-
+          Arrow vanes must be 3 soft plastic - 2.5" - 3.0" long and between .4" - .6" in height. Vanes may be
+          of any brand, shape, or cut, but must be within the listed dimensions (New Archery Products NASP®
+          SPEEDFLETCH is also permitted for use).
+      - key: identification
+        text: Archers must be able to identify their own arrows.
+        src: [B 3.4.6, 3D 3.4.6]
+        change: editorial
+        was: Archers must be able to identify their personal arrows.
+      - key: marking
+        text: >-
+          For identification, the arrow shaft may be marked, crested, wrapped or taped above its midpoint
+          (toward the nock). The NASP-Genesis crest label must stay visible and readable.
+        note: >-
+          An arrow wrap is a small piece of unweighted self-adhesive vinyl wrapped around the rear of the
+          shaft, covering it in a very light plastic sleeve.
+        src: [B 3.4.7, 3D 3.4.7]
+        change: editorial
+        was: >-
+          The arrow shaft may be marked, crested, wrapped*, or taped above the mid-point (towards the nock)
+          for identification. The crest (NASP-Genesis label) must remain visible and readable.
+      - key: own-arrows
+        text: Archers or their schools must provide their own arrows at national tournaments.
+        src: [B 3.4.8, 3D 3.4.8]
+        change: editorial
+        was: Archers/schools are required to provide their own arrows at national tournaments.
+
+  - key: accessories
+    title: Accessories
+    text: Very few accessories are allowed in NASP®. Only those listed in this section may be used.
+    src: [B 3.5, 3D 3.5]
+    change: editorial
+    was: "Accessories: Very few accessories are allowed in NASP®"
+    question: >-
+      The official text says "very few accessories are allowed" without saying the list is complete. This
+      version reads it as a complete list. Is that the intent?
+    children:
+      - key: finger-protection
+        text: >-
+          Archers may use basic finger tabs (with no metal or rigid plastic), tape or gloves to protect the
+          fingers of the drawing hand, including unmodified five-finger gloves such as golf or batting gloves.
+          Unmodified golf or batting gloves may also be worn on the bow hand. Finger tabs designed for any
+          purpose other than finger protection, including tabs with markings, are prohibited.
+        src: [B 3.5.1, 3D 3.5.1]
+        change: editorial
+        was: >-
+          Archers may wear basic finger tabs (free of metal or rigid plastic), tape, or gloves to protect
+          draw-hand fingers. This includes unmodified "5-finger" gloves like golf and batting gloves.
+          Unmodified golf or batting gloves may also be worn on the bow hand. Finger tabs designed for
+          anything other than finger protection, including markings, are disallowed.
+      - key: string-finger-guards
+        text: >-
+          Finger protection devices such as the "No Glove" may be placed on the bowstring if they have no
+          locator (kisser) buttons, discs or aiming aids. A two-piece device may be installed with both
+          pieces below the nock locator, or as designed, with the small piece above and the large piece
+          below. The gap between the two pieces must be no more than 1.5 nock widths, as in
+          [[equipment.bows.nock-locators.gap]].
+        note: >-
+          The official document shows two photos: one arrangement marked "Permitted" and one marked "Not
+          permitted, two bottom pieces." A full text description will be added once the question below is
+          answered.
+        src: [B 3.5.2, 3D 3.5.2]
+        change: editorial
+        was: >-
+          Finger protection devices like the "No Glove" and devices made by other manufactures may be placed
+          on the bowstring, but these must be without locator buttons (also known as kisser buttons) discs or
+          aiming aids. If a two-piece no-glove is used it may be installed with the small and large sections
+          below the nock locator, or as intended, with the small section above and the large section below
+          (the gap between the two pieces must be no greater than 1.5 nock widths, the same as in rule
+          3.3.6.2.
+        question: >-
+          The photo labels one arrangement "Not permitted, two bottom pieces," but the text permits both
+          pieces below the nock locator. What arrangement is not permitted? The answer is needed for an
+          accurate text description of the figure.
+      - key: heat-shrink
+        text: Heat-shrink tubing may be placed on the bowstring below the nock to reduce finger strain.
+        src: [B 3.5.3, 3D 3.5.3]
+        change: editorial
+        was: Heat shrink tubing may be placed on the bowstring, below the nock, to reduce finger strain.
+      - key: guards
+        text: Archers may wear arm guards and chest protectors.
+        src: [B 3.5.4, 3D 3.5.4]
+      - key: towels
+        text: Hand towels and rosin or chalk bags are permitted.
+        src: [B 3.5.5, 3D 3.5.5]
+        change: correction
+        was: Hand towels or resin/chalk bags are permitted.
+        why: '"Resin" corrected to "rosin," the grip powder archers use.'
+      - key: target-zone-cards
+        text: >-
+          Target Zone cards are permitted. A card must be attached to the archer and kept off the floor.
+        src: [B 3.5.6, 3D 3.6.3]
+        change: restructured
+        why: >-
+          Both national documents permit Target Zone cards (Bullseye 3.5.6, 3D 3.6.3), so the rule appears
+          once here for both disciplines.
+        was: >-
+          Bullseye: Target Zone cards are permitted on NASP® bullseye ranges. Target cards must be attached to
+          the archer and off the floor. 3D: Target Zone cards are also permitted on NASP® 3D ranges. Target
+          cards must be attached to the archer and off the floor.
+      - key: vision
+        text: Archers may wear eye patches, glasses, or tape on glasses.
+        src: [B 3.5.7, 3D 3.5.6]
+      - key: slings
+        title: Slings
+        text: Finger slings and wrist slings are allowed. Chain or cable may not be used as a wrist sling.
+        src: [B 3.5.8, 3D 3.5.7]
+        change: editorial
+        was: Finger or wrist slings are allowed. Chain or cable may not be used as wrist slings.
+        children:
+          - key: bolt
+            text: >-
+              A wrist sling may be attached with a standard factory bolt no more than 1 inch (2.5 cm) long,
+              with a head no larger than 3/4 inch by 1/2 inch (1.9 cm by 1.3 cm), and a single standard
+              washer.
+            note: The official document includes a photo of a permitted bolt.
+            src: [B 3.5.8.1, 3D 3.5.7.1]
+            change: editorial
+            was: >-
+              Wrist slings may be attached with a standard factory bolt (one inch or less in length) with a
+              head size not to exceed 3/4" X 1/2" (three quarter inch long, one-half inch wide) and a single
+              standard washer.
+          - key: non-rigid
+            text: Any yoke, mount or bracket used for a wrist sling must be flexible, not rigid.
+            src: [B 3.5.8.2, 3D 3.5.7.2]
+            change: editorial
+            was: Any yoke, mounts, or brackets used for a wrist sling must be non-rigid (flexible).
+          - key: yoke
+            text: A leather or rubber yoke may be used to attach the sling to the bow.
+            src: [B 3.5.8.3, 3D 3.5.7.3]
+          - key: tying
+            text: A wrist sling may be tied around the riser or through the hole in the riser just below the grip.
+            src: [B 3.5.8.4, 3D 3.5.7.4]
+            change: editorial
+            was: Wrist slings may be tied around the riser or through the hole in the riser just below the grip.
+          - key: finger-sling-timing
+            text: A finger sling may be put in place only after the one-whistle signal to shoot.
+            src: [B 3.5.8.5, 3D 3.5.7.5]
+            change: editorial
+            was: Finger slings are only to be put in place once the 1 whistle command to shoot is provided.
+      - key: release-aids
+        text: Mechanical release aids and devices designed to hold the bow at full draw are prohibited.
+        src: [B 3.5.9, 3D 3.5.8]
+        change: editorial
+        was: Mechanical release aids or devices designed to hold the bow at full draw are prohibited.
+      - key: own-draw
+        text: Archers must be able to draw, hold and release the bowstring on their own.
+        src: [B 3.5.10, 3D 3.5.9]
+      - key: dampeners
+        text: The bow must be free of any device designed to dampen vibration.
+        src: [B 3.5.11, 3D 3.5.10]
+        change: editorial
+        was: The bow must remain free of any devices designed to dampen vibration.
+      - key: special-allowances
+        title: Special allowances
+        text: >-
+          Special allowances for archers with physical disabilities are decided case by case. Participation
+          by the archer is important, but other competitors must not be negatively affected. Commonly
+          approved allowances include those below. See also [[accommodations]].
+        src: [B 3.5.12, 3D 3.5.11]
+        change: editorial
+        was: >-
+          Potential special allowances for physically challenged archers are evaluated on a case-by-case
+          basis. While participation by the challenged archer is important, other competitors must not be
+          negatively impacted. Commonly approved allowances include:
+        children:
+          - key: wheelchairs
+            text: Wheelchairs are permitted when needed.
+            src: [B 3.5.12.1, 3D 3.5.11.1]
+            change: editorial
+            was: Wheelchairs are permitted if needed.
+          - key: hearing-vision
+            text: >-
+              For an archer who is deaf, hard of hearing, blind or has low vision, a coach, approved advocate
+              or parent may be allowed to assist at the shooting line. Prior approval is required, and a lane
+              official must be told before shooting begins.
+            src: [B 3.5.12.2, 3D 3.5.11.2]
+            change: editorial
+            was: >-
+              In the case of hearing or visually impaired archers, a coach or parent may be permitted to
+              assist at the shooting line. Prior approval is needed, and a lane official must be alerted
+              before shooting begins.
+            why: >-
+              The 3D rules include "approved advocate"; the Bullseye rules do not. This version includes it
+              for both, matching 4.5.2 and 5.1.1, which already allow approved advocates in both disciplines.
+            question: >-
+              Confirm that an approved advocate (not only a coach or parent) may assist at the shooting line
+              in Bullseye, as the 3D rules allow.
+          - key: mouth-tabs
+            text: Mouth tabs are permitted for archers whose physical disability makes drawing the bowstring by hand impossible.
+            src: [B 3.5.12.3, 3D 3.5.11.3]
+            change: editorial
+            was: Mouth tabs are permitted for archers whose physical challenges make drawing the bowstring impossible.
+          - key: crutches
+            text: An archer who uses crutches may shoot from a chair or have a coach help them stand.
+            src: [B 3.5.12.4, 3D 3.5.11.4]
+            change: editorial
+            was: Archers who use crutches may shoot from a chair or have coach assistance to stand.
+      - key: support-animals
+        text: >-
+          Emotional support animals are allowed in the spectator area if the host facility permits them,
+          but must stay off NASP® ranges. If the animal distracts participants or spectators in any way, the
+          handler will be asked to remove it from the spectator area and possibly from the facility.
+        src: [B 3.5.13, 3D 3.5.12]
+        change: editorial
+        was: >-
+          Emotional support animals will be allowed by NASP® in the spectator area of the event (if
+          permitted by the host facility). Emotional support animals must stay off NASP® ranges. If the
+          animal creates a distraction of any type to the participants or spectators, the handler will be
+          asked to remove the animal from the spectator area and possibly from the facility.
+
+  - key: 3d-accessories
+    title: 3D accessories
+    disciplines: [3d]
+    text: These rules apply on 3D ranges in addition to [[equipment.accessories]].
+    src: [3D 3.6]
+    change: editorial
+    was: NASP® 3D Specific Accessories
+    children:
+      - key: rangefinders
+        disciplines: [3d]
+        text: Rangefinders and range-finding binoculars are prohibited.
+        src: [3D 3.6.1]
+        change: editorial
+        was: Rangefinders and/or range-finding binoculars are prohibited.
+      - key: binoculars
+        disciplines: [3d]
+        text: Binoculars are permitted.
+        src: [3D 3.6.2]
+        change: editorial
+        was: The use of binoculars is permitted on NASP® 3D ranges.
