@@ -300,7 +300,9 @@ const cache = new Map();
  * Returns articles (numbered), an index by permanent ID, the overlays applied, interpretations and errors.
  */
 export function buildBook(scope = 'national') {
-	if (cache.has(scope)) return cache.get(scope);
+	// The dev server sets RULEBOOK_CACHE=0 so edits to content files show on the next page load.
+	const useCache = process.env.RULEBOOK_CACHE !== '0';
+	if (useCache && cache.has(scope)) return cache.get(scope);
 	const errors = [];
 	const sources = loadSources();
 	const ctx = { errors, sources };
@@ -342,7 +344,7 @@ export function buildBook(scope = 'national') {
 			for (const r of t.rules ?? []) if (!index.has(r)) fail(errors, `glossary: "${t.term}" cites missing rule ${r}`);
 
 	const book = { scope, state, articles, index, applied, interpretations, errors, sources };
-	cache.set(scope, book);
+	if (useCache) cache.set(scope, book);
 	return book;
 }
 

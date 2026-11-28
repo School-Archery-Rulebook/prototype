@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import DevErrors from '../../components/DevErrors.astro';
 import RuleNode from '../../components/RuleNode.astro';
 import DisciplineFilter from '../../components/DisciplineFilter.astro';
 import { buildBook } from '../../lib/rulebook.mjs';
@@ -34,7 +35,8 @@ const isProposed = article.children.length > 0 && article.children.every((n) => 
 	}}
 	headings={headings}
 	sidebar={sidebarFor(scope)}
->
+>	<DevErrors errors={book.errors} />
+
 	<p class="book-label">
 		{scopeName(scope)} rulebook{book.state && ` (national rules with ${book.state.name} changes)`}
 		{stateArticle && <span class="badge state">{book.state.name} article</span>}

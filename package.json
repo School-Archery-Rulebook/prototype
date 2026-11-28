@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "description": "Unofficial prototype of an online, living rulebook for NASP® archery, with Kentucky NASP® rules.",
   "scripts": {
-    "dev": "astro dev",
+    "dev": "RULEBOOK_CACHE=0 astro dev",
     "build": "node scripts/validate.mjs && astro build",
     "validate": "node scripts/validate.mjs",
     "preview": "astro preview",

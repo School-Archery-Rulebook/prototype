@@ -2,7 +2,19 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+// In the dev server, reload the browser whenever a rule file in content/ is saved.
+const watchContent = {
+	name: 'watch-rulebook-content',
+	configureServer(server) {
+		server.watcher.add('content');
+		server.watcher.on('change', (file) => {
+			if (file.includes('/content/') && file.endsWith('.yml')) server.ws.send({ type: 'full-reload' });
+		});
+	},
+};
+
 export default defineConfig({
+	vite: { plugins: [watchContent] },
 	site: 'https://school-archery-rulebook.github.io',
 	base: '/prototype',
 	trailingSlash: 'always',

@@ -61,7 +61,8 @@ Open questions about intent go in `question` and are collected on each rulebook'
 
 ```sh
 npm install
-npm run dev        # local site at http://localhost:4321/prototype/
+npm run dev        # live preview at http://localhost:4321/prototype/ — reloads when you save a rule file,
+                   # and lists any content problems in a red box at the top of the page
 npm run validate   # check content only
 npm run build      # check content and build the site
 ```

@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import DevErrors from '../../components/DevErrors.astro';
 import { buildBook, walk } from '../../lib/rulebook.mjs';
 import { scopes, scopeName, sidebarFor } from '../../lib/site.mjs';
 
@@ -18,7 +19,8 @@ const stateOnly = book.articles.filter((a) => a.layer === 'state');
 <StarlightPage
 	frontmatter={{ title: `${scopeName(scope)} rulebook`, description: `All articles of the ${scopeName(scope)} rulebook.` }}
 	sidebar={sidebarFor(scope)}
->
+>	<DevErrors errors={book.errors} />
+
 	{
 		book.state ? (
 			<p>
