@@ -72,6 +72,7 @@ ol.rules li + li {
 }
 .rule-text {
 	margin: 0;
+	line-height: 1.5;
 }
 .rule .num {
 	font-weight: 700;
@@ -87,8 +88,14 @@ ol.rules li + li {
 }
 .section-title {
 	margin-top: 2rem !important;
+	margin-bottom: 0.5rem;
 	padding-top: 0.75rem;
 	border-top: 1px solid var(--sl-color-hairline);
+}
+.section-subtitle {
+	margin: 0;
+	font-weight: bold;
+	font-style: italic;
 }
 ol.rules.top > li:first-child .section-title {
 	border-top: 0;

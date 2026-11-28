@@ -40,9 +40,12 @@ const Self = Astro.self;
 >
 	<div class="rule-body">
 		{asHeading && (
-			<h2 class="section-title">
-				<a class="num" href={`#${node.id}`}>{node.num}</a> {node.title}
-			</h2>
+			<hgroup>
+				<h2 class="section-title">
+					<a class="num" href={`#${node.id}`}>{node.num}</a> {node.title}
+				</h2>
+				{node.subtitle && <p class="section-subtitle">{node.subtitle}</p>}
+			</hgroup>
 		)}
 		<p class="rule-text">
 			{!asHeading && <a class="num" href={`#${node.id}`} aria-label={`Rule ${node.num}, link to this rule`}>{node.num}</a>}

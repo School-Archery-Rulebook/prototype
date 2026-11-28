@@ -81,6 +81,7 @@ function normalizeNode(raw, parentId, depth, ctx) {
 		depth,
 		title: raw.title ?? null,
 		text: raw.text ?? '',
+		subtitle: raw.subtitle ?? null,
 		note: raw.note ?? null,
 		figure: raw.figure ?? null,
 		disciplines,
