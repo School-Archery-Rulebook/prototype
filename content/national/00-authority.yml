@@ -7,11 +7,11 @@ rules:
     title: The Archery Way
     subtitle: Competing with Honesty and Integrity
     text: >-
-      As archers, we strive to shoot our best while competing with integrity. Honesty is an expectation, sportsmanship and composure, an obligation. We encourage others and understand our responsibility to self-officiate and protect the field with an overall goal of bringing the archery way into everyday life.
+      As archers, we strive to shoot our best while competing with integrity. Honesty is an expectation,
+      sportsmanship and composure, an obligation. We encourage others and understand our responsibility to
+      self-officiate and protect the field with an overall goal of bringing the archery way into everyday life.
     src: [B intro, 3D intro, PQB intro]
-    change: editorial
-    was: >-
-      As archers, we strive to shoot our best while competing with integrity. Honesty is an expectation, sportsmanship and composure, an obligation. We encourage others and understand our responsibility to self-officiate and protect the field with an overall goal of bringing the archery way into everyday life.
+
   - key: scope
     title: Scope of these rules
     text: >-

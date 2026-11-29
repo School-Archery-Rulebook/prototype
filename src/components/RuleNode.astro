@@ -50,6 +50,7 @@ const Self = Astro.self;
 		<p class="rule-text">
 			{!asHeading && <a class="num" href={`#${node.id}`} aria-label={`Rule ${node.num}, link to this rule`}>{node.num}</a>}
 			{node.title && !asHeading && <><strong class="rule-title">{node.title}.</strong>{' '}</>}
+			{node.subtitle && !asHeading && <><em class="rule-subtitle">{node.subtitle}.</em>{' '}</>}
 			{
 				omitAll ? (
 					<span class="struck" set:html={fmt(node.text)} />

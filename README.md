@@ -43,6 +43,21 @@ Each rule has two identifiers:
 
 States never renumber national rules. A rule a state does not use keeps its number and is marked "Not used in Kentucky." A state-added rule is numbered after its national siblings, e.g. 4.4.7.KY1.
 
+### Fields of a rule
+
+| Field | Required | Meaning |
+| --- | --- | --- |
+| `key` | yes | Short permanent key; the rule's permanent ID is its parent's ID plus this key |
+| `text` | yes (or `title`) | The rule |
+| `title` | no | A short heading; on a section (e.g. 3.3) it becomes the section heading |
+| `subtitle` | no | A secondary heading shown under the title, e.g. "Competing with Honesty and Integrity" |
+| `note` | no | Explanation or guidance that is not itself a rule |
+| `disciplines` | no | `[bullseye]` or `[3d]` if the rule applies to only one; omit for both |
+| `src` | yes | Official source(s), e.g. `[B 3.3.6, 3D 3.3.6]` (keys are in `content/sources.yml`) |
+| `change`, `was`, `why` | see below | How the text differs from the official wording |
+| `question` | no | An open question about intent, listed on the Open questions page |
+| `children` | no | Sub-rules |
+
 ### Recording differences from the official text
 
 Every rule records its source (`src`) and, if its wording differs from the official document, the official wording (`was`) and a change type:

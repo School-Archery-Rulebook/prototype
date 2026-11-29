@@ -68,6 +68,10 @@ function normalizeNode(raw, parentId, depth, ctx) {
 	if (!CHANGE_TYPES.includes(change)) fail(errors, `${id}: unknown change type "${change}"`);
 	if (change !== 'none' && change !== 'proposed' && raw.was === undefined && change !== 'restructured')
 		fail(errors, `${id}: change "${change}" needs "was" (the official wording)`);
+	const squash = (t) =>
+		String(t ?? '').replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ').trim();
+	if (change !== 'none' && raw.was && raw.text && squash(raw.was) === squash(raw.text))
+		fail(errors, `${id}: text is identical to the official wording ("was"); use change: none and remove "was"`);
 	if ((change === 'correction' || change === 'proposed') && !raw.why)
 		fail(errors, `${id}: change "${change}" needs "why"`);
 	const disciplines = raw.disciplines ?? DISCIPLINES;
